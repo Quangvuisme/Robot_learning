@@ -708,5 +708,10 @@
   "title": "Unitree G1 walking, stairs and push recovery: mjlab teacher-student RL, ONNX policy transferred to Genesis and CPU MuJoCo via C++ ros2_control",
   "arxiv": null,
   "repo": "nvtoan0201-swe/humanoid-locomotion"
+ },
+ {
+  "title": "\u590d\u523b\u8bba\u6587SuperMimic: Scaling Humanoid Whole-Body Control  with One Differentiable World Model",
+  "arxiv": null,
+  "repo": "chiyuweifen-netizen/supermimic"
  }
 ]
