@@ -718,5 +718,20 @@
   "title": "Training and analysing walking policies for the Open Duck Mini v2 biped in MuJoCo (MJX/JAX), with reward and backlash ablations. reinforcement-learning  mujoco  robotics  legged-robots  jax  sim-to-real  locomotion  open-duck-mini",
   "arxiv": null,
   "repo": "Seydinaa17/open-duck-mini-v2-rl"
+ },
+ {
+  "title": "lineage",
+  "arxiv": null,
+  "repo": "keivalya/lineage"
+ },
+ {
+  "title": "TBD ",
+  "arxiv": null,
+  "repo": "gargrohin/whole-body-controller-basics"
+ },
+ {
+  "title": "A Lightweight Latent World Action Model with Flow Matching, Transformer-based World Prediction, and Dual-stage Attention-based Action Refinement.",
+  "arxiv": null,
+  "repo": "trailer437/LWAM-PVR"
  }
 ]
