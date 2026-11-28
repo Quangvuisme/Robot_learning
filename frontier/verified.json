@@ -227,14 +227,14 @@
   "unofficial_claim": false,
   "coming_soon": true,
   "usage": false,
-  "weights": true,
-  "len": 5440,
+  "weights": false,
+  "len": 5199,
   "evidence": [
-   "soon: ...ons (object masses, success criteria, evaluation scripts) - [ ] Training code - [ ] Pretrained weights - [ ] Sim2real deployment code  ##..."
+   "soon: ...ons (object masses, success criteria, evaluation scripts) - [ ] Sim2real deployment code  ## Citation  If you find our work useful for your research..."
   ],
   "head": "Heave-Ho: Decentralized Long-HorizonMulti-Humanoid Collaboration Ting-Hsuan Chen1&nbsp;&nbsp; Siheng Zhao1&Dagger;&nbsp;&nbsp; Han Jiang1&nbsp;&nbsp; Qi Pan1&nbsp;&nbsp; Louison Lu1 Jiaheng Luo1&nbsp;&nbsp; Henghui Bao1&",
   "tier": "S",
-  "why": "code not released yet (README says so)"
+  "why": "code coming soon"
  },
  {
   "title": "Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration",
@@ -4294,6 +4294,24 @@
    "unofficial: ...mately from the drawings in the rules document.  This is an unofficial reference and is not affiliated with the competition organi..."
   ],
   "head": " Humanoids 2026 Arena Map Interactive 3D, task-by-task map of the arena for the IEEE Humanoids 2026 Loco-Manipulation Challenge. Live: https://humanoids2026.polydesign3d.com - Three trials: Loco-Manipulation, Manipulatio",
+  "tier": "X",
+  "why": "README does not mention the paper"
+ },
+ {
+  "title": "Humanoid Project",
+  "arxiv": null,
+  "repo": "sudo-Erno/Tango-86",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": false,
+  "len": 3154,
+  "evidence": [],
+  "head": " Humanoide \u2013 brazo V3A Dise\u00f1o del brazo del humanoide de tesis: actuador cicloidal V3A (19:1 y 30:1), b\u00edcep, antebrazo y pinza. Las piezas se generan en Python con CadQuery y se exportan a STEP; dos macros de SolidWorks ",
   "tier": "X",
   "why": "README does not mention the paper"
  }

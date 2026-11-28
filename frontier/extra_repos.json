@@ -738,5 +738,10 @@
   "title": "Interactive 3D task-by-task map of the IEEE Humanoids 2026 Loco-Manipulation Challenge arena",
   "arxiv": null,
   "repo": "batuhanozer/humanoids2026-arena-map"
+ },
+ {
+  "title": "Humanoid Project",
+  "arxiv": null,
+  "repo": "sudo-Erno/Tango-86"
  }
 ]
