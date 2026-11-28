@@ -64,19 +64,8 @@
   "title": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
   "arxiv": "2611.26420",
   "repo": "BaiShuanghao/my_arXiv_daily",
-  "id_in_readme": true,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": true,
-  "len": 190305,
-  "evidence": [],
-  "head": " Updated on 2026.11.28 Usage instructions: here(./docs/README.mdusage) Table of Contents Robotic Manipulation Vision Language Action Model Humnaoid Imitation Learning Robotic Manipulation Publish DateTitleAuthorsPDFCode ",
-  "tier": "L",
-  "why": "list/site repo"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
@@ -2177,9 +2166,9 @@
   "coming_soon": false,
   "usage": true,
   "weights": false,
-  "len": 1729,
+  "len": 9320,
   "evidence": [],
-  "head": " Project 5: voice-controlled humanoid (ROS 2 Jazzy + Gazebo Harmonic) A Unitree G1+ (31 DoF) humanoid in simulation that copies you from a webcam (camera mode), executes spoken commands through a local LLM and text-to-mo",
+  "head": " Real-Time Human-to-Humanoid Motion Retargeting with Voice Control (Unitree G1) This project extends my MediaPipe gesture-controlled prosthetic hand from one hand to the full body. The hand project used a webcam and Medi",
   "tier": "B",
   "why": "paper cited + runnable usage, no explicit 'official' claim"
  },
