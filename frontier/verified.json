@@ -4185,5 +4185,12 @@
   "head": " coregold-usdt-vcc-physical-ai-robotics-rnd-team-billing-guide Following November 25, 2026 showcases of Physical AI architectures and humanoid robotics platforms, R&amp;D teams procuring overseas simulation tools, GPU re",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "Humanoid_Robot",
+  "arxiv": null,
+  "repo": "likithscs24-del/Humanoid_Robot",
+  "tier": "X",
+  "why": "no README or private"
  }
 ]
