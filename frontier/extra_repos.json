@@ -743,5 +743,10 @@
   "title": "Humanoid Project",
   "arxiv": null,
   "repo": "sudo-Erno/Tango-86"
+ },
+ {
+  "title": "Vision-Language-Action driving policy: imitation learning with a pretrained VLM backbone, evaluated closed-loop in CARLA (research, simulation only).",
+  "arxiv": null,
+  "repo": "krishbhagirath/drivevla"
  }
 ]

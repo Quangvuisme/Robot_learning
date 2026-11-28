@@ -4314,5 +4314,23 @@
   "head": " Humanoide \u2013 brazo V3A Dise\u00f1o del brazo del humanoide de tesis: actuador cicloidal V3A (19:1 y 30:1), b\u00edcep, antebrazo y pinza. Las piezas se generan en Python con CadQuery y se exportan a STEP; dos macros de SolidWorks ",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "Vision-Language-Action driving policy: imitation learning with a pretrained VLM backbone, evaluated closed-loop in CARLA (research, simulation only).",
+  "arxiv": null,
+  "repo": "krishbhagirath/drivevla",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 3847,
+  "evidence": [],
+  "head": " DriveVLA A Vision-Language-Action (VLA) driving policy learned by imitation, evaluated closed-loop in CARLA. \u26a0\ufe0f Research project, simulation only. Nothing here is safe or intended for use on a real vehicle. \ud83d\udea7 Status: pl",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  }
 ]
