@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 17:33Z",
+ "generated": "2026-11-28 18:03Z",
  "papers": [
   {
    "id": "2611.34936",
@@ -850,7 +850,7 @@
    "cat": "cs.CV",
    "comment": "Code: https://github.com/iPPLab/robodojo-mirror",
    "hf": {
-    "up": 33,
+    "up": 34,
     "repo": "https://github.com/iPPLab/robodojo-mirror",
     "stars": 11,
     "proj": "https://ipplab.github.io/robodojo-mirror"
