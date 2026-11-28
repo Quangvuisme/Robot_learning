@@ -1606,7 +1606,7 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 31404,
+  "len": 31168,
   "evidence": [],
   "head": " Awesome Embodied Benchmarks Awesome A curated, categorized list of benchmarks for robot learning and embodied AI \u2014 from classic simulation suites (Meta-World, RLBench, Habitat) to the newest VLA, humanoid, world-model-a",
   "tier": "L",
@@ -4196,12 +4196,12 @@
   "official_claim": false,
   "unofficial_claim": false,
   "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 17,
+  "usage": true,
+  "weights": true,
+  "len": 12639,
   "evidence": [],
-  "head": " Humanoid_Robot ",
-  "tier": "S",
-  "why": "mentions paper but no usage instructions"
+  "head": " you can paste into the model. Mass 3.147 kg (torso 1.349 kg, each leg \u2248 0.59 kg) Each leg is almost 19 % of the robot's mass, so the CoM shifts a lot when a leg swings. The gait sways the torso over the stance foot to c",
+  "tier": "B",
+  "why": "paper cited + runnable usage, no explicit 'official' claim"
  }
 ]
