@@ -4190,7 +4190,18 @@
   "title": "Humanoid_Robot",
   "arxiv": null,
   "repo": "likithscs24-del/Humanoid_Robot",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 17,
+  "evidence": [],
+  "head": " Humanoid_Robot ",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  }
 ]
