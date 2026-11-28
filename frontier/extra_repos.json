@@ -733,5 +733,10 @@
   "title": "A Lightweight Latent World Action Model with Flow Matching, Transformer-based World Prediction, and Dual-stage Attention-based Action Refinement.",
   "arxiv": null,
   "repo": "trailer437/LWAM-PVR"
+ },
+ {
+  "title": "Interactive 3D task-by-task map of the IEEE Humanoids 2026 Loco-Manipulation Challenge arena",
+  "arxiv": null,
+  "repo": "batuhanozer/humanoids2026-arena-map"
  }
 ]
