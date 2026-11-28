@@ -1532,7 +1532,7 @@
   "coming_soon": false,
   "usage": false,
   "weights": false,
-  "len": 38183,
+  "len": 38175,
   "evidence": [
    "official: ...B0%E6%8D%AE%E9%87%91%E6%A0%87%E5%87%86.md)**\uff08\u5177\u8eab\u667a\u80fd \u00b7 Ropedia Official Release \u00b7 GitHub & HuggingFace (arXiv:2611.17060) \u00b7 \u539f\u520a `2026-11-13`..."
   ],
@@ -4203,5 +4203,23 @@
   "head": " you can paste into the model. Mass 3.147 kg (torso 1.349 kg, each leg \u2248 0.59 kg) Each leg is almost 19 % of the robot's mass, so the CoM shifts a lot when a leg swings. The gait sways the torso over the stance foot to c",
   "tier": "B",
   "why": "paper cited + runnable usage, no explicit 'official' claim"
+ },
+ {
+  "title": "Unitree G1 walking, stairs and push recovery: mjlab teacher-student RL, ONNX policy transferred to Genesis and CPU MuJoCo via C++ ros2_control",
+  "arxiv": null,
+  "repo": "nvtoan0201-swe/humanoid-locomotion",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": false,
+  "len": 1098,
+  "evidence": [],
+  "head": " Humanoid Locomotion Walking, turning, stair-climbing and push-recovery policy for the 29-DoF Unitree G1. It is trained in mjlab, and the same ONNX policy runs unchanged in Genesis and in CPU MuJoCo behind a C++ ros2_con",
+  "tier": "X",
+  "why": "README does not mention the paper"
  }
 ]

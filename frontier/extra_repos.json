@@ -703,5 +703,10 @@
   "title": "Humanoid_Robot",
   "arxiv": null,
   "repo": "likithscs24-del/Humanoid_Robot"
+ },
+ {
+  "title": "Unitree G1 walking, stairs and push recovery: mjlab teacher-student RL, ONNX policy transferred to Genesis and CPU MuJoCo via C++ ros2_control",
+  "arxiv": null,
+  "repo": "nvtoan0201-swe/humanoid-locomotion"
  }
 ]
