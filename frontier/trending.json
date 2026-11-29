@@ -145,7 +145,7 @@
  },
  {
   "repo": "Roboparty/P-BFM",
-  "stars": 135,
+  "stars": 136,
   "pushed": "2026-11-17",
   "created": "2026-10-04",
   "desc": "Perceptive behavioral foundation models for terrain-adaptive humanoid control: motion tracking, goal reaching,",
@@ -201,7 +201,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 44,
+  "stars": 45,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
