@@ -82,14 +82,14 @@
  {
   "repo": "sou350121/VLA-Handbook",
   "stars": 799,
-  "pushed": "2026-11-28",
+  "pushed": "2026-11-29",
   "created": "2025-11-23",
   "desc": "本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。  不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
   "q": "vision-language-action"
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 715,
+  "stars": 718,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -113,7 +113,7 @@
  },
  {
   "repo": "Motphys/Uni-SuperMimic",
-  "stars": 321,
+  "stars": 322,
   "pushed": "2026-11-28",
   "created": "2026-10-22",
   "desc": "SuperMimic-UniLab: An Independent reproduction of SuperMimic on UniLab for whole-body humanoid motion tracking",
