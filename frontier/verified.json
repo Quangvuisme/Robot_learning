@@ -2462,8 +2462,19 @@
   "title": "High-throughput single-GPU inference and zero-padding dynamic-batching engine for Vision-Language-Action models (\u03c00.5, OpenVLA-OFT, LingBot-VLA2).",
   "arxiv": null,
   "repo": "X1Agu/VVLA",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 12742,
+  "evidence": [],
+  "head": " VVLA VVLA is a high-throughput single-GPU inference and dynamic-batching engine for Vision-Language-Action models. Demo Benchmarks Quick Start Support Install API VVLA is a comprehensive single-GPU inference and serving",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  },
  {
   "title": "Empirical benchmarking suite for Vision-Language-Action (VLA) models on the LeRobot SO-ARM 101 platform\u2014evaluating vision backbones (SigLIP vs. CLIP in SmolVLA), spatial patching tradeoffs, and edge inference latency.",
@@ -3465,8 +3476,22 @@
   "title": "Mini vision-language-action model on LIBERO-Goal: frozen SmolVLM2 backbone + action expert built from scratch, with language and regression vs. flow-matching ablations. Plus a DINO-WM world-model reproduction. Work in progress.",
   "arxiv": null,
   "repo": "codewithadityard/vla-two-embodiments",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": true,
+  "unofficial_claim": true,
+  "coming_soon": false,
+  "usage": false,
+  "weights": true,
+  "len": 12215,
+  "evidence": [
+   "official: ...cem.md`). The official `final_eval/success_rate` is 0.28. - The official code also evaluates after every CEM step (`eval_every: 1`). The ...",
+   "unofficial: ...ion? 2. **Project 2: DINO-WM on the Wall task.** This is a *reproduction of evaluation and planning with the official checkpoint; train..."
+  ],
+  "head": " vla-two-embodiments A one-week robot-learning study on a fixed budget: free Kaggle T4 GPUs, about 30 GPU-hours, plus a laptop for code only. 1. Project 1 (main): a mini vision-language-action policy on LIBERO-Goal. It u",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  },
  {
   "title": "DT-VLA \u4e2d\u6587\u7814\u7a76\u62a5\u544a\u4e0e\u4ea4\u4e92\u5f0f\u673a\u5668\u4eba\u6f14\u793a | Continual adaptation for vision-language-action models",
