@@ -793,5 +793,10 @@
   "title": "Backend-neutral legged walking templates.",
   "arxiv": null,
   "repo": "rsasaki0109/robot-locomotion"
+ },
+ {
+  "title": "A humanoid robotic simulation using MuJoCo",
+  "arxiv": null,
+  "repo": "ToxicVulcan/NeuroTech-Robotics-Hackathon-Team-Gold-diggers"
  }
 ]

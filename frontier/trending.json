@@ -49,7 +49,7 @@
  },
  {
   "repo": "unitreerobotics/xr_teleoperate",
-  "stars": 1743,
+  "stars": 1744,
   "pushed": "2026-11-17",
   "created": "2024-08-05",
   "desc": "This repository implements teleoperation of the Unitree humanoid robot using XR Devices.",
@@ -89,7 +89,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 720,
+  "stars": 721,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -185,7 +185,7 @@
  },
  {
   "repo": "bytepioneerX/Acp_supermimic_vibed",
-  "stars": 62,
+  "stars": 63,
   "pushed": "2026-11-05",
   "created": "2026-11-05",
   "desc": "ACP reproduction + SuperMimic for Unitree G1 humanoid locomotion, contact planning, parkour, and whole-body co",
