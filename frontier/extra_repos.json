@@ -773,5 +773,10 @@
   "title": "The website of\u300aMemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision\u300b",
   "arxiv": null,
   "repo": "Thu-WangMX/MemE-WAM"
+ },
+ {
+  "title": "Literature study of latent world models: JEPA planners, imagination RL, latent actions and benchmarks (2025-2026)",
+  "arxiv": null,
+  "repo": "darcywjoseph/lit-review-latent-world-models"
  }
 ]
