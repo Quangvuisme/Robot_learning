@@ -2248,19 +2248,8 @@
   "title": "Humano\u00efde taille enfant con\u00e7u module par module, actionneurs maison.",
   "arxiv": null,
   "repo": "JordvnK/Humanoide-uqtr",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 809,
-  "evidence": [],
-  "head": " Humano\u00efde Projet personnel de robot humano\u00efde, construit module par module, par Jordan Kevin Tatchinda, \u00e9tudiant en g\u00e9nie m\u00e9catronique \u00e0 l'UQTR. Objectif Un humano\u00efde de taille enfant (environ 1,25 m, 21 articulations) ",
   "tier": "X",
-  "why": "README does not mention the paper"
+  "why": "no README or private"
  },
  {
   "title": "CELOS LAB \uc2ec\ud654\uc2e4\uc2b5",
@@ -4480,5 +4469,23 @@
   "head": " ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation Jingxing Li et al., Arizona State University Paper: coming soon on arXiv Code: coming soon Overview 3D Gaussian world models let manip",
   "tier": "S",
   "why": "code coming soon"
+ },
+ {
+  "title": "Backend-neutral legged walking templates.",
+  "arxiv": null,
+  "repo": "rsasaki0109/robot-locomotion",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 2120,
+  "evidence": [],
+  "head": " robot-locomotion Backend-neutral legged walking templates. A footstep sequence in, a physically meaningful centre-of-mass trajectory out, deterministically and with no physics backend, renderer or ROS 2. - LIPM / DCM: L",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  }
 ]

@@ -788,5 +788,10 @@
   "title": "ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation. Paper coming soon on arXiv; code will be released.",
   "arxiv": null,
   "repo": "skill-diver/ActPrune"
+ },
+ {
+  "title": "Backend-neutral legged walking templates.",
+  "arxiv": null,
+  "repo": "rsasaki0109/robot-locomotion"
  }
 ]
