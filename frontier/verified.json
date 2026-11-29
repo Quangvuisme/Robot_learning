@@ -4127,9 +4127,9 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 7526,
+  "len": 7587,
   "evidence": [],
-  "head": " English \u00b7 \u7b80\u4f53\u4e2d\u6587(README.zh-CN.md) mjlab MuJoCo Python PyTorch WSL2 GPU Two ways to train the same kind of MLP policy for Microduck (Pollen Robotics), an 800 g, 25 cm bipedal duck robot: - PPO: model-free reinforcement lea",
+  "head": " English \u00b7 \u7b80\u4f53\u4e2d\u6587(README.zh-CN.md) mjlab MuJoCo Python PyTorch WSL2 GPU Motion tracking for Microduck (Pollen Robotics), an 800 g, 25 cm bipedal duck robot: one MLP policy, trained with PPO, that follows reference motions ",
   "tier": "X",
   "why": "README does not mention the paper"
  },
@@ -4277,8 +4277,21 @@
   "title": "Interactive 3D task-by-task map of the IEEE Humanoids 2026 Loco-Manipulation Challenge arena",
   "arxiv": null,
   "repo": "batuhanozer/humanoids2026-arena-map",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": true,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 2003,
+  "evidence": [
+   "unofficial: ...It is baked into `arena.json` in its zero pose.  This is an unofficial reference and is not affiliated with the competition organi..."
+  ],
+  "head": " Humanoids 2026 Arena Map Interactive 3D, task-by-task map of the arena for the IEEE Humanoids 2026 Loco-Manipulation Challenge. Live: https://humanoids2026.polydesign3d.com - Three trials (Loco-Manipulation, Manipulatio",
   "tier": "X",
-  "why": "no README or private"
+  "why": "README does not mention the paper"
  },
  {
   "title": "Humanoid Project",
