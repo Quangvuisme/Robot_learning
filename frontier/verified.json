@@ -4407,8 +4407,19 @@
   "title": "The website of\u300aMemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision\u300b",
   "arxiv": null,
   "repo": "Thu-WangMX/MemE-WAM",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 1288,
+  "evidence": [],
+  "head": " MemE-WAM project website Project page: https://thu-wangmx.github.io/MemE-WAM/ Model and training code: https://github.com/Thu-WangMX/MemE-WAM-Memory-Efficient-World-Action-Models- Static HTML/CSS/JavaScript. No build, e",
   "tier": "X",
-  "why": "no README or private"
+  "why": "README does not mention the paper"
  },
  {
   "title": "Literature study of latent world models: JEPA planners, imagination RL, latent actions and benchmarks (2025-2026)",
@@ -4519,5 +4530,23 @@
   "head": " RoboFL: Federated Expert Assembly for World Action Models arXiv Python 3.10 PyTorch 2.7.1 RoboTwin 2.0 PyTorch implementation of RoboFL for federated training and simulation evaluation on RoboTwin 2.0, built on InternVL",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "Thunder 16-DoF wheeled-legged quadruped MoE-CTS locomotion on Isaac Lab 3.0 / Newton (MJWarp)",
+  "arxiv": null,
+  "repo": "Kitjesen/thunder_rl_lab",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 5439,
+  "evidence": [],
+  "head": " thunder_rl_lab Python 3.12 Isaac Lab 3.0 Physics: Newton / MJWarp Standalone Isaac Lab 3 / Newton training, evaluation, and deployment package for the Thunder 16-DoF wheeled-legged quadruped (Thunder-Newpose-Newton3-Fre",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  }
 ]

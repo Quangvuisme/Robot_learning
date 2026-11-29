@@ -803,5 +803,10 @@
   "title": "PyTorch implementation of RoboFL: Federated Expert Assembly for World Action Models on RoboTwin 2.0",
   "arxiv": null,
   "repo": "RoyZry98/RoboFL-Pytorch"
+ },
+ {
+  "title": "Thunder 16-DoF wheeled-legged quadruped MoE-CTS locomotion on Isaac Lab 3.0 / Newton (MJWarp)",
+  "arxiv": null,
+  "repo": "Kitjesen/thunder_rl_lab"
  }
 ]
