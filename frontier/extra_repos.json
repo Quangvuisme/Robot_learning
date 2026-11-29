@@ -778,5 +778,15 @@
   "title": "Literature study of latent world models: JEPA planners, imagination RL, latent actions and benchmarks (2025-2026)",
   "arxiv": null,
   "repo": "darcywjoseph/lit-review-latent-world-models"
+ },
+ {
+  "title": "A modified version of ProfessorNova's PPO-Humanoid repository https://github.com/ProfessorNova/PPO-Humanoid",
+  "arxiv": null,
+  "repo": "Toronto-Humanoid-Robotics-Club/PPO-Humanoid"
+ },
+ {
+  "title": "ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation. Paper coming soon on arXiv; code will be released.",
+  "arxiv": null,
+  "repo": "skill-diver/ActPrune"
  }
 ]
