@@ -4456,19 +4456,8 @@
   "title": "Literature study of latent world models: JEPA planners, imagination RL, latent actions and benchmarks (2025-2026)",
   "arxiv": null,
   "repo": "darcywjoseph/lit-review-latent-world-models",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": true,
-  "len": 51224,
-  "evidence": [],
-  "head": " Latent World Models Study This is a survey of 21 works on latent world models, mostly from 2025 and 2026, detailing how models that predict the future in a learned embedding space rather than in pixels are trained, how ",
   "tier": "X",
-  "why": "README does not mention the paper"
+  "why": "no README or private"
  },
  {
   "title": "A modified version of ProfessorNova's PPO-Humanoid repository https://github.com/ProfessorNova/PPO-Humanoid",
@@ -4638,6 +4627,24 @@
   "len": 15,
   "evidence": [],
   "head": " oppa-humanoid",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "Fusion of AlphaZero/Go (KataGo) and SIMA\u20112 style Vision\u2011Language\u2011Action agents (OpenVLA, LightZero, Cradle). Open\u2011source template with submodules and example integration script.",
+  "arxiv": null,
+  "repo": "REDA-android/alpha-zero-vla-fusion",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 202,
+  "evidence": [],
+  "head": " alpha-zero-vla-fusion Fusion of AlphaZero/Go (KataGo) and SIMA\u20112 style Vision\u2011Language\u2011Action agents (OpenVLA, LightZero, Cradle). Open\u2011source template with submodules and example integration script. ",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
  }

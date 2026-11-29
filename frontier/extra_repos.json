@@ -833,5 +833,10 @@
   "title": "Build an action-conditioned Joint Embedding Predictive Architecture (JEPA) world model in pure PyTorch. An encoder and EMA target learn collapse-resistant latents of a 2D room via VICReg, a predictor rolls dynamics in embedding space, and acting is random-shooting MPC toward goal embeddings. No decoder, no pixels, no learned policy.",
   "arxiv": null,
   "repo": "Ulionhuni/jepa-world-model-from-scratch"
+ },
+ {
+  "title": "Fusion of AlphaZero/Go (KataGo) and SIMA\u20112 style Vision\u2011Language\u2011Action agents (OpenVLA, LightZero, Cradle). Open\u2011source template with submodules and example integration script.",
+  "arxiv": null,
+  "repo": "REDA-android/alpha-zero-vla-fusion"
  }
 ]
