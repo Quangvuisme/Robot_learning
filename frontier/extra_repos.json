@@ -823,5 +823,10 @@
   "title": "Interactive robotics roadmap for Jetson, ROS 2, navigation, and vision-language-action models",
   "arxiv": null,
   "repo": "matedev01/robotics-roadmap"
+ },
+ {
+  "title": "oppa-humanoid",
+  "arxiv": null,
+  "repo": "varilltosh/oppa-humanoid"
  }
 ]
