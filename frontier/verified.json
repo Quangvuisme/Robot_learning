@@ -2173,7 +2173,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": false,
-  "len": 9320,
+  "len": 10586,
   "evidence": [],
   "head": " Real-Time Human-to-Humanoid Motion Retargeting with Voice Control (Unitree G1) This project extends my MediaPipe gesture-controlled prosthetic hand from one hand to the full body. The hand project used a webcam and Medi",
   "tier": "B",
