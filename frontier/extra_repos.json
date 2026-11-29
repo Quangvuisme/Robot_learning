@@ -808,5 +808,10 @@
   "title": "Thunder 16-DoF wheeled-legged quadruped MoE-CTS locomotion on Isaac Lab 3.0 / Newton (MJWarp)",
   "arxiv": null,
   "repo": "Kitjesen/thunder_rl_lab"
+ },
+ {
+  "title": "VLM(Vision-Language Model)\uc744 \uba3c\uc800 \uc775\ud788\uace0 VLA(Vision-Language-Action)\ub85c \ud655\uc7a5\ud558\ub294 8\uc8fc \ucee4\ub9ac\ud058\ub7fc.",
+  "arxiv": null,
+  "repo": "pjhool/vlm2vla"
  }
 ]
