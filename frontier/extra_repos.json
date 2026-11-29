@@ -813,5 +813,15 @@
   "title": "VLM(Vision-Language Model)\uc744 \uba3c\uc800 \uc775\ud788\uace0 VLA(Vision-Language-Action)\ub85c \ud655\uc7a5\ud558\ub294 8\uc8fc \ucee4\ub9ac\ud058\ub7fc.",
   "arxiv": null,
   "repo": "pjhool/vlm2vla"
+ },
+ {
+  "title": "AI-assisted personal hobby and learning project for humanoid robotics simulation and contract audits.",
+  "arxiv": null,
+  "repo": "dylanstechmann/humanoid-robotics"
+ },
+ {
+  "title": "Interactive robotics roadmap for Jetson, ROS 2, navigation, and vision-language-action models",
+  "arxiv": null,
+  "repo": "matedev01/robotics-roadmap"
  }
 ]

@@ -4517,19 +4517,8 @@
   "title": "PyTorch implementation of RoboFL: Federated Expert Assembly for World Action Models on RoboTwin 2.0",
   "arxiv": null,
   "repo": "RoyZry98/RoboFL-Pytorch",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": true,
-  "len": 5556,
-  "evidence": [],
-  "head": " RoboFL: Federated Expert Assembly for World Action Models arXiv Python 3.10 PyTorch 2.7.1 RoboTwin 2.0 Overview RoboFL trains LoRA adapters on task-partitioned client data and assembles them into a routed expert pool on",
   "tier": "X",
-  "why": "README does not mention the paper"
+  "why": "no README or private"
  },
  {
   "title": "Thunder 16-DoF wheeled-legged quadruped MoE-CTS locomotion on Isaac Lab 3.0 / Newton (MJWarp)",
@@ -4566,5 +4555,30 @@
   "head": " VLM \u2192 VLA 8\uc8fc \ud559\uc2b5 \ud504\ub85c\uc81d\ud2b8 VLM(Vision-Language Model)\uc744 \uba3c\uc800 \uc775\ud788\uace0 VLA(Vision-Language-Action)\ub85c \ud655\uc7a5\ud558\ub294 8\uc8fc \ucee4\ub9ac\ud058\ub7fc. \ucee4\ub9ac\ud058\ub7fc\uacfc GPU \uc804\ub7b5\uc740 VLA VLM \ud559\uc2b5 \uc124\uba85.pdf\ub97c \ub530\ub978\ub2e4. - \ub85c\uceec GPU: GTX 1060 6GB \u2014 \uac1c\ubc1c/\ub514\ubc84\uae45/\uc18c\ud615 \ubaa8\ub378 \uc2e4\uc2b5 \uc804\uc6a9 (Week 1~3, 6) - \ud074\ub77c\uc6b0\ub4dc GPU: Kaggle GPU T",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "AI-assisted personal hobby and learning project for humanoid robotics simulation and contract audits.",
+  "arxiv": null,
+  "repo": "dylanstechmann/humanoid-robotics",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 4183,
+  "evidence": [],
+  "head": " Humanoid Robotics This personal hobby and learning project is the coordination layer for humanoid robot concepts used across the owner's farm, habitat, construction, laboratory and research-software projects. Developmen",
+  "tier": "X",
+  "why": "README does not mention the paper"
+ },
+ {
+  "title": "Interactive robotics roadmap for Jetson, ROS 2, navigation, and vision-language-action models",
+  "arxiv": null,
+  "repo": "matedev01/robotics-roadmap",
+  "tier": "X",
+  "why": "no README or private"
  }
 ]
