@@ -1,4 +1,4 @@
-Counter({'L': 82, 'X': 68, 'S': 47, 'B': 43, 'R': 4, 'A': 1})
+Counter({'L': 81, 'X': 73, 'S': 48, 'B': 42, 'R': 5, 'A': 1})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -39,7 +39,6 @@ B pramodpjingade/HumanoidAI-IdentityFusion | HumanoidAI-IdentityFusion | paper c
 B axelmnts/legged_locomotion | legged_locomotion | paper cited + runnable usage, no explicit 'official' claim 
 B MaochengBai/BALI-Drive | Bidirectional Action-Latent Interaction with  | paper cited + runnable usage, no explicit 'official' claim 
 B GIlbertoRCP/Humanoid-locomotion | Humanoid-locomotion | paper cited + runnable usage, no explicit 'official' claim | weights
-B lksk-bit/legged-manipulation_unilab-2PWBC | 2PWBC (2 Policy Whole-Body Control) coordinat | paper cited + runnable usage, no explicit 'official' claim | weights
 B ludperrier/IDM-JEPA | IDM-JEPA: semi-supervised action inference vi | paper cited + runnable usage, no explicit 'official' claim | weights
 B 121400-cheng/supermimic-g1-wbc | Omnidirectional RL Whole-Body Control & Share | paper cited + runnable usage, no explicit 'official' claim | weights
 B LudwigWangMu/contact-graph-action-responses | Paired action responses in contact-graph worl | paper cited + runnable usage, no explicit 'official' claim 
@@ -47,3 +46,4 @@ B shaolonl-16/LeanWAM-code | LeanWAM: Learning Latent World Action Models  | pap
 B danielgaskins/sycophantic-world-models | Zero-Decode SAE Circuit Breakers for Action-M | paper cited + runnable usage, no explicit 'official' claim | weights
 B nguyeudinhhaduong/world-model-action- | world-model-action- | paper cited + runnable usage, no explicit 'official' claim | weights
 B likithscs24-del/Humanoid_Robot | Humanoid_Robot | paper cited + runnable usage, no explicit 'official' claim | weights
+R hly000/gr00t-bonsai | Fine-tune NVIDIA Isaac-GR00T N1.7 on a single | reproduction/unofficial | weights

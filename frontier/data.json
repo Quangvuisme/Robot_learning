@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 23:33Z",
+ "generated": "2026-11-29 00:04Z",
  "items": [
   {
    "section": "Manipulation",
@@ -15,7 +15,7 @@
     "issues": 0,
     "pushed": "2026-11-25",
     "created": "2026-11-25",
-    "spd": 5.0,
+    "spd": 3.75,
     "license": null,
     "full": "zyjOrz/FineDex"
    }
@@ -257,7 +257,7 @@
     "issues": 0,
     "pushed": "2026-11-20",
     "created": "2026-11-17",
-    "spd": 1.73,
+    "spd": 1.58,
     "license": null,
     "full": "engineai-robotics/Awaken-HI"
    }
@@ -325,7 +325,7 @@
     "issues": 0,
     "pushed": "2026-11-25",
     "created": "2026-11-18",
-    "spd": 1.0,
+    "spd": 0.91,
     "license": "MIT",
     "full": "haraduka/qddmm"
    }
@@ -911,13 +911,6 @@
    "url": "https://arxiv.org/abs/2611.10994",
    "title": "RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning",
    "website": "https://bitrobot-foundation.github.io/robomocap/"
-  },
-  {
-   "section": "Human Motion Analysis and Synthesis",
-   "venue": "arXiv",
-   "date": "2026-10-14",
-   "url": "https://arxiv.org/abs/2610.19635",
-   "title": "Eye, Robot: Learning Expressive Gaze Dynamics via a VLM-Guided Transformer-VAE, [CoRL 2026](https://openreview.net/forum?id=aILPNAxgHb)"
   }
  ]
 }

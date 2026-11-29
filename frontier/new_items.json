@@ -1,4 +1,25 @@
 {
  "papers": [],
- "repos": []
+ "repos": [
+  {
+   "title": "Fine-tune NVIDIA Isaac-GR00T N1.7 on a single 24 GB GPU: low-memory AdamW, multi-noise flow matching, Lance streaming from S3/GCS and Spot resume that restores the data order.",
+   "arxiv": null,
+   "repo": "hly000/gr00t-bonsai",
+   "id_in_readme": false,
+   "title_in_readme": false,
+   "name_in_readme": true,
+   "official_claim": false,
+   "unofficial_claim": true,
+   "coming_soon": false,
+   "usage": true,
+   "weights": true,
+   "len": 13463,
+   "evidence": [
+    "unofficial: ....org/licenses/by/4.0/).  This project is independent and is not affiliated with or endorsed by NVIDIA or LanceDB. ..."
+   ],
+   "head": " gr00t-bonsai Fine-tune NVIDIA GR00T N1.7 on one 24 GB GPU NVIDIA recommends 40 GB+ to fine-tune GR00T N1.7: the default recipe peaks at 37 GB. This repo runs it in 18 GB on an RTX 4090, at the same batch of 32. English ",
+   "tier": "R",
+   "why": "reproduction/unofficial"
+  }
+ ]
 }

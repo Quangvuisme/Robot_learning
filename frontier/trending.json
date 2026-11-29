@@ -201,7 +201,7 @@
  },
  {
   "repo": "openrobokit/retargetingkit",
-  "stars": 41,
+  "stars": 42,
   "pushed": "2026-11-06",
   "created": "2026-10-30",
   "desc": "Maps live or recorded human motion to robot hands, arms, and humanoids.",

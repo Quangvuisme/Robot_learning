@@ -748,5 +748,30 @@
   "title": "Vision-Language-Action driving policy: imitation learning with a pretrained VLM backbone, evaluated closed-loop in CARLA (research, simulation only).",
   "arxiv": null,
   "repo": "krishbhagirath/drivevla"
+ },
+ {
+  "title": "Paired Unitree G1 lateral push recovery experiments in MuJoCo",
+  "arxiv": null,
+  "repo": "Nipitpon-Phumchoedchan/humanoid-sim"
+ },
+ {
+  "title": "Proof-of-concept testing whether external, persistent memory helps a Vision-Language-Action model on long-horizon robot tasks. \u03c00.5 / Comet on BEHAVIOR-1K (Isaac Sim 6.0.1, R1Pro robot): no memory vs object map, CLIP picture memory and room memory. Code, runs, evidence and report.",
+  "arxiv": null,
+  "repo": "SanaJayaKrishna/vla-memory-poc"
+ },
+ {
+  "title": "Where does a VLA spend its computation, and what can be removed? Closed-loop study of SmolVLA on LIBERO: latency injection, per-component quantization, flow-matching steps, language following.",
+  "arxiv": null,
+  "repo": "MZUI3/vla-lite"
+ },
+ {
+  "title": "Fine-tune NVIDIA Isaac-GR00T N1.7 on a single 24 GB GPU: low-memory AdamW, multi-noise flow matching, Lance streaming from S3/GCS and Spot resume that restores the data order.",
+  "arxiv": null,
+  "repo": "hly000/gr00t-bonsai"
+ },
+ {
+  "title": "The website of\u300aMemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision\u300b",
+  "arxiv": null,
+  "repo": "Thu-WangMX/MemE-WAM"
  }
 ]

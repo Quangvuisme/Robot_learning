@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28 23:33Z",
+ "generated": "2026-11-29 00:04Z",
  "papers": [
   {
    "id": "2611.34936",
@@ -849,12 +849,6 @@
    "abstract": "Can a simple mirror expose the limitations of today's robotic manipulation policies? Inspired by the mirror self-recognition test in animal cognition, we investigate whether robot policies can reliably manipulate physical objects in scenes containing their reflections. We introduce RoboDojo-Mirror, ",
    "cat": "cs.CV",
    "comment": "Code: https://github.com/iPPLab/robodojo-mirror",
-   "hf": {
-    "up": 34,
-    "repo": "https://github.com/iPPLab/robodojo-mirror",
-    "stars": 11,
-    "proj": "https://ipplab.github.io/robodojo-mirror"
-   },
    "code_in_text": [
     "https://github.com/iPPLab/robodojo-mirror"
    ]
@@ -1022,12 +1016,6 @@
    "abstract": "Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/failure feedback provides little information about where policies encounter bottlenecks. Moreover, repeated full-task rollout",
    "cat": "cs.RO",
    "comment": "27 pages, 15 figures",
-   "hf": {
-    "up": 2,
-    "repo": "https://github.com/ReFocus-Robotics/ReFocus",
-    "stars": 3,
-    "proj": "https://refocus-robotics.github.io/"
-   },
    "code_in_text": []
   },
   {
@@ -1447,12 +1435,6 @@
    "abstract": "While text-driven body motion generation has matured, pure-hand synthesis remains bottlenecked by data. Existing datasets often treat hands as rigid end-effectors, lack fine-grained captions, or are too limited in scale to support robust generalization. We introduce RoMo Hands, an in-the-wild, text-",
    "cat": "cs.CV",
    "comment": "Accepted to NeurIPS 2026. Project page: https://romodataset.github.io/romo-hands/ Dataset: https://huggingface.co/datasets/RoMoDataset/RoMo-Hands",
-   "hf": {
-    "up": 1,
-    "repo": "https://github.com/RoMoDataset/motion-toolbox",
-    "stars": 30,
-    "proj": "https://romodataset.github.io/romo-hands/"
-   },
    "code_in_text": []
   },
   {
@@ -1656,12 +1638,6 @@
    "abstract": "Model alignment is the primary safety and security mechanism for enforcing refusal of malicious prompts in modern foundation models; yet, existing adversarial evaluations implicitly assume underlying hardware integrity. In this paper, we present FATCAT, the first physical fault-injection attacks cap",
    "cat": "cs.CR",
    "comment": "",
-   "hf": {
-    "up": 2,
-    "repo": null,
-    "stars": null,
-    "proj": null
-   },
    "code_in_text": []
   },
   {
@@ -1733,12 +1709,6 @@
    "abstract": "Robotic manipulation policies can improve action prediction by anticipating how objects move and how their spatial relationships change. World Action Models (WAMs) learn to predict future visual observations, but their training objectives typically leave the underlying 3D geometric transitions impli",
    "cat": "cs.RO",
    "comment": "Project website: https://anson2333.github.io/foresight-forcing",
-   "hf": {
-    "up": 1,
-    "repo": "https://github.com/anson2333/ForesightForcing",
-    "stars": 7,
-    "proj": "https://anson2333.github.io/foresight-forcing/"
-   },
    "code_in_text": []
   },
   {
