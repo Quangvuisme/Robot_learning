@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 06:33Z",
+ "generated": "2026-11-29 08:04Z",
  "papers": [
   {
    "id": "2611.34936",
@@ -76,7 +76,7 @@
    "hf": {
     "up": 23,
     "repo": "https://github.com/iPPLab/HOG-WAM",
-    "stars": 6,
+    "stars": 7,
     "proj": null
    },
    "code_in_text": [
@@ -112,7 +112,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 1,
+    "up": 2,
     "repo": null,
     "stars": null,
     "proj": "https://serenos.github.io/solve-website"
@@ -784,7 +784,7 @@
    "cat": "cs.RO",
    "comment": "23 pages, 9 figures, 7 tables. Project page: https://vme0522.github.io/PyRUA-Dex/",
    "hf": {
-    "up": 43,
+    "up": 44,
     "repo": null,
     "stars": null,
     "proj": "https://vme0522.github.io/PyRUA-Dex/"

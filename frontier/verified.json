@@ -498,7 +498,7 @@
   "weights": true,
   "len": 1629580,
   "evidence": [],
-  "head": " Updated on 2026.11.28 Usage instructions: here(./docs/README.mdusage) Table of Contents Planning & Control End-to-end Driving Prediction Autonomous Driving Simulation Perception Planning & Control Publish DateTitleAutho",
+  "head": " Updated on 2026.11.29 Usage instructions: here(./docs/README.mdusage) Table of Contents Planning & Control End-to-end Driving Prediction Autonomous Driving Simulation Perception Planning & Control Publish DateTitleAutho",
   "tier": "L",
   "why": "list/site repo"
  },
@@ -4127,7 +4127,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 7722,
+  "len": 8307,
   "evidence": [],
   "head": " English \u00b7 \u7b80\u4f53\u4e2d\u6587(README.zh-CN.md) mjlab MuJoCo Python PyTorch WSL2 GPU What is this project: motion tracking on Microduck (Pollen Robotics' bipedal duck robot, 800 g, 25 cm tall). We give it a reference motion (walking fo",
   "tier": "X",
@@ -4407,19 +4407,8 @@
   "title": "The website of\u300aMemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision\u300b",
   "arxiv": null,
   "repo": "Thu-WangMX/MemE-WAM",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 1288,
-  "evidence": [],
-  "head": " MemE-WAM project website Project page: https://thu-wangmx.github.io/MemE-WAM/ Model and training code: https://github.com/Thu-WangMX/MemE-WAM-Memory-Efficient-World-Action-Models- Static HTML/CSS/JavaScript. No build, e",
   "tier": "X",
-  "why": "README does not mention the paper"
+  "why": "no README or private"
  },
  {
   "title": "Literature study of latent world models: JEPA planners, imagination RL, latent actions and benchmarks (2025-2026)",
@@ -4512,5 +4501,23 @@
   "head": " NeuroTech-Robotics-Hackathon-Team-Gold-diggers A humanoid robotic simulation using MuJoCo ------------------------------------------------ Level 1 \u2014 Balance and Lift One Leg (L1) 1. What this program is meant to show Th",
   "tier": "B",
   "why": "paper cited + runnable usage, no explicit 'official' claim"
+ },
+ {
+  "title": "PyTorch implementation of RoboFL: Federated Expert Assembly for World Action Models on RoboTwin 2.0",
+  "arxiv": null,
+  "repo": "RoyZry98/RoboFL-Pytorch",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 7073,
+  "evidence": [],
+  "head": " RoboFL: Federated Expert Assembly for World Action Models arXiv Python 3.10 PyTorch 2.7.1 RoboTwin 2.0 PyTorch implementation of RoboFL for federated training and simulation evaluation on RoboTwin 2.0, built on InternVL",
+  "tier": "X",
+  "why": "README does not mention the paper"
  }
 ]

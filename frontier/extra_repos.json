@@ -798,5 +798,10 @@
   "title": "A humanoid robotic simulation using MuJoCo",
   "arxiv": null,
   "repo": "ToxicVulcan/NeuroTech-Robotics-Hackathon-Team-Gold-diggers"
+ },
+ {
+  "title": "PyTorch implementation of RoboFL: Federated Expert Assembly for World Action Models on RoboTwin 2.0",
+  "arxiv": null,
+  "repo": "RoyZry98/RoboFL-Pytorch"
  }
 ]
