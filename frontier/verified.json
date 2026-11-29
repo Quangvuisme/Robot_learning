@@ -202,19 +202,8 @@
   "title": "QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots",
   "arxiv": "2611.24279",
   "repo": "haraduka/qddmm",
-  "id_in_readme": true,
-  "title_in_readme": true,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 4162,
-  "evidence": [],
-  "head": " QDD-MM: Quasi-Direct-Drive Muscle Module A simple and compact open-source muscle module for tendon-driven robots, combining a quasi-direct-drive motor with configurable wire routing and parallel or series module connect",
-  "tier": "S",
-  "why": "mentions paper but no usage instructions"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration",
@@ -1985,19 +1974,8 @@
   "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
   "arxiv": "2611.26444",
   "repo": "Mind2Act/Mind2Act_World",
-  "id_in_readme": true,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": true,
-  "len": 14939,
-  "evidence": [],
-  "head": " \ud83d\udcc4 Paper \ud83c\udf10 Webpage \ud83c\udfc6 Leaderboard \ud83e\udde9 Benchmark \ud83e\ude7a Diagnosis \ud83d\udcd6 Document \ud83e\udd17 Data &nbsp; &nbsp; &nbsp; &nbsp; https://github.com/user-attachments/assets/d83241f1-bab5-4015-8894-484402551eca The full 1080p version is on the webp",
-  "tier": "B",
-  "why": "paper cited + runnable usage, no explicit 'official' claim"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control",
@@ -3873,21 +3851,8 @@
   "title": "Survey of Vision-Language (VLM) and Vision-Language-Action (VLA) models for scene understanding and reasoning in autonomous driving: paper list, taxonomy, benchmark results, and controlled comparisons.",
   "arxiv": null,
   "repo": "binayksingh/From-Seeing-to-Driving",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": true,
-  "usage": false,
-  "weights": false,
-  "len": 25730,
-  "evidence": [
-   "soon: ... from the original papers; no model was re-run.  > \ud83d\udcc4 Paper: coming soon. If you find this repository useful, please consider citing..."
-  ],
-  "head": " From Seeing to Driving: A Survey of Vision-Language and Vision-Language-Action Models for Scene Understanding and Reasoning in Autonomous Driving Binay Kumar Singh and Niels Da Vitoria Lobo Department of Computer Scienc",
-  "tier": "S",
-  "why": "code coming soon"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "LoRA post-train of NVIDIA DreamZero (world-action model) on the MolmoAct2 BimanualYAM split, trained on Modal; three-model-family comparison vs pi0.5 and GR00T N1.7",
