@@ -4525,9 +4525,9 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 7073,
+  "len": 5881,
   "evidence": [],
-  "head": " RoboFL: Federated Expert Assembly for World Action Models arXiv Python 3.10 PyTorch 2.7.1 RoboTwin 2.0 PyTorch implementation of RoboFL for federated training and simulation evaluation on RoboTwin 2.0, built on InternVL",
+  "head": " RoboFL: Federated Expert Assembly for World Action Models arXiv Python 3.10 PyTorch 2.7.1 RoboTwin 2.0 Overview RoboFL trains LoRA adapters on task-partitioned client data and assembles them into a routed expert pool on",
   "tier": "X",
   "why": "README does not mention the paper"
  },
