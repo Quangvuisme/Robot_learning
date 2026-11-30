@@ -1,47 +1,65 @@
 {
  "papers": [
   {
-   "id": "2611.35161",
-   "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
-   "date": "2026-11-25",
+   "id": "2611.36064",
+   "title": "TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics",
+   "date": "2026-11-26",
    "authors": [
-    "Jayaraman J. Thiagarajan",
-    "Rushil Anirudh",
-    "Bharathan Balaji"
+    "Haibo Hu",
+    "Weilan Wang",
+    "Qiao Li",
+    "Nan Guan"
    ],
-   "abstract": "Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objec",
+   "abstract": "Low-latency inference is essential for deploying autoregressive vision-language-action (VLA) models in robotic manipulation. However, existing acceleration methods often reduce computation without fully addressing the serial dependencies of action generation. We introduce TrailBlazer-R, an approxima",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2611.35124",
-   "title": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
-   "date": "2026-11-25",
+   "id": "2611.36009",
+   "title": "Speculative Action Generation for World Action Models",
+   "date": "2026-11-26",
    "authors": [
-    "Max Burns",
-    "Maisha Khanum",
-    "Ethan T. Le",
-    "Lilian A. Olukutukei"
+    "Lingkun Xiu",
+    "Xiaobo Wang",
+    "Bingwen Wei",
+    "Ruoyu Zhao"
    ],
-   "abstract": "Out-of-lab joint estimation systems primarily rely on IMUs, posing a significant challenge for long-term motion tracking due to drift. To explore this challenge, we present Argus, an open-source wearable for prototyping visual-inertial human motion tracking algorithms. Each Argus module is composed ",
+   "abstract": "World Action Models (WAMs) have shown strong capabilities in robotic manipulation by jointly predicting actions and future visual observations. However, iterative denoising incurs high inference latency, hindering continuous robot control in real time. Although recent methods have reduced the cost o",
    "cat": "cs.RO",
-   "comment": "Maisha Khanum and Max Burns contributed equally to this work and are listed in random order. 7 pages, 11 figures. This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+   "comment": "21 pages, 4 figures. Project page: https://sag-wam.github.io/",
    "code_in_text": []
   },
   {
-   "id": "2611.35081",
-   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-   "date": "2026-11-25",
+   "id": "2611.35981",
+   "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+   "date": "2026-11-26",
    "authors": [
-    "Mingxiao Li",
-    "Zhijian Shu",
-    "Wei Yin",
-    "Jiawei Xu"
+    "Yuchen Sun",
+    "Haoyu Wang",
+    "Hang Zhang",
+    "Qihang Yan"
    ],
-   "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as",
+   "abstract": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context c",
+   "cat": "cs.RO",
+   "comment": "Code: https://github.com/embodied-manipulation/stage-robotics",
+   "code_in_text": [
+    "https://github.com/embodied-manipulation/stage-robotics"
+   ]
+  },
+  {
+   "id": "2611.35954",
+   "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+   "date": "2026-11-26",
+   "authors": [
+    "Zhenyu Wei",
+    "Haoyang Luo",
+    "Chixuan Zhang",
+    "Guo Chen"
+   ],
+   "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal ",
    "cat": "cs.CV",
-   "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
+   "comment": "Accepted at NeurIPS 2026. 17 pages, 8 figures, 5 tables",
    "code_in_text": []
   }
  ],

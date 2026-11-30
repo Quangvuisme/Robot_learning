@@ -1,6 +1,68 @@
 {
- "generated": "2026-11-30 02:33Z",
+ "generated": "2026-11-30 03:03Z",
  "papers": [
+  {
+   "id": "2611.36064",
+   "title": "TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics",
+   "date": "2026-11-26",
+   "authors": [
+    "Haibo Hu",
+    "Weilan Wang",
+    "Qiao Li",
+    "Nan Guan"
+   ],
+   "abstract": "Low-latency inference is essential for deploying autoregressive vision-language-action (VLA) models in robotic manipulation. However, existing acceleration methods often reduce computation without fully addressing the serial dependencies of action generation. We introduce TrailBlazer-R, an approxima",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36009",
+   "title": "Speculative Action Generation for World Action Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Lingkun Xiu",
+    "Xiaobo Wang",
+    "Bingwen Wei",
+    "Ruoyu Zhao"
+   ],
+   "abstract": "World Action Models (WAMs) have shown strong capabilities in robotic manipulation by jointly predicting actions and future visual observations. However, iterative denoising incurs high inference latency, hindering continuous robot control in real time. Although recent methods have reduced the cost o",
+   "cat": "cs.RO",
+   "comment": "21 pages, 4 figures. Project page: https://sag-wam.github.io/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35981",
+   "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+   "date": "2026-11-26",
+   "authors": [
+    "Yuchen Sun",
+    "Haoyu Wang",
+    "Hang Zhang",
+    "Qihang Yan"
+   ],
+   "abstract": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context c",
+   "cat": "cs.RO",
+   "comment": "Code: https://github.com/embodied-manipulation/stage-robotics",
+   "code_in_text": [
+    "https://github.com/embodied-manipulation/stage-robotics"
+   ]
+  },
+  {
+   "id": "2611.35954",
+   "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+   "date": "2026-11-26",
+   "authors": [
+    "Zhenyu Wei",
+    "Haoyang Luo",
+    "Chixuan Zhang",
+    "Guo Chen"
+   ],
+   "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal ",
+   "cat": "cs.CV",
+   "comment": "Accepted at NeurIPS 2026. 17 pages, 8 figures, 5 tables",
+   "code_in_text": []
+  },
   {
    "id": "2611.35507",
    "title": "SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices",
@@ -1553,6 +1615,12 @@
    "abstract": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be r",
    "cat": "cs.CV",
    "comment": "Project Page: https://shaolonl-16.github.io/leanwam/",
+   "hf": {
+    "up": 1,
+    "repo": "https://github.com/shaolonl-16/LeanWAM-code",
+    "stars": null,
+    "proj": "https://shaolonl-16.github.io/leanwam/"
+   },
    "code_in_text": []
   },
   {
@@ -1724,63 +1792,6 @@
     "Yitong Zhu"
    ],
    "abstract": "Long-horizon robotic manipulation demands reliable execution across interdependent stages, yet standalone World-Action Models (WAMs) suffer from compounding physical errors, while stateless Vision-Language Model (VLM) supervision incurs prohibitive chunkwise latency and lacks 3D spatial persistence.",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31129",
-   "title": "FATCAT: Fault Injection Attacks Targeting Chip-level Alignment",
-   "date": "2026-11-23",
-   "authors": [
-    "Peter Horvath",
-    "Ilia Shumailov",
-    "Zhuoran Liu",
-    "Lukasz Chmielewski"
-   ],
-   "abstract": "Model alignment is the primary safety and security mechanism for enforcing refusal of malicious prompts in modern foundation models; yet, existing adversarial evaluations implicitly assume underlying hardware integrity. In this paper, we present FATCAT, the first physical fault-injection attacks cap",
-   "cat": "cs.CR",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31126",
-   "title": "WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models",
-   "date": "2026-11-23",
-   "authors": [
-    "Zien Wang",
-    "Yuhao Pan",
-    "Yunfeng Fan",
-    "Nan Cheng"
-   ],
-   "abstract": "Vision-language-action (VLA) models leverage pretrained vision-language representations for instruction-conditioned robot control, yet their understanding of task-relevant 3D relations and how these relations evolve during manipulation remains largely implicit. To address this challenge, we introduc",
-   "cat": "cs.RO",
-   "comment": "21 pages, 7 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31099",
-   "title": "NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly",
-   "date": "2026-11-23",
-   "authors": [
-    "Lemeng Qi"
-   ],
-   "abstract": "Flow-matching vision-language-action (VLA) models such as $π_{0.5}$ re-encode the camera images and the instruction with a 2B-parameter backbone at every control step, and the feed-forward layers of this prefix account for most of its compute. A natural way to save this compute is to send most token",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31098",
-   "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-   "date": "2026-11-23",
-   "authors": [
-    "Jinzhong Gu",
-    "Jiakai Chen",
-    "Xinyi Cao",
-    "Yan Shen"
-   ],
-   "abstract": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
