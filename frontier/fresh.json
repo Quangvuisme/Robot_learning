@@ -1,6 +1,96 @@
 {
- "generated": "2026-11-30 03:33Z",
+ "generated": "2026-11-30 04:04Z",
  "papers": [
+  {
+   "id": "2611.36715",
+   "title": "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies",
+   "date": "2026-11-26",
+   "authors": [
+    "Hongze Fu",
+    "Shaolong Li",
+    "Byeongju Woo",
+    "Yunhao Luo"
+   ],
+   "abstract": "Robot manipulation often requires memory of earlier events, such as how many objects have been placed into a bin. A common memory for vision-language-action policies is a sparse set of sampled past frames. However, frames miss what happens between the sampled instants, and denser sampling raises the",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36684",
+   "title": "Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability",
+   "date": "2026-11-26",
+   "authors": [
+    "Junyi Li"
+   ],
+   "abstract": "Safe locomotion remains a challenge for humanoid robots navigating environments with obstacles. Although learning-based locomotion controllers enable effective velocity tracking, they do not necessarily ensure navigation safety. This project develops a learning-based safety filtering framework to re",
+   "cat": "cs.RO",
+   "comment": "13 figures, 3 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36676",
+   "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Pedro Moreira",
+    "Leonida Lumburovska"
+   ],
+   "abstract": "Large language models (LLMs) are improving rapidly and now solve increasingly complex tasks. However, much of this progress is concentrated in domains that models are explicitly trained for and tested on, such as mathematics and programming in Python and other widely used languages. On less explored",
+   "cat": "cs.LG",
+   "comment": "16 pages, 6 figures. Project page: https://moreirap12.github.io/OpenWSP/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36614",
+   "title": "LunarGloc: Direct Lunar Global Localization with Renderer in the Loop",
+   "date": "2026-11-26",
+   "authors": [
+    "Chee-Kheng Chng",
+    "Sarah Dickinson",
+    "Ono Tatsuharu",
+    "Marcus Märtens"
+   ],
+   "abstract": "Remote sensing of the Moon's surface from orbit is vital to further our understanding of its composition and support future exploration. Advanced remote sensors however require highly accurate positioning of the Moon-orbiting spacecraft that radar tracking from Earth is unable provide due to the dis",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36564",
+   "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+   "date": "2026-11-26",
+   "authors": [
+    "Weichen Fan",
+    "Kairui Hu",
+    "Haiwen Diao",
+    "Siyuan Hu"
+   ],
+   "abstract": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running ",
+   "cat": "cs.RO",
+   "comment": "Webpage: https://lean-as-policy.github.io/",
+   "hf": {
+    "up": 2,
+    "repo": "https://github.com/WeichenFan/LEAP",
+    "stars": null,
+    "proj": "https://lean-as-policy.github.io/"
+   },
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36535",
+   "title": "Peeled Depth as a Unified Action Interface for Dexterous World Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Alara Dirik",
+    "Rolandos Alexandros Potamias",
+    "Stefanos Zafeiriou"
+   ],
+   "abstract": "Emerging dexterous world models predict how a scene evolves under hand-object interaction, but are driven by hand trajectories alone. Hand trajectories offer fine-grained control, but the natural command is often what should happen to the object. We present HOIWorld, a flexible dexterous world model",
+   "cat": "cs.CV",
+   "comment": "Project page: https://alaradirik.github.io/hoiworld/",
+   "code_in_text": []
+  },
   {
    "id": "2611.36064",
    "title": "TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics",
@@ -192,7 +282,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 3,
+    "up": 4,
     "repo": "https://github.com/PAWTeam-EAI/em-wam",
     "stars": 0,
     "proj": "https://pawteam-eai.github.io/em-wam/"
@@ -1678,7 +1768,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 5,
+    "up": 8,
     "repo": "https://github.com/aim-uofa/RoboHarness-RL",
     "stars": 6,
     "proj": "https://aim-uofa.github.io/RoboHarness-RL/"
@@ -1713,101 +1803,6 @@
    "abstract": "Vision-language-action (VLA) models need to continually acquire new manipulation skills while retaining the ability to follow previously learned instructions. Experience replay (ER) can mitigate catastrophic forgetting, but retaining only a small number of historical expert frames per task leaves ma",
    "cat": "cs.CV",
    "comment": "19 pages, 12 figures, 10 tables, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31901",
-   "title": "PreWAM: Exploring the Design of Latent Future Prediction for World-Action Modeling",
-   "date": "2026-11-24",
-   "authors": [
-    "Wan Chi",
-    "Sen Li",
-    "Zihang Cui",
-    "Chuqin Huang"
-   ],
-   "abstract": "World-action models combine action generation with future prediction, allowing visual transitions to serve as supervision for policy learning. Our controlled study of prediction spaces shows that spatially structured semantic features support better overall generalization under visual perturbations ",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31863",
-   "title": "Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction",
-   "date": "2026-11-24",
-   "authors": [
-    "Furui Xu",
-    "Weishuai Zeng",
-    "Zirui Wang",
-    "Kangning Yin"
-   ],
-   "abstract": "Behavior Foundation Models (BFMs) have emerged as a promising paradigm for general-purpose humanoid control through pretraining on large-scale behavioral data. However, their proficiency in whole-body coordination does not readily extend to scene interaction, which requires adapting motion to scene-",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31822",
-   "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
-   "date": "2026-11-24",
-   "authors": [
-    "Tianyuan Yuan",
-    "Baijun Ye",
-    "Shicheng Cao",
-    "Xing Nie"
-   ],
-   "abstract": "World action models (WAMs) adapt pretrained video generators for robot control by jointly predicting future camera frames and actions, transferring physical priors learned from video into manipulation policies. However, generating future frames before every action makes test-time inference too slow ",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31782",
-   "title": "Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation",
-   "date": "2026-11-24",
-   "authors": [
-    "Jin Yang",
-    "Youlin Wang",
-    "Ping Wei"
-   ],
-   "abstract": "Bimanual dexterous manipulation relies on multimodal inputs that capture visual context and non-visual physical interaction cues for precise and coordinated control. To address the challenge of effectively integrating these modalities for policy learning, we propose HiMoDex, a two-stage framework ce",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31766",
-   "title": "RoMo Hands: A Large Scale Richly Organized Text to Hand Motion Dataset",
-   "date": "2026-11-24",
-   "authors": [
-    "Yizhak Ben-Shabat",
-    "Jiahao Zhang",
-    "Joseph Liu",
-    "Seonghyeon Moon"
-   ],
-   "abstract": "While text-driven body motion generation has matured, pure-hand synthesis remains bottlenecked by data. Existing datasets often treat hands as rigid end-effectors, lack fine-grained captions, or are too limited in scale to support robust generalization. We introduce RoMo Hands, an in-the-wild, text-",
-   "cat": "cs.CV",
-   "comment": "Accepted to NeurIPS 2026. Project page: https://romodataset.github.io/romo-hands/ Dataset: https://huggingface.co/datasets/RoMoDataset/RoMo-Hands",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31740",
-   "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
-   "date": "2026-11-24",
-   "authors": [
-    "Shaolong Li",
-    "Hongze Fu",
-    "Joyce Chai",
-    "Yinpei Dai"
-   ],
-   "abstract": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be r",
-   "cat": "cs.CV",
-   "comment": "Project Page: https://shaolonl-16.github.io/leanwam/",
-   "hf": {
-    "up": 1,
-    "repo": "https://github.com/shaolonl-16/LeanWAM-code",
-    "stars": 1,
-    "proj": "https://shaolonl-16.github.io/leanwam/"
-   },
    "code_in_text": []
   }
  ]
