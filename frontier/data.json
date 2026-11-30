@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 00:04Z",
+ "generated": "2026-11-30 00:33Z",
  "items": [
   {
    "section": "Manipulation",
@@ -15,7 +15,7 @@
     "issues": 0,
     "pushed": "2026-11-25",
     "created": "2026-11-25",
-    "spd": 4.0,
+    "spd": 3.2,
     "license": null,
     "full": "zyjOrz/FineDex"
    }
@@ -257,7 +257,7 @@
     "issues": 0,
     "pushed": "2026-11-20",
     "created": "2026-11-17",
-    "spd": 1.58,
+    "spd": 1.46,
     "license": null,
     "full": "engineai-robotics/Awaken-HI"
    }
@@ -325,7 +325,7 @@
     "issues": 0,
     "pushed": "2026-11-25",
     "created": "2026-11-18",
-    "spd": 0.91,
+    "spd": 0.83,
     "license": "MIT",
     "full": "haraduka/qddmm"
    }

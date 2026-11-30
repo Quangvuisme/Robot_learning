@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 23:33Z",
+ "generated": "2026-11-30 00:33Z",
  "papers": [
   {
    "id": "2611.34936",
@@ -73,12 +73,6 @@
    "abstract": "World-action models jointly predict future observations and actions, yet visual corruption can disrupt the resulting policies. We introduce HOG-WAM, which adds future Histograms of Oriented Gradients (HOG) as structural supervision derived directly from demonstration images. An auxiliary HOG diffusi",
    "cat": "cs.CV",
    "comment": "Code: https://github.com/iPPLab/HOG-WAM",
-   "hf": {
-    "up": 23,
-    "repo": "https://github.com/iPPLab/HOG-WAM",
-    "stars": 7,
-    "proj": null
-   },
    "code_in_text": [
     "https://github.com/iPPLab/HOG-WAM"
    ]
@@ -111,12 +105,6 @@
    "abstract": "LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes a sparse, ordered sequence of 6-DoF end",
    "cat": "cs.RO",
    "comment": "",
-   "hf": {
-    "up": 2,
-    "repo": null,
-    "stars": null,
-    "proj": "https://serenos.github.io/solve-website"
-   },
    "code_in_text": []
   },
   {
@@ -147,12 +135,6 @@
    "abstract": "Robots should adapt to unfamiliar environments and acquire new skills through interaction, then execute those skills efficiently with practice. Vision-language-action policies provide efficient control, but often need additional human demonstrations to handle unfamiliar settings; reasoning agents ca",
    "cat": "cs.RO",
    "comment": "Project page: https://kaiknower.github.io/RoboEvo2/",
-   "hf": {
-    "up": 10,
-    "repo": "https://github.com/kaiknower/RoboEvo2",
-    "stars": 6,
-    "proj": "https://kaiknower.github.io/RoboEvo2/"
-   },
    "code_in_text": []
   },
   {
@@ -643,12 +625,6 @@
    "abstract": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be produced efficiently at scale. We present DexEngine, a simulat",
    "cat": "cs.RO",
    "comment": "Project page: https://wongyun-yu.github.io/dexengine/ Code: https://github.com/wongyun-yu/DexEngine Data: https://huggingface.co/datasets/Wongyun/DexEngine",
-   "hf": {
-    "up": 5,
-    "repo": "https://github.com/wongyun-yu/DexEngine",
-    "stars": 8,
-    "proj": "https://wongyun-yu.github.io/dexengine/"
-   },
    "code_in_text": [
     "https://github.com/wongyun-yu/DexEngine"
    ]
@@ -783,12 +759,6 @@
    "abstract": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force feedback to the operator, and exoskeleton-based collection is hard to scale up. We present PyRUA-Dex, a framework that enables coding",
    "cat": "cs.RO",
    "comment": "23 pages, 9 figures, 7 tables. Project page: https://vme0522.github.io/PyRUA-Dex/",
-   "hf": {
-    "up": 44,
-    "repo": null,
-    "stars": null,
-    "proj": "https://vme0522.github.io/PyRUA-Dex/"
-   },
    "code_in_text": []
   },
   {
