@@ -2727,7 +2727,7 @@
   "weights": false,
   "len": 1636,
   "evidence": [
-   "soon: ..._random_transitions - [ ] **7.** build_transition_dataset - [ ] **8.** init_encoder_params - [ ] **9.** encoder_forward - [ ] **10.** init_tar..."
+   "soon: ... [x] **10.** init_target_encoder - [ ] **11.** ema_update - [ ] **12.** encode_batch - [ ] **13.** init_predictor_params - [ ] **14.** emb..."
   ],
   "head": " JEPA World Model from Scratch Build an action-conditioned Joint Embedding Predictive Architecture (JEPA) world model in pure PyTorch. An encoder and EMA target learn collapse-resistant latents of a 2D room via VICReg, a",
   "tier": "B",
@@ -3814,8 +3814,19 @@
   "title": "Humanoids: Watts to Work - a source-backed engineering library on humanoid robots",
   "arxiv": null,
   "repo": "ethanlabbe/humanoids-watts-to-work",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 780,
+  "evidence": [],
+  "head": " Humanoids: Watts to Work A source-backed engineering library on humanoid robots, from battery power and sensing to motion, useful work, and deployment. Read it at https://ethanlabbe.github.io/humanoids-watts-to-work/ Th",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  },
  {
   "title": "Unitree G1 standing and locomotion benchmark on GenesisLab and RSL-RL. Reproducible evaluation for robust and safe control research.",
@@ -3900,8 +3911,21 @@
   "title": "Survey of Vision-Language (VLM) and Vision-Language-Action (VLA) models for scene understanding and reasoning in autonomous driving: paper list, taxonomy, benchmark results, and controlled comparisons.",
   "arxiv": null,
   "repo": "binayksingh/From-Seeing-to-Driving",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": true,
+  "usage": false,
+  "weights": false,
+  "len": 25730,
+  "evidence": [
+   "soon: ... from the original papers; no model was re-run.  > \ud83d\udcc4 Paper: coming soon. If you find this repository useful, please consider citing..."
+  ],
+  "head": " From Seeing to Driving: A Survey of Vision-Language and Vision-Language-Action Models for Scene Understanding and Reasoning in Autonomous Driving Binay Kumar Singh and Niels Da Vitoria Lobo Department of Computer Scienc",
+  "tier": "S",
+  "why": "code coming soon"
  },
  {
   "title": "LoRA post-train of NVIDIA DreamZero (world-action model) on the MolmoAct2 BimanualYAM split, trained on Modal; three-model-family comparison vs pi0.5 and GR00T N1.7",
@@ -4546,7 +4570,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 6492,
+  "len": 6560,
   "evidence": [],
   "head": " thunder_rl_lab Version Open In Colab Python 3.12 Isaac Lab 3.0 Physics: Newton / MJWarp Standalone Isaac Lab 3 / Newton training, evaluation, and deployment package for the Thunder 16-DoF wheeled-legged quadruped (Thund",
   "tier": "S",
