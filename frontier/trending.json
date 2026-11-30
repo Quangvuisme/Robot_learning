@@ -73,7 +73,7 @@
  },
  {
   "repo": "Robbyant/lingbot-touch",
-  "stars": 895,
+  "stars": 896,
   "pushed": "2026-11-11",
   "created": "2026-11-09",
   "desc": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
@@ -169,7 +169,7 @@
  },
  {
   "repo": "TsinghuaC3I/HandsOn",
-  "stars": 87,
+  "stars": 88,
   "pushed": "2026-11-28",
   "created": "2026-10-13",
   "desc": "HandsOn: a large-scale simulation benchmark for generalizable dexterous manipulation",
@@ -192,19 +192,19 @@
   "q": "humanoid whole-body control"
  },
  {
+  "repo": "MetaCircleAI/supermimic-speedrun",
+  "stars": 62,
+  "pushed": "2026-11-26",
+  "created": "2026-11-26",
+  "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
+  "q": "humanoid motion tracking"
+ },
+ {
   "repo": "kaibohex/muscle-supermimic",
   "stars": 61,
   "pushed": "2026-11-26",
   "created": "2026-10-26",
   "desc": "SuperMimic whole-body motion tracking for muscle-driven humanoids on mjlab.",
-  "q": "humanoid motion tracking"
- },
- {
-  "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 60,
-  "pushed": "2026-11-26",
-  "created": "2026-11-26",
-  "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
   "q": "humanoid motion tracking"
  },
  {
