@@ -893,5 +893,10 @@
   "title": "Experimental research in embodied AI, multimodal perception, agentic reasoning, reinforcement learning, and action-conditioned world models using Python, PyTorch, and simulated environments.",
   "arxiv": null,
   "repo": "lgcchandu/embodiedvision-ai"
+ },
+ {
+  "title": "Cosmos Engine: Efficient Inference Engine for World Action Models",
+  "arxiv": null,
+  "repo": "CosmosEngineTeam/CosmosEngine"
  }
 ]
