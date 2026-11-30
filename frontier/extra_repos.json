@@ -838,5 +838,10 @@
   "title": "Fusion of AlphaZero/Go (KataGo) and SIMA\u20112 style Vision\u2011Language\u2011Action agents (OpenVLA, LightZero, Cradle). Open\u2011source template with submodules and example integration script.",
   "arxiv": null,
   "repo": "REDA-android/alpha-zero-vla-fusion"
+ },
+ {
+  "title": "Unboxing Humanoid Robot (SF09)",
+  "arxiv": null,
+  "repo": "PasisHMM/Agibot-G2"
  }
 ]
