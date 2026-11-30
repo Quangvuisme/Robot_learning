@@ -62,21 +62,8 @@
   "title": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
   "arxiv": "2611.26420",
   "repo": "engineai-robotics/Awaken-HI",
-  "id_in_readme": true,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": true,
-  "usage": false,
-  "weights": true,
-  "len": 4518,
-  "evidence": [
-   "soon: ...del>Technical report</del><br>   \u2611 <del>Dataset</del><br>   \u2610 Code, including inference code<br>   \u2610 Model weights<br>   \u2610 Sim..."
-  ],
-  "head": " Scaling Humanoid Intelligence with Whole-Body Human Experience \u2728 Highlights - Awaken-HI is a VLA model for humanoid loco-manipulation that predicts human motion and retargeted robot actions with one action expert. - Awa",
-  "tier": "S",
-  "why": "code not released yet (README says so)"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
@@ -524,8 +511,19 @@
   "title": "PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity",
   "arxiv": "2611.26565",
   "repo": "DoHeyYeah/arXiV-favor",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": true,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": true,
+  "len": 201582,
+  "evidence": [],
+  "head": " Updated on 2026.11.30 Usage instructions: here(./docs/README.mdusage) Table of Contents Manipulation Dexterous Manipulation Publish DateTitleAuthorsarXivCode --------------- 2026-11-25AnyCam: Anything Can Represent Came",
+  "tier": "L",
+  "why": "list/site repo"
  },
  {
   "title": "PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity",
@@ -4747,6 +4745,13 @@
   "title": "Project page for Consecutive Action Chunks Generation for Vision-Language-Action Models",
   "arxiv": null,
   "repo": "sunny-udp-658/Consecutive-Action-Chunks-Project",
+  "tier": "X",
+  "why": "no README or private"
+ },
+ {
+  "title": "Robot",
+  "arxiv": null,
+  "repo": "TheVoidCoder999/HumanoidRobot",
   "tier": "X",
   "why": "no README or private"
  }
