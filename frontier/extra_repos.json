@@ -883,5 +883,15 @@
   "title": "SmallDrive: An Efficient Vision-Language-Action Model for Autonomous Driving via Flow Matching (GCPR 2026)",
   "arxiv": null,
   "repo": "dfki-asr-ad/SmallDrive"
+ },
+ {
+  "title": "VLM picks robot actions from pixels + language (RT-2 style), with expert demos and Qwen2-VL LoRA fine-tuning",
+  "arxiv": null,
+  "repo": "Archu9999/vla-tabletop-agent"
+ },
+ {
+  "title": "Experimental research in embodied AI, multimodal perception, agentic reasoning, reinforcement learning, and action-conditioned world models using Python, PyTorch, and simulated environments.",
+  "arxiv": null,
+  "repo": "lgcchandu/embodiedvision-ai"
  }
 ]
