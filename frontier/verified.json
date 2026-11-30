@@ -3367,7 +3367,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 6139,
+  "len": 6406,
   "evidence": [],
   "head": " 2PWBC \u00b7 Whole-Body Control on UniLab 2PWBC (2 Policy Whole-Body Control) coordinates locomotion and manipulation for Go2 and L1-W robots equipped with Airbot arms. In MuJoCo, the robots track end-effector targets while ",
   "tier": "B",
