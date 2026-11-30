@@ -1,6 +1,80 @@
 {
- "generated": "2026-11-30 01:33Z",
+ "generated": "2026-11-30 02:03Z",
  "papers": [
+  {
+   "id": "2611.35507",
+   "title": "SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices",
+   "date": "2026-11-26",
+   "authors": [
+    "Jiafeng Xu",
+    "Qi Li",
+    "Xinke Chai",
+    "Xiurui Guo"
+   ],
+   "abstract": "Adapting vision-language-action (VLA) models to a deployment requires demonstrations that cover the states the policy actually visits, yet robot-executed human-in-the-loop methods rely on costly physical policy rollouts. We present SteerUMI, a cloud-edge framework for robot-free, policy-guided post-",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35402",
+   "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+   "date": "2026-11-26",
+   "authors": [
+    "Haoran Guo",
+    "Sicheng Xiong",
+    "Ruilin Zhang",
+    "Haoyang Wang"
+   ],
+   "abstract": "Tactile sensing is critical for dexterous manipulation, yet most robotic hands remain largely fingertip-centric, leaving the palm, the hand's largest continuous interaction surface, unsensed. Our insight is that palm sensing should complement rather than replicate fingertip sensing by providing mult",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35392",
+   "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Jiaming He",
+    "Shizhe Zhang",
+    "Jingsong Liang",
+    "Yi Yu"
+   ],
+   "abstract": "A public benchmark for offline policy evaluation also exposes the same robot demonstrations to unauthorized training. Existing unlearnable examples can undermine training, but preserving the appearance of demonstrations does not ensure that frozen policies make comparable predictions on them. We int",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35334",
+   "title": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
+   "date": "2026-11-25",
+   "authors": [
+    "Ana Gómez-Espinosa",
+    "José Luis Torres-Moreno",
+    "José Luis Blanco-Claraco"
+   ],
+   "abstract": "Real-world benchmarks for LiDAR-inertial odometry (LIO) measure estimators against a reference that is itself an estimate (GNSS/INS, motion capture or a laser scan). At centimeter level, discrepancies cannot be confidently attributed to the method, the reference or the sensor model. We present MVSim",
+   "cat": "cs.RO",
+   "comment": "17 pages, 7 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35328",
+   "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+   "date": "2026-11-25",
+   "authors": [
+    "Jinxian Zhou",
+    "Lin Wu",
+    "Xiangyu Huang",
+    "Yifan Sun"
+   ],
+   "abstract": "A key open challenge in humanoid robotics is learning a single policy that autonomously performs diverse whole-body interactions using onboard perception. Existing motion trackers often lack visual feedback, whereas perceptive policies typically specialize in individual task families. Contact-rich r",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
   {
    "id": "2611.34936",
    "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
@@ -1708,83 +1782,6 @@
    "abstract": "Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space. Latent action models (LAMs) can recover these dynamics, but they train their inverse- and forward-dynamics models ",
    "cat": "cs.CV",
    "comment": "19 pages, 7 figures, 6 tables. Project page: https://pawteam-eai.github.io/native-lam/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.30836",
-   "title": "Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?",
-   "date": "2026-11-23",
-   "authors": [
-    "Cheng-Ru Chou",
-    "Shih-Yu Lai",
-    "Pei-Lin Chiang",
-    "Shou-Po Tsai"
-   ],
-   "abstract": "Embodied vision systems rely on complementary sensors to perceive and act as conditions change. Even models that accept arbitrary sensor subsets can exhibit negative fusion: adding a sensor increases prediction error. We propose MakeSense, a multimodal fusion framework that preserves sensor-specific",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.30817",
-   "title": "NeuroMotion: Aligning EEG to Discrete Motion Primitives for Continuous Motion Decoding",
-   "date": "2026-11-23",
-   "authors": [
-    "Yi Liu",
-    "Qi Zhang",
-    "HaoLin Li",
-    "Lai Zhong Yuan"
-   ],
-   "abstract": "EEG-to-motion decoding remains challenging because noisy scalp EEG is difficult to map directly to continuous kinematics. We present NeuroMotion, a framework that aligns EEG representations to discrete motion primitives for continuous motion decoding across heterogeneous paradigms, including full-bo",
-   "cat": "cs.LG",
-   "comment": "32 pages, 10 figures. Code: https://github.com/Liuyi2351433/NeuroAction",
-   "code_in_text": [
-    "https://github.com/Liuyi2351433/NeuroAction"
-   ]
-  },
-  {
-   "id": "2611.30784",
-   "title": "Beyond Domain Randomization: Real-World Policy Adaptation in Learned Dynamics for Legged Robots",
-   "date": "2026-11-23",
-   "authors": [
-    "Rui Dai",
-    "Shunpeng Yang",
-    "Zhen Fu",
-    "Maolin Lei"
-   ],
-   "abstract": "Reinforcement learning policies are often trained with static domain randomization for real-world deployment. However, real-world environments often exhibit unmodeled dynamic variations, such as payload changes or friction shifts, that lie outside the randomization distribution, leading to performan",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.30646",
-   "title": "Part-wise Certified State Estimation of Articulated Objects from Passive Stereo",
-   "date": "2026-11-23",
-   "authors": [
-    "Orion Desbonnet",
-    "Kei Higuchi",
-    "Alex Sykes",
-    "Ayush Deshmukh"
-   ],
-   "abstract": "Robots in manufacturing often handle thin, hinged objects known from CAD models that change shape during the task, like folding cartons. Monitoring such tasks requires estimating the object's articulation state, its pose and the shape of any semi-deformable part. Learning-based estimators generalise",
-   "cat": "cs.CV",
-   "comment": "11 pages, 4 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.30637",
-   "title": "SWEEP-Bench: Do Embodied Policies Act on the Speed They See?",
-   "date": "2026-11-23",
-   "authors": [
-    "Hiroaki Honda",
-    "Koya Sakamoto",
-    "Shu Morikuni",
-    "Yusuke Iwasawa"
-   ],
-   "abstract": "Robot policies must adapt to the speed of moving objects, yet existing benchmarks rarely measure this ability across diverse tasks and speeds. We introduce SWEEP-Bench, a simulation benchmark with 80 conveyor-belt manipulation tasks spanning 16 skill categories, each evaluated at 13 belt speeds (0.1",
-   "cat": "cs.RO",
-   "comment": "28 pages, 24 figures. Project page: https://damin3927.github.io/SWEEP-Bench",
    "code_in_text": []
   }
  ]

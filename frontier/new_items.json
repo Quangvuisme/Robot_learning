@@ -1,4 +1,65 @@
 {
- "papers": [],
+ "papers": [
+  {
+   "id": "2611.35507",
+   "title": "SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices",
+   "date": "2026-11-26",
+   "authors": [
+    "Jiafeng Xu",
+    "Qi Li",
+    "Xinke Chai",
+    "Xiurui Guo"
+   ],
+   "abstract": "Adapting vision-language-action (VLA) models to a deployment requires demonstrations that cover the states the policy actually visits, yet robot-executed human-in-the-loop methods rely on costly physical policy rollouts. We present SteerUMI, a cloud-edge framework for robot-free, policy-guided post-",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35402",
+   "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+   "date": "2026-11-26",
+   "authors": [
+    "Haoran Guo",
+    "Sicheng Xiong",
+    "Ruilin Zhang",
+    "Haoyang Wang"
+   ],
+   "abstract": "Tactile sensing is critical for dexterous manipulation, yet most robotic hands remain largely fingertip-centric, leaving the palm, the hand's largest continuous interaction surface, unsensed. Our insight is that palm sensing should complement rather than replicate fingertip sensing by providing mult",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35392",
+   "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Jiaming He",
+    "Shizhe Zhang",
+    "Jingsong Liang",
+    "Yi Yu"
+   ],
+   "abstract": "A public benchmark for offline policy evaluation also exposes the same robot demonstrations to unauthorized training. Existing unlearnable examples can undermine training, but preserving the appearance of demonstrations does not ensure that frozen policies make comparable predictions on them. We int",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35328",
+   "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+   "date": "2026-11-25",
+   "authors": [
+    "Jinxian Zhou",
+    "Lin Wu",
+    "Xiangyu Huang",
+    "Yifan Sun"
+   ],
+   "abstract": "A key open challenge in humanoid robotics is learning a single policy that autonomously performs diverse whole-body interactions using onboard perception. Existing motion trackers often lack visual feedback, whereas perceptive policies typically specialize in individual task families. Contact-rich r",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  }
+ ],
  "repos": []
 }
