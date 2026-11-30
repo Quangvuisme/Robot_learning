@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 07:34Z",
+ "generated": "2026-11-30 08:03Z",
  "papers": [
   {
    "id": "2611.37948",
@@ -60,7 +60,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 12,
+    "up": 13,
     "repo": "https://github.com/GalaxyGeneralRobotics/ALV",
     "stars": null,
     "proj": "https://galaxygeneralrobotics.github.io/alv/"
@@ -575,7 +575,7 @@
    "cat": "cs.RO",
    "comment": "Webpage: https://lean-as-policy.github.io/",
    "hf": {
-    "up": 19,
+    "up": 22,
     "repo": "https://github.com/WeichenFan/LEAP",
     "stars": 2,
     "proj": "https://lean-as-policy.github.io/"
@@ -1146,7 +1146,7 @@
    "cat": "cs.CV",
    "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "hf": {
-    "up": 76,
+    "up": 78,
     "repo": "https://github.com/GarlicBa/EponaX",
     "stars": 6,
     "proj": "https://garlicba.github.io/EponaX/"

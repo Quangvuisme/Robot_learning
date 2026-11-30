@@ -1,7 +1,7 @@
 [
  {
   "repo": "starVLA/starVLA",
-  "stars": 3993,
+  "stars": 3994,
   "pushed": "2026-11-26",
   "created": "2025-10-09",
   "desc": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
@@ -17,7 +17,7 @@
  },
  {
   "repo": "enactic/openarm",
-  "stars": 3733,
+  "stars": 3734,
   "pushed": "2026-11-30",
   "created": "2024-09-29",
   "desc": "A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments.",
@@ -41,7 +41,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2133,
+  "stars": 2134,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -57,7 +57,7 @@
  },
  {
   "repo": "RainBowLuoCS/Gamer",
-  "stars": 1705,
+  "stars": 1706,
   "pushed": "2026-11-16",
   "created": "2026-10-30",
   "desc": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-T",
@@ -65,7 +65,7 @@
  },
  {
   "repo": "DravenALG/awesome-vla-wam",
-  "stars": 1070,
+  "stars": 1071,
   "pushed": "2026-11-28",
   "created": "2026-02-06",
   "desc": "A Curated List of Vision-Language-Action (VLA) and World Action Models (WAM) Research and Beyond",
@@ -113,7 +113,7 @@
  },
  {
   "repo": "Motphys/Uni-SuperMimic",
-  "stars": 322,
+  "stars": 324,
   "pushed": "2026-11-29",
   "created": "2026-10-22",
   "desc": "SuperMimic-UniLab: An Independent reproduction of SuperMimic on UniLab for whole-body humanoid motion tracking",
@@ -137,7 +137,7 @@
  },
  {
   "repo": "CumulusAlpha/Dex-Supermimic",
-  "stars": 175,
+  "stars": 176,
   "pushed": "2026-11-03",
   "created": "2026-10-26",
   "desc": "This is a reproduction of SuperMimic for dexterous hand manipulation tasks.",
