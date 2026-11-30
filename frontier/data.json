@@ -1,6 +1,115 @@
 {
- "generated": "2026-11-30 12:33Z",
+ "generated": "2026-11-30 13:04Z",
  "items": [
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37854",
+   "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37025",
+   "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+   "website": "https://impel-humanoid.github.io/"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.36906",
+   "title": "PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces"
+  },
+  {
+   "section": "Navigation",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37799",
+   "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots"
+  },
+  {
+   "section": "Hardware Design",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37099",
+   "title": "Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation"
+  },
+  {
+   "section": "Simulation Benchmark",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37700",
+   "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation"
+  },
+  {
+   "section": "Physics-Based Character Animation",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.37012",
+   "title": "Who and Where Am I? Embodied Cognition-Aware Humanoid Agents",
+   "website": "https://embodiedhuman.github.io/"
+  },
+  {
+   "section": "Physics-Based Character Animation",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.36883",
+   "title": "VolMusCo: Learning Full-Body Motion Control with Volumetric Muscles",
+   "website": "https://inckieultra.github.io/VolMusCo-Project-Page/"
+  },
+  {
+   "section": "Human Motion Analysis and Synthesis",
+   "venue": "arXiv",
+   "date": "2026-11-27",
+   "url": "https://arxiv.org/abs/2611.36812",
+   "title": "InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.36413",
+   "title": "POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.36260",
+   "title": "HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.35808",
+   "title": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking"
+  },
+  {
+   "section": "Locomotion",
+   "venue": "arXiv",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.35752",
+   "title": "Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model",
+   "website": "https://perceptive-sonic.github.io/"
+  },
+  {
+   "section": "Navigation",
+   "venue": "arXiv",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.36684",
+   "title": "Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability"
+  },
+  {
+   "section": "Simulation Benchmark",
+   "venue": "arXiv",
+   "date": "2026-11-26",
+   "url": "https://arxiv.org/abs/2611.35954",
+   "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction"
+  },
   {
    "section": "Manipulation",
    "venue": "arXiv",
@@ -18,6 +127,25 @@
     "spd": 3.2,
     "license": null,
     "full": "zyjOrz/FineDex"
+   }
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-25",
+   "url": "https://arxiv.org/abs/2611.35328",
+   "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+   "website": "https://virgo-humanoid.github.io/",
+   "gh": {
+    "official": false,
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "pushed": "2026-11-25",
+    "created": "2026-11-14",
+    "spd": 0.0,
+    "license": null,
+    "full": "virgo-humanoid/virgo-humanoid.github.io"
    }
   },
   {

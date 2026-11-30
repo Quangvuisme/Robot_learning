@@ -21,6 +21,24 @@
   "why": "code coming soon"
  },
  {
+  "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+  "arxiv": "2611.35328",
+  "repo": "virgo-humanoid/virgo-humanoid.github.io",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 327,
+  "evidence": [],
+  "head": " VIRGO project website Project page for VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction. Published at https://virgo-humanoid.github.io/ from the main branch. The site presents the method, results, figu",
+  "tier": "L",
+  "why": "list/site repo"
+ },
+ {
   "title": "EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances, [repository](https://github.com/EgoLoAF/EgoLoAF-Official)",
   "arxiv": "2611.32260",
   "repo": "YuhengNa/EgoLoAF",
