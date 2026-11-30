@@ -863,5 +863,10 @@
   "title": "Swerve reduces action-response latency in interactive video world models by letting new camera commands take effect mid-chunk. It is training-free and plug-and-play, with tested support for minWM and HY-WorldPlay.",
   "arxiv": null,
   "repo": "PaprikkaM9/Swerve"
+ },
+ {
+  "title": "Train and watch a 21-DoF Bumi humanoid walk on Windows with Isaac Lab, Newton MJWarp and PPO. Includes a trained policy, the robot model and a reproducible gait demo.",
+  "arxiv": null,
+  "repo": "erliangao88-alt/bumi-locomotion-windows"
  }
 ]

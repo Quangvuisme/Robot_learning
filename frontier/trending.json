@@ -1,7 +1,7 @@
 [
  {
   "repo": "starVLA/starVLA",
-  "stars": 3994,
+  "stars": 3995,
   "pushed": "2026-11-26",
   "created": "2025-10-09",
   "desc": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
@@ -97,7 +97,7 @@
  },
  {
   "repo": "Sirui-Xu/InterMimic",
-  "stars": 560,
+  "stars": 561,
   "pushed": "2026-11-12",
   "created": "2025-03-25",
   "desc": "[CVPR 2025 Highlight] InterMimic: Towards Universal Whole-Body Control for Physics-Based Human-Object Interact",
@@ -185,7 +185,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 67,
+  "stars": 68,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
