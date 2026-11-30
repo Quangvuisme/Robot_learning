@@ -868,5 +868,10 @@
   "title": "Train and watch a 21-DoF Bumi humanoid walk on Windows with Isaac Lab, Newton MJWarp and PPO. Includes a trained policy, the robot model and a reproducible gait demo.",
   "arxiv": null,
   "repo": "erliangao88-alt/bumi-locomotion-windows"
+ },
+ {
+  "title": "Project page for Consecutive Action Chunks Generation for Vision-Language-Action Models",
+  "arxiv": null,
+  "repo": "sunny-udp-658/Consecutive-Action-Chunks-Project"
  }
 ]
