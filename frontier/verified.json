@@ -1694,9 +1694,9 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 254713,
+  "len": 255293,
   "evidence": [],
-  "head": " Updated on 2026.11.26 Usage instructions: here(./docs/README.mdusage) Table of Contents Archive SLAM SFM Visual Localization Keypoint Detection Image Matching NeRF Gaussian Splatting 3D Reconstruction World Model VLA an",
+  "head": " Updated on 2026.11.30 Usage instructions: here(./docs/README.mdusage) Table of Contents Archive SLAM SFM Visual Localization Keypoint Detection Image Matching NeRF Gaussian Splatting 3D Reconstruction World Model VLA an",
   "tier": "L",
   "why": "list/site repo"
  },
