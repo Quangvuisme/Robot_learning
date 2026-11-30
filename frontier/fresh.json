@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 09:34Z",
+ "generated": "2026-11-30 11:03Z",
  "papers": [
   {
    "id": "2611.37948",
@@ -1152,7 +1152,7 @@
    "cat": "cs.CV",
    "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "hf": {
-    "up": 89,
+    "up": 93,
     "repo": "https://github.com/GarlicBa/EponaX",
     "stars": 6,
     "proj": "https://garlicba.github.io/EponaX/"

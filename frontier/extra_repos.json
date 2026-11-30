@@ -858,5 +858,10 @@
   "title": "Code and records for 'Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks'",
   "arxiv": null,
   "repo": "Dabao-Team/act-on-the-low-frequencies"
+ },
+ {
+  "title": "Swerve reduces action-response latency in interactive video world models by letting new camera commands take effect mid-chunk. It is training-free and plug-and-play, with tested support for minWM and HY-WorldPlay.",
+  "arxiv": null,
+  "repo": "PaprikkaM9/Swerve"
  }
 ]
