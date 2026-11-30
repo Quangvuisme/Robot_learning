@@ -470,11 +470,11 @@
   "coming_soon": true,
   "usage": false,
   "weights": true,
-  "len": 1383685,
+  "len": 2155692,
   "evidence": [
    "official: ...tablished competitors without zero-support prior shortcuts. The official code is publicly available atthis https URL.   </details>  - **[...",
-   "unofficial: ...etrieval score of 78.5, compared with 60.0 and 64.2 for our reimplementation of LeVLJEPA with the same encoders and data. On Sentinel-2 opt...",
-   "soon: ...verage improves success, while low coverage changes little. Code will be released upon acceptance.   </details>  - **[RadOncGym: An Agent-Bas..."
+   "unofficial: ... then polishes the winner with verified local rewrites, and a reproduction of the competition scorer judges it. On the 60-problem final b...",
+   "soon: ...dge its completion comparable to the strongest editors. The code will be released.   </details>  - **[Let It Glow: Controllable Emissificatio..."
   ],
   "head": " \ud83d\ude80 Daily AI arXiv Digest Total Papers() Last Updated arXiv API License(LICENSE) \ud83d\udccc \u200bTracking Breakthroughs in: AI \u2022 NLP \u2022 CV \u2022 ML \u2022 Robotics \u23f0 \u200bUpdate Schedule: UTC 02:00 GMT+8 10:00 \ud83c\udf1f Today's Highlights - \ud83d\udd25 Hot Topic - B",
   "tier": "L",
@@ -4703,7 +4703,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 8922,
+  "len": 8942,
   "evidence": [],
   "head": "Swerve, Don\u2019t Wait: In-Flight Action Response for Interactive World Models \ud83d\udcc4 Paper \ud83c\udf10 Project Page \ud83c\udfa5 Demo \ud83d\udd0c HY-WorldPlay Support \ud83c\udfae minWM Support \ud83d\udcca Evaluation \ud83e\udde9 Transfer Guide (ABot-World-0, Yume1.5, Matrix-Game 2.0 Temple",
   "tier": "X",
