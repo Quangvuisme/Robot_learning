@@ -2809,19 +2809,8 @@
   "title": "humanoid_cpp",
   "arxiv": null,
   "repo": "Pranava116/humanoid_cpp",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": false,
-  "len": 2712,
-  "evidence": [],
-  "head": " humanoid (C++) C++20 rewrite of the Python humanoid controller. No classes: plain structs plus free functions (see docs/architecture.md). Layout CMakeLists.txt top-level build cmake/ shared CMake helpers config/ robot.y",
   "tier": "X",
-  "why": "README does not mention the paper"
+  "why": "no README or private"
  },
  {
   "title": "Procedural humanoid figure built and rendered entirely from Python in Blender 4.2.1",
@@ -4767,5 +4756,23 @@
   "repo": "TheVoidCoder999/HumanoidRobot",
   "tier": "X",
   "why": "no README or private"
+ },
+ {
+  "title": "SmallDrive: An Efficient Vision-Language-Action Model for Autonomous Driving via Flow Matching (GCPR 2026)",
+  "arxiv": null,
+  "repo": "dfki-asr-ad/SmallDrive",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 380,
+  "evidence": [],
+  "head": " SmallDrive SmallDrive: An Efficient Vision-Language-Action Model for Autonomous Driving via Flow Matching A. Poibrenski, F. Nozarian, V. Abdelzad, M. Klusch, C. M\u00fcller, P. Slusallek. GCPR 2026. - Project page: https://d",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  }
 ]

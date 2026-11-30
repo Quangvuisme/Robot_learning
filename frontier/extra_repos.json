@@ -878,5 +878,10 @@
   "title": "Robot",
   "arxiv": null,
   "repo": "TheVoidCoder999/HumanoidRobot"
+ },
+ {
+  "title": "SmallDrive: An Efficient Vision-Language-Action Model for Autonomous Driving via Flow Matching (GCPR 2026)",
+  "arxiv": null,
+  "repo": "dfki-asr-ad/SmallDrive"
  }
 ]
