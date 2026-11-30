@@ -2727,7 +2727,7 @@
   "weights": false,
   "len": 1636,
   "evidence": [
-   "soon: ... [x] **10.** init_target_encoder - [ ] **11.** ema_update - [ ] **12.** encode_batch - [ ] **13.** init_predictor_params - [ ] **14.** emb..."
+   "soon: ... [x] **10.** init_target_encoder - [x] **11.** ema_update - [ ] **12.** encode_batch - [ ] **13.** init_predictor_params - [ ] **14.** emb..."
   ],
   "head": " JEPA World Model from Scratch Build an action-conditioned Joint Embedding Predictive Architecture (JEPA) world model in pure PyTorch. An encoder and EMA target learn collapse-resistant latents of a 2D room via VICReg, a",
   "tier": "B",
