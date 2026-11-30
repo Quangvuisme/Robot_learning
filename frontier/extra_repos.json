@@ -843,5 +843,10 @@
   "title": "Unboxing Humanoid Robot (SF09)",
   "arxiv": null,
   "repo": "PasisHMM/Agibot-G2"
+ },
+ {
+  "title": "Action-conditioned world models for Rust",
+  "arxiv": null,
+  "repo": "AndrejOrsula/world_model"
  }
 ]

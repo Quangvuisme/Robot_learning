@@ -4046,19 +4046,8 @@
   "title": "Zero-Decode SAE Circuit Breakers for Action-Marginalized Hallucinations and Synthetic Rollout Curation in Embodied World Models (NVIDIA Cosmos-Predict2.5-2B & Cosmos-Policy-LIBERO)",
   "arxiv": null,
   "repo": "danielgaskins/sycophantic-world-models",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": true,
-  "len": 6355,
-  "evidence": [],
-  "head": " Sycophantic Physics in Embodied World Models (LatchGate Zero-Decode SAE Firewall) Case Study Paper PDF(paper/sycophantic_world_models_preprint.pdf) YouTube Overview DOI arXiv Source(paper/sycophantic_world_models_arxiv_",
-  "tier": "B",
-  "why": "paper cited + runnable usage, no explicit 'official' claim"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "FMP: Flow-Matching Motion Prior for Humanoid Control (project page)",
@@ -4665,5 +4654,23 @@
   "head": " Agibot G2 SF09 \"Unboxing Humanoid Robot\" (Smart Factory, OTH Amberg-Weiden). Folder Content ------ g2-shirt-color/(g2-shirt-color/) \"G2 Shirt Color\": the robot sees a person and names the color of their upper-body cloth",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "Action-conditioned world models for Rust",
+  "arxiv": null,
+  "repo": "AndrejOrsula/world_model",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 1279,
+  "evidence": [],
+  "head": " world_model Action-conditioned world models for Rust, built on Burn. A dynamics model encodes observations into a latent state and forecasts future observations for a sequence of actions. Usage toml dependencies world_m",
+  "tier": "B",
+  "why": "paper cited + runnable usage, no explicit 'official' claim"
  }
 ]

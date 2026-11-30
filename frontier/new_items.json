@@ -1,67 +1,163 @@
 {
  "papers": [
   {
-   "id": "2611.36064",
-   "title": "TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics",
+   "id": "2611.35840",
+   "title": "Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping",
    "date": "2026-11-26",
    "authors": [
-    "Haibo Hu",
-    "Weilan Wang",
-    "Qiao Li",
-    "Nan Guan"
+    "Xuanyu Zhang",
+    "He Li",
+    "Xinxiang Lou",
+    "Lu Chen"
    ],
-   "abstract": "Low-latency inference is essential for deploying autoregressive vision-language-action (VLA) models in robotic manipulation. However, existing acceleration methods often reduce computation without fully addressing the serial dependencies of action generation. We introduce TrailBlazer-R, an approxima",
+   "abstract": "Dexterous grasping in densely packed same-category clutter remains challenging for Vision-Language-Action (VLA) policies, in part because text-prompted VLAs provide little guidance for selecting among visually identical instances. Although external object masks are commonly provided as visual prompt",
+   "cat": "cs.RO",
+   "comment": "Accepted at the 10th Conference on Robot Learning (CoRL 2026)",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35826",
+   "title": "Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot",
+   "date": "2026-11-26",
+   "authors": [
+    "Junyao He",
+    "Zaide Zhang"
+   ],
+   "abstract": "Inspection robots commonly mount their RGB-D cameras on an articulated head while the LiDAR remains fixed to the chassis, so a single rigid extrinsic between the two sensors is valid only at the joint configuration in which it was measured. In this paper, we present Robot View, a mapping and inspect",
+   "cat": "cs.RO",
+   "comment": "13 pages, 6 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35808",
+   "title": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking",
+   "date": "2026-11-26",
+   "authors": [
+    "Yibo Xia",
+    "Rui Li",
+    "RongSheng Qu",
+    "Weixin Li"
+   ],
+   "abstract": "Human--humanoid collaborative carrying requires establishing contact for lifting, maintaining it during carrying, and releasing it after placing. Existing approaches either rely on model-based pipelines with hand-crafted subtasks and per-subtask contact constraints, or learn only lifting or carrying",
+   "cat": "cs.RO",
+   "comment": "This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35793",
+   "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+   "date": "2026-11-26",
+   "authors": [
+    "Mingzhe Ye",
+    "Xiao Xia",
+    "Congsheng Xu",
+    "Zhongxi Chen"
+   ],
+   "abstract": "Test-time training (TTT) equips vision-language-action (VLA) policies with episodic memory by adapting fast weights online. However, training one flat state end to end with the action loss can overwrite early cues, leaves retention unsupervised, and forces slow sequential optimization. We present Me",
+   "cat": "cs.RO",
+   "comment": "28 pages, including appendix",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35721",
+   "title": "AngularFM: Flow Matching on Joint Circles for Robot Manipulation",
+   "date": "2026-11-26",
+   "authors": [
+    "Jiahang Tu",
+    "Yucheng Wang",
+    "Yuzhuo Chen",
+    "Xiaohan Li"
+   ],
+   "abstract": "Many robot policies, including vision-language-action models and world action models, generate actions using diffusion or flow matching. For a fixed robot, generating joint-position targets avoids inverse kinematics. Revolute-joint angles can be represented on the unit circle $\\mathbb{S}^1$, motivat",
+   "cat": "cs.RO",
+   "comment": "22 pages, 7 figures. Project Page: https://ttuhamg.github.io/AngularFM/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35694",
+   "title": "Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision-Language-Action Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Yunkai Guo",
+    "Chenhui Shi",
+    "Genming Cui",
+    "Zonghao Guo"
+   ],
+   "abstract": "Recently, vision-language-action (VLA) models have demonstrated exceptional capability in completing specified tasks. However, most VLAs allocate the same patch density to task-relevant regions as to the background. Existing solutions attempt to implicitly strengthen attention of encoded patch featu",
+   "cat": "cs.CV",
+   "comment": "17 pages, 12 figures, 8 tables. Project page: https://guoyunkai2002.github.io/FoFo/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35690",
+   "title": "Endogenous and Exogenous Memory for World Action Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Zerui Gong",
+    "Marina Barannikov",
+    "Zhonghua Wu",
+    "Shanshan Lu"
+   ],
+   "abstract": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode ra",
+   "cat": "cs.RO",
+   "comment": "",
+   "hf": {
+    "up": 3,
+    "repo": "https://github.com/PAWTeam-EAI/em-wam",
+    "stars": 0,
+    "proj": "https://pawteam-eai.github.io/em-wam/"
+   },
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35623",
+   "title": "LocoSusp: Learning Virtual Suspension for Stable Wheeled-Legged Mobile Platforms",
+   "date": "2026-11-26",
+   "authors": [
+    "Yongen Zhao",
+    "Xuanli Zhao",
+    "Jinyu Gao",
+    "Wenzhi Lu"
+   ],
+   "abstract": "Wheeled-legged robots have achieved impressive terrain traversal capabilities, yet practical applications as mobile platforms require more than merely passing through challenging terrains. Terrain-induced vibration, impact, and body oscillation can significantly degrade onboard sensing and payload u",
+   "cat": "cs.RO",
+   "comment": "8 pages, 10 figures, 3 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35591",
+   "title": "SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation",
+   "date": "2026-11-26",
+   "authors": [
+    "Hu Fu",
+    "Junjie Huang",
+    "Fang Li",
+    "Zhixiang Duan"
+   ],
+   "abstract": "Vision-language-action models inherit visual-semantic knowledge from pretrained vision-language models, yet remain vulnerable to distribution shifts in observations, instructions, and manipulation conditions. A key limitation is that pretrained VLMs lack explicit spatial awareness required for manip",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
-  },
-  {
-   "id": "2611.36009",
-   "title": "Speculative Action Generation for World Action Models",
-   "date": "2026-11-26",
-   "authors": [
-    "Lingkun Xiu",
-    "Xiaobo Wang",
-    "Bingwen Wei",
-    "Ruoyu Zhao"
-   ],
-   "abstract": "World Action Models (WAMs) have shown strong capabilities in robotic manipulation by jointly predicting actions and future visual observations. However, iterative denoising incurs high inference latency, hindering continuous robot control in real time. Although recent methods have reduced the cost o",
-   "cat": "cs.RO",
-   "comment": "21 pages, 4 figures. Project page: https://sag-wam.github.io/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35981",
-   "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
-   "date": "2026-11-26",
-   "authors": [
-    "Yuchen Sun",
-    "Haoyu Wang",
-    "Hang Zhang",
-    "Qihang Yan"
-   ],
-   "abstract": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context c",
-   "cat": "cs.RO",
-   "comment": "Code: https://github.com/embodied-manipulation/stage-robotics",
-   "code_in_text": [
-    "https://github.com/embodied-manipulation/stage-robotics"
-   ]
-  },
-  {
-   "id": "2611.35954",
-   "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
-   "date": "2026-11-26",
-   "authors": [
-    "Zhenyu Wei",
-    "Haoyang Luo",
-    "Chixuan Zhang",
-    "Guo Chen"
-   ],
-   "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal ",
-   "cat": "cs.CV",
-   "comment": "Accepted at NeurIPS 2026. 17 pages, 8 figures, 5 tables",
-   "code_in_text": []
   }
  ],
- "repos": []
+ "repos": [
+  {
+   "title": "Action-conditioned world models for Rust",
+   "arxiv": null,
+   "repo": "AndrejOrsula/world_model",
+   "id_in_readme": false,
+   "title_in_readme": true,
+   "name_in_readme": true,
+   "official_claim": false,
+   "unofficial_claim": false,
+   "coming_soon": false,
+   "usage": true,
+   "weights": true,
+   "len": 1279,
+   "evidence": [],
+   "head": " world_model Action-conditioned world models for Rust, built on Burn. A dynamics model encodes observations into a latent state and forecasts future observations for a sequence of actions. Usage toml dependencies world_m",
+   "tier": "B",
+   "why": "paper cited + runnable usage, no explicit 'official' claim"
+  }
+ ]
 }

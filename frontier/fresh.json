@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 03:03Z",
+ "generated": "2026-11-30 03:33Z",
  "papers": [
   {
    "id": "2611.36064",
@@ -61,6 +61,187 @@
    "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal ",
    "cat": "cs.CV",
    "comment": "Accepted at NeurIPS 2026. 17 pages, 8 figures, 5 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35840",
+   "title": "Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping",
+   "date": "2026-11-26",
+   "authors": [
+    "Xuanyu Zhang",
+    "He Li",
+    "Xinxiang Lou",
+    "Lu Chen"
+   ],
+   "abstract": "Dexterous grasping in densely packed same-category clutter remains challenging for Vision-Language-Action (VLA) policies, in part because text-prompted VLAs provide little guidance for selecting among visually identical instances. Although external object masks are commonly provided as visual prompt",
+   "cat": "cs.RO",
+   "comment": "Accepted at the 10th Conference on Robot Learning (CoRL 2026)",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35838",
+   "title": "Mirror Stress Test of TotalSegmentator and CADS: Position Dependence and Left-Right Labeling in CT Organ Segmentation",
+   "date": "2026-11-26",
+   "authors": [
+    "Ehsan Rassekh"
+   ],
+   "abstract": "Whole-body CT segmentation tools such as TotalSegmentator label more than one hundred structures, including pairs such as the left and the right kidney. Models of this kind are usually trained without left-right mirroring, because mirrored training images would make the left and right labels ambiguo",
+   "cat": "cs.CV",
+   "comment": "9 pages, 4 figures, 6 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35826",
+   "title": "Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot",
+   "date": "2026-11-26",
+   "authors": [
+    "Junyao He",
+    "Zaide Zhang"
+   ],
+   "abstract": "Inspection robots commonly mount their RGB-D cameras on an articulated head while the LiDAR remains fixed to the chassis, so a single rigid extrinsic between the two sensors is valid only at the joint configuration in which it was measured. In this paper, we present Robot View, a mapping and inspect",
+   "cat": "cs.RO",
+   "comment": "13 pages, 6 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35808",
+   "title": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking",
+   "date": "2026-11-26",
+   "authors": [
+    "Yibo Xia",
+    "Rui Li",
+    "RongSheng Qu",
+    "Weixin Li"
+   ],
+   "abstract": "Human--humanoid collaborative carrying requires establishing contact for lifting, maintaining it during carrying, and releasing it after placing. Existing approaches either rely on model-based pipelines with hand-crafted subtasks and per-subtask contact constraints, or learn only lifting or carrying",
+   "cat": "cs.RO",
+   "comment": "This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35793",
+   "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+   "date": "2026-11-26",
+   "authors": [
+    "Mingzhe Ye",
+    "Xiao Xia",
+    "Congsheng Xu",
+    "Zhongxi Chen"
+   ],
+   "abstract": "Test-time training (TTT) equips vision-language-action (VLA) policies with episodic memory by adapting fast weights online. However, training one flat state end to end with the action loss can overwrite early cues, leaves retention unsupervised, and forces slow sequential optimization. We present Me",
+   "cat": "cs.RO",
+   "comment": "28 pages, including appendix",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35752",
+   "title": "Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model",
+   "date": "2026-11-26",
+   "authors": [
+    "Zikun Zhuang",
+    "Ming Lei",
+    "Jun Wang",
+    "Malin Wang"
+   ],
+   "abstract": "Humanoid behavior foundation models (BFMs) provide coordinated whole-body behavior, but terrain-independent references can prescribe contacts that are incompatible with the current scene. We present Perceptive SONIC, a perceptive joint-action residual framework that reuses off-the-shelf SONIC. This ",
+   "cat": "cs.RO",
+   "comment": "8 pages, 7 figures, 7 tables. Project page: https://perceptive-sonic.github.io/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35721",
+   "title": "AngularFM: Flow Matching on Joint Circles for Robot Manipulation",
+   "date": "2026-11-26",
+   "authors": [
+    "Jiahang Tu",
+    "Yucheng Wang",
+    "Yuzhuo Chen",
+    "Xiaohan Li"
+   ],
+   "abstract": "Many robot policies, including vision-language-action models and world action models, generate actions using diffusion or flow matching. For a fixed robot, generating joint-position targets avoids inverse kinematics. Revolute-joint angles can be represented on the unit circle $\\mathbb{S}^1$, motivat",
+   "cat": "cs.RO",
+   "comment": "22 pages, 7 figures. Project Page: https://ttuhamg.github.io/AngularFM/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35694",
+   "title": "Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision-Language-Action Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Yunkai Guo",
+    "Chenhui Shi",
+    "Genming Cui",
+    "Zonghao Guo"
+   ],
+   "abstract": "Recently, vision-language-action (VLA) models have demonstrated exceptional capability in completing specified tasks. However, most VLAs allocate the same patch density to task-relevant regions as to the background. Existing solutions attempt to implicitly strengthen attention of encoded patch featu",
+   "cat": "cs.CV",
+   "comment": "17 pages, 12 figures, 8 tables. Project page: https://guoyunkai2002.github.io/FoFo/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35690",
+   "title": "Endogenous and Exogenous Memory for World Action Models",
+   "date": "2026-11-26",
+   "authors": [
+    "Zerui Gong",
+    "Marina Barannikov",
+    "Zhonghua Wu",
+    "Shanshan Lu"
+   ],
+   "abstract": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode ra",
+   "cat": "cs.RO",
+   "comment": "",
+   "hf": {
+    "up": 3,
+    "repo": "https://github.com/PAWTeam-EAI/em-wam",
+    "stars": 0,
+    "proj": "https://pawteam-eai.github.io/em-wam/"
+   },
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35623",
+   "title": "LocoSusp: Learning Virtual Suspension for Stable Wheeled-Legged Mobile Platforms",
+   "date": "2026-11-26",
+   "authors": [
+    "Yongen Zhao",
+    "Xuanli Zhao",
+    "Jinyu Gao",
+    "Wenzhi Lu"
+   ],
+   "abstract": "Wheeled-legged robots have achieved impressive terrain traversal capabilities, yet practical applications as mobile platforms require more than merely passing through challenging terrains. Terrain-induced vibration, impact, and body oscillation can significantly degrade onboard sensing and payload u",
+   "cat": "cs.RO",
+   "comment": "8 pages, 10 figures, 3 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35609",
+   "title": "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
+   "date": "2026-11-26",
+   "authors": [
+    "Yu Liu",
+    "Jialiang Zhang",
+    "Haitao Lin",
+    "Ziyi Cai"
+   ],
+   "abstract": "World action models (WAMs) typically condition actions on appearance-dominated RGB features, conflating what the action reads with what the world model predicts. We ask whether action needs appearance. Inspired by the what and where pathways of primate vision, we hypothesize that action requires onl",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35591",
+   "title": "SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation",
+   "date": "2026-11-26",
+   "authors": [
+    "Hu Fu",
+    "Junjie Huang",
+    "Fang Li",
+    "Zhixiang Duan"
+   ],
+   "abstract": "Vision-language-action models inherit visual-semantic knowledge from pretrained vision-language models, yet remain vulnerable to distribution shifts in observations, instructions, and manipulation conditions. A key limitation is that pretrained VLMs lack explicit spatial awareness required for manip",
+   "cat": "cs.RO",
+   "comment": "",
    "code_in_text": []
   },
   {
@@ -699,7 +880,7 @@
    ],
    "abstract": "World-action models (WAMs) unify future video prediction and action generation for robotic control, but their reliance on iterative denoising incurs substantial inference costs. Distilling these models into few-step generators offers a promising route to efficient deployment, yet maintaining task pe",
    "cat": "cs.CV",
-   "comment": "16 pages, 5 figures",
+   "comment": "16 pages, 5 figures; added project page link and improved layout; results unchanged",
    "code_in_text": []
   },
   {
@@ -1496,6 +1677,12 @@
    "abstract": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for imp",
    "cat": "cs.RO",
    "comment": "",
+   "hf": {
+    "up": 5,
+    "repo": "https://github.com/aim-uofa/RoboHarness-RL",
+    "stars": 6,
+    "proj": "https://aim-uofa.github.io/RoboHarness-RL/"
+   },
    "code_in_text": []
   },
   {
@@ -1618,182 +1805,9 @@
    "hf": {
     "up": 1,
     "repo": "https://github.com/shaolonl-16/LeanWAM-code",
-    "stars": null,
+    "stars": 1,
     "proj": "https://shaolonl-16.github.io/leanwam/"
    },
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31715",
-   "title": "Weight-Space Programming for Targeted Repair of Robot Foundation Models",
-   "date": "2026-11-24",
-   "authors": [
-    "Kyle Coelho",
-    "Eugen Solowjow"
-   ],
-   "abstract": "This paper demonstrates an approach for correcting failures of robot foundation models (RFMs) without additional data collection, demonstrations, or training. We apply weight-space programming (WSP), in which a language-model agent directly reads and writes a neural network's parameters, to a large,",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31705",
-   "title": "FoveaWAM: Role-Aware 4D World-Action Modeling for Dynamic Manipulation",
-   "date": "2026-11-23",
-   "authors": [
-    "Jiaqi Yin",
-    "Baoyue Zhang",
-    "Jiyuan Zhang",
-    "Wenxuan Liu"
-   ],
-   "abstract": "To manipulate a moving object, a policy must predict the scene at the moment its action executes, yet every millisecond spent predicting pushes that moment further away. Scene-level forecasts are computationally expensive, whereas target-centric forecasts can omit nearby objects that affect contact.",
-   "cat": "cs.RO",
-   "comment": "19 pages, 9 figures. Supplementary material included",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31644",
-   "title": "The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins",
-   "date": "2026-11-23",
-   "authors": [
-    "Mauricio Muñoz Arias"
-   ],
-   "abstract": "Two wiring diagrams now cover the whole central nervous system of an adult fruit fly: one female, one male. Can such a diagram, run as a network of spiking neurons, drive a body? And if we swap the body's muscles for engineered actuators, what survives? We ran both connectomes, BANC and MaleCNS, as ",
-   "cat": "physics.bio-ph",
-   "comment": "27 pages, 7 figures. Submitted to PLOS Computational Biology. Code, configurations and figure data: Zenodo doi:10.5281/zenodo.24302416 (public on journal publication)",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31588",
-   "title": "One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning",
-   "date": "2026-11-23",
-   "authors": [
-    "John Marangola",
-    "Antonia Bronars",
-    "Younghyo Park",
-    "Stephen Andrews"
-   ],
-   "abstract": "Sim-to-real reinforcement learning (RL) has enabled impressive robotic behaviors, yet deploying policies directly from vision remains challenging. A common approach first trains a teacher policy with RL using privileged state observations, then distills its behavior into a vision-based student via i",
-   "cat": "cs.LG",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31577",
-   "title": "FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator",
-   "date": "2026-11-23",
-   "authors": [
-    "Wenkang Hu",
-    "Haoran Wang",
-    "Liu Liu",
-    "Wenchao Huang"
-   ],
-   "abstract": "Fabric manipulation challenges robot policies with changing geometry, self-occlusion, and contact, yet standardized evaluation remains focused on rigid objects. We introduce FabricBench, a benchmark for bimanual fabric manipulation with six tasks spanning garments, silk, and bags, 10,000 simulation-",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31535",
-   "title": "Hi3R-VLA: Grounding Semantics and Actions in 3D",
-   "date": "2026-11-23",
-   "authors": [
-    "Shizhe Chen",
-    "Paul Pacaud",
-    "Cordelia Schmid"
-   ],
-   "abstract": "While recent vision-language-action (VLA) models increasingly incorporate 3D geometry, how to effectively exploit it for precise and generalizable action prediction remains a central challenge. We introduce Hi3R-VLA, a 3D policy that grounds heterogeneous modalities - vision, language, and action - ",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31511",
-   "title": "Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs",
-   "date": "2026-11-23",
-   "authors": [
-    "Adrià Ruiz",
-    "Bartłomiej Twardowski",
-    "Tinne Tuytelaars",
-    "Sergi Masip"
-   ],
-   "abstract": "Recent work shows that pretrained Vision-Language-Action (VLA) models exhibit near-zero forgetting in specific continual learning settings with experience replay. However, robustness to domain shift of learned tasks remains unexplored. In this work, we study the robustness of Pi0 fine-tuned with exp",
-   "cat": "cs.LG",
-   "comment": "Presented at the CoRL 2026 Workshop on Robot Learning at Deployment (Learn@Deploy). Project page: https://adrrp.github.io/vla-ood-robustness",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31488",
-   "title": "Embodied Neuro-symbolic AI: Making Robot Behavior Auditable, Safe, and Scalable",
-   "date": "2026-11-23",
-   "authors": [
-    "Ruwan Wickramarachchi",
-    "Jonathan Francis",
-    "Alessandro Oltramari"
-   ],
-   "abstract": "Current Vision-Language-Action (VLA) end-to-end systems have driven major progress in robot learning, yet they still face persistent barriers to dependable real-world deployment. In practice, these models often exhibit brittle generalization under distribution shift (i.e., novel objects, layouts, li",
-   "cat": "cs.RO",
-   "comment": "6 pages, 2 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31452",
-   "title": "Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models",
-   "date": "2026-11-23",
-   "authors": [
-    "Guangting Zheng",
-    "Shaoxuan Wang",
-    "Yu Yuan",
-    "Zhipeng Tang"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models effectively learn action policies from robot demonstrations, but struggle to generalize to changes in object positions and task goals. General multimodal foundation models (MFMs) offer complementary scene understanding and spatial reasoning, but remain slow and un",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31240",
-   "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action",
-   "date": "2026-11-23",
-   "authors": [
-    "Seongchan Kim",
-    "Soowon Son",
-    "Sangoh Kim",
-    "Hyunah Ko"
-   ],
-   "abstract": "Reasoning vision-language-action (VLA) models for autonomous driving use chain-of-thought (CoT) reasoning to guide action generation, but incur substantial memory and computational costs. We study structured pruning for these models, focusing on preserving both scene understanding and trajectory pre",
-   "cat": "cs.CV",
-   "comment": "45 pages. Project page: https://cvlab-kaist.github.io/MoOP",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31195",
-   "title": "VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control",
-   "date": "2026-11-23",
-   "authors": [
-    "Boqi Zhao",
-    "Dechen Gao",
-    "Hanchu Zhou",
-    "Hang Wang"
-   ],
-   "abstract": "World action model (WAM) is a promising paradigm for visuomotor control by jointly modeling world dynamics and actions. Notably, existing WAMs often rely on large generative models and iterative sampling which incur substantial latency for action generation, limiting real-time deployment. In particu",
-   "cat": "cs.RO",
-   "comment": "Project page. http://ucd-dare.github.io/VITA-WAM. Equal Contributors: Boqi Zhao, Dechen Gao. Corresponding Author: Junshan Zhang",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.31173",
-   "title": "EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation",
-   "date": "2026-11-23",
-   "authors": [
-    "Fan Xu",
-    "Zhongtao Wang",
-    "Hao Wu",
-    "Yitong Zhu"
-   ],
-   "abstract": "Long-horizon robotic manipulation demands reliable execution across interdependent stages, yet standalone World-Action Models (WAMs) suffer from compounding physical errors, while stateless Vision-Language Model (VLM) supervision incurs prohibitive chunkwise latency and lacks 3D spatial persistence.",
-   "cat": "cs.RO",
-   "comment": "",
    "code_in_text": []
   }
  ]
