@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 05:04Z",
+ "generated": "2026-11-30 05:35Z",
  "items": [
   {
    "section": "Manipulation",
@@ -53,6 +53,24 @@
    "section": "Loco-Manipulation and Whole-Body-Control",
    "venue": "arXiv",
    "date": "2026-11-24",
+   "url": "https://arxiv.org/abs/2611.32260",
+   "title": "EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances, [repository](https://github.com/EgoLoAF/EgoLoAF-Official)",
+   "gh": {
+    "official": false,
+    "stars": 1,
+    "forks": 2,
+    "issues": 0,
+    "pushed": "2026-11-23",
+    "created": "2026-11-18",
+    "spd": 0.08,
+    "license": null,
+    "full": "YuhengNa/EgoLoAF"
+   }
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-24",
    "url": "https://arxiv.org/abs/2611.32944",
    "title": "DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking"
   },
@@ -69,24 +87,6 @@
    "date": "2026-11-24",
    "url": "https://arxiv.org/abs/2611.32642",
    "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots"
-  },
-  {
-   "section": "Loco-Manipulation and Whole-Body-Control",
-   "venue": "arXiv",
-   "date": "2026-11-24",
-   "url": "https://arxiv.org/abs/2611.32260",
-   "title": "EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances, [repository](https://github.com/EgoLoAF/EgoLoAF-Official)",
-   "gh": {
-    "official": false,
-    "stars": 0,
-    "forks": 1,
-    "issues": 0,
-    "pushed": "2026-11-23",
-    "created": "2026-11-18",
-    "spd": 0.0,
-    "license": null,
-    "full": "YuhengNa/EgoLoAF"
-   }
   },
   {
    "section": "Loco-Manipulation and Whole-Body-Control",

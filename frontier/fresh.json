@@ -1,6 +1,298 @@
 {
- "generated": "2026-11-30 04:33Z",
+ "generated": "2026-11-30 05:34Z",
  "papers": [
+  {
+   "id": "2611.37301",
+   "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
+   "date": "2026-11-27",
+   "authors": [
+    "Jintao Kong",
+    "Yingnan Guo",
+    "Zedong Chu",
+    "Mu Xu"
+   ],
+   "abstract": "To guide data collection across embodiments, we study which navigation behaviors transfer through shared experience and which failures require corrections at states reached after policy deviations. We propose NaviBridge, a unified world-action model that jointly predicts future observations and acti",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37300",
+   "title": "Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces",
+   "date": "2026-11-27",
+   "authors": [
+    "Qiyin Huang",
+    "Yijia Lei",
+    "Yue Wang",
+    "Lunwei Zhang"
+   ],
+   "abstract": "Two-fingered in-hand object reorientation showcases robotic dexterity but requires real-time adaptation to dynamically changing external forces, such as gravity and contact forces. Among them, object-environment contact forces are particularly complex and variable. Existing methods often rely on exp",
+   "cat": "cs.RO",
+   "comment": "18 pages, 13 figures, 4 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37282",
+   "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
+   "date": "2026-11-27",
+   "authors": [
+    "Qiushen Pan",
+    "Haoming Zhao",
+    "Chen Lin",
+    "Song Ran"
+   ],
+   "abstract": "Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous manipulation is scarce---diluted by non-manipulat",
+   "cat": "cs.CV",
+   "comment": "15 pages, 2 figures, 8 tables. Dataset: https://huggingface.co/datasets/zatt-ai/ZEGO",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37248",
+   "title": "Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence",
+   "date": "2026-11-27",
+   "authors": [
+    "Huseyin Tugcan Dinc",
+    "Johannes Heidersberger",
+    "Christos Kyriazis",
+    "Tobias Wagner"
+   ],
+   "abstract": "Assembling a lunar base from Earth requires operation across a round-trip delay of around three seconds, making direct teleoperation demanding, while autonomy alone cannot handle all situations remotely. We present a unified Earth-to-Moon robotic manipulation framework that combines learning from de",
+   "cat": "cs.RO",
+   "comment": "6 pages, 7 Figures, Accepted and presented in IEEE Conference on Telepresence 2026, Bristol, UK",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37211",
+   "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+   "date": "2026-11-27",
+   "authors": [
+    "Christian Bianchi",
+    "Mehdi Amlal",
+    "Alessio Palma",
+    "Matteo Gioia"
+   ],
+   "abstract": "Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a nove",
+   "cat": "cs.RO",
+   "comment": "8 pages, 4 figures, 2 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37173",
+   "title": "Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation",
+   "date": "2026-11-27",
+   "authors": [
+    "Ji Pei"
+   ],
+   "abstract": "World-action models (WAMs) predict future video together with actions, on the premise that a policy which imagines the future acts better. We test whether this foresight survives deployment, on a nine-stage bimanual routine with two 7-DoF arms and two 20-DoF hands, learned from 2,932 glove-teleopera",
+   "cat": "cs.RO",
+   "comment": "6 pages, 3 figures, 5 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37099",
+   "title": "Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation",
+   "date": "2026-11-27",
+   "authors": [
+    "Mahdi Nozari",
+    "Aghil Yousefi-Koma",
+    "Alireza Naeini"
+   ],
+   "abstract": "The advancement of smart materials has contributed to their expanded role in robotics, despite their typically low operational frequency. Examples of these materials include SMA wires and TCPs, which are activated by heat and require cooling to return to their original state without external forces.",
+   "cat": "cs.RO",
+   "comment": "6 pages, 9 figures. Published in the 12th RSI International Conference on Robotics and Mechatronics (ICRoM 2024)",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37054",
+   "title": "TEOD-Planner: Tracking-Error-Aware Whole-Body Planning for USVs in Narrow Waterways",
+   "date": "2026-11-27",
+   "authors": [
+    "Tianren Liu",
+    "Xufei Cui",
+    "Jiankun Yang",
+    "Shaobo Zhou"
+   ],
+   "abstract": "Safe navigation through narrow waterways requires trajectory planners to dynamically adjust obstacle clearance in response to tracking errors while ensuring rapid convergence. However existing local planners commonly approximate the robot geometry through isotropic inflation and further increase the",
+   "cat": "cs.RO",
+   "comment": "8 pages, 9 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37034",
+   "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
+   "date": "2026-11-27",
+   "authors": [
+    "Wen Xiao",
+    "Shihao Zhou",
+    "Jian Qiao",
+    "Wenyuan Sheng"
+   ],
+   "abstract": "Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored. We first build Tactile Simple Baseline from existing designs as a reference policy with both tactile hi",
+   "cat": "cs.RO",
+   "comment": "16 pages, including supplementary material",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37025",
+   "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+   "date": "2026-11-27",
+   "authors": [
+    "Xinzhe Chen",
+    "Liangming Zhao",
+    "Xinyi Jiang",
+    "Shaozheng Zheng"
+   ],
+   "abstract": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing. The prevailing approaches use vision-language-action models (VLAs) or world action models (WAMs) to generate",
+   "cat": "cs.RO",
+   "comment": "12 pages, 7 figures, 4 tables. Project page: https://impel-humanoid.github.io/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37012",
+   "title": "Who and Where Am I? Embodied Cognition-Aware Humanoid Agents",
+   "date": "2026-11-27",
+   "authors": [
+    "Fan Lu",
+    "Wentao Zhu",
+    "Kwan-Yee Lin",
+    "Wayne Wu"
+   ],
+   "abstract": "The ability to simulate humanoid agents with human-like daily behavior is a crucial step toward developing intelligent robotic systems, as these systems are expected to operate and interact in human-centric environments. However, current humanoid agents in simulation environments typically emphasize",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36978",
+   "title": "Hand2Robot: An End-user Friendly Demonstration Collection Framework to Facilitate Home Deployment of Imitation Learning",
+   "date": "2026-11-27",
+   "authors": [
+    "Moniruzzaman Akash",
+    "Sujosh Nag",
+    "Sajay Arthanat",
+    "Momotaz Begum"
+   ],
+   "abstract": "We present Hand2Robot (H2R), a pipeline that lets users demonstrate tasks with their own hands and converts egocentric RGB-D recordings into visuomotor policy training data. The key idea is to use how and when a person grasps an object to guide conversion to a parallel-jaw gripper. Six grasp-specifi",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36926",
+   "title": "GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization",
+   "date": "2026-11-27",
+   "authors": [
+    "Hui Liu",
+    "Fangqi Zhu",
+    "Junhao Li",
+    "Xiaoyi Pang"
+   ],
+   "abstract": "Generative world models hold great promise for scalable robot policy evaluation and optimization in imagined environments. However, their pixel-level training objectives emphasize appearance, so rollouts often look realistic but mispredict the outcomes of actions, especially when errors unfold acros",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36906",
+   "title": "PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces",
+   "date": "2026-11-27",
+   "authors": [
+    "Amir Hossain Raj",
+    "Dibyendu Das",
+    "Harsh Rangwala",
+    "Xuesu Xiao"
+   ],
+   "abstract": "While humanoid robots can walk, carry, and manipulate on their own, many everyday objects, from ladders to dining tables, can be too large for one robot to transport alone and require two to work as a team. In this paper, we develop a learning framework for vision-based cooperative transport, allowi",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36815",
+   "title": "SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models",
+   "date": "2026-11-27",
+   "authors": [
+    "Pengxiang Ding",
+    "Xuanxuan An",
+    "Kexian Yu",
+    "Haoying Wang"
+   ],
+   "abstract": "Vision-Language-Action (VLA) models have shown strong potential for language-conditioned robotic manipulation, but their reliance on 2D visual backbones limits precise reasoning about depth, spatial relations, and contact-rich actions. We propose SAGE-3D, a semantic-aware 3D VLA framework that align",
+   "cat": "cs.RO",
+   "comment": "Accepted at the 10th Conference on Robot Learning (CoRL 2026). Project page at https://sage3d-vla.github.io/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36812",
+   "title": "InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding",
+   "date": "2026-11-27",
+   "authors": [
+    "Lin Wu",
+    "Bowen Dang",
+    "Jinxian Zhou",
+    "Xiangyu Huang"
+   ],
+   "abstract": "Describing a two-person interaction requires knowing not only what happens but who does what to whom. We find that current motion-language models largely lack this ability: a strong two-person baseline gives both people the same description in 67.8% of interactions, and when the two motion streams a",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36809",
+   "title": "HOMER: Multi-Person Pose and Box Estimation from Dual Linear-Array Radar in Unseen Rooms",
+   "date": "2026-11-27",
+   "authors": [
+    "Haochen Chai",
+    "Qixu Zhu",
+    "Haobo Li"
+   ],
+   "abstract": "Radar can watch over older people at home without a camera, but every home that installs it is a room the sensor has never seen, often shared by several people. We present HOMER, a model for multi-person pose and box estimation from two linear-array millimeter-wave radars built around two facts of t",
+   "cat": "cs.HC",
+   "comment": "16 pages (10 pages main text + 6 pages supplementary material), 7 figures, 10 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36798",
+   "title": "SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models",
+   "date": "2026-11-27",
+   "authors": [
+    "Hang Yu",
+    "Wenrui Bao",
+    "Kunyang Li",
+    "Anh Dao"
+   ],
+   "abstract": "World-action models (WAMs) leverage predictive visual representations for robotic manipulation, yet iterative action generation incurs substantial inference overhead. Existing one-step methods primarily modify action generation rather than enriching historical conditioning, which becomes particularl",
+   "cat": "cs.RO",
+   "comment": "18 pages, 3 figures, 11 tables. Includes supplementary material",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36786",
+   "title": "How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies",
+   "date": "2026-11-27",
+   "authors": [
+    "Chanho Lee"
+   ],
+   "abstract": "Vision-language-action (VLA) policies increasingly receive wrist wrench and contact signals in their state, yet a behavior-cloned policy given the full wrench can still fail to bind its behavior to it. On a real-robot suction picking task with a force-sensitive payload -- a hard contact-force limit,",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.36784",
+   "title": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+   "date": "2026-11-27",
+   "authors": [
+    "Rui Li",
+    "Zixuan Hu",
+    "Fucheng Cai",
+    "Chenxi Li"
+   ],
+   "abstract": "AI scientists can already search the literature, propose hypotheses and design experiments, yet wet-lab execution still largely depends on human researchers. Embodied agents could take over these complex, repetitive operations, but training them directly on real instruments is risky, making simulati",
+   "cat": "cs.RO",
+   "comment": "25 pages, 22 figures, 15 tables. Project page: https://rui-li023.github.io/scigenesis-site",
+   "code_in_text": []
+  },
   {
    "id": "2611.36715",
    "title": "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies",
@@ -70,7 +362,7 @@
    "cat": "cs.RO",
    "comment": "Webpage: https://lean-as-policy.github.io/",
    "hf": {
-    "up": 5,
+    "up": 7,
     "repo": "https://github.com/WeichenFan/LEAP",
     "stars": 2,
     "proj": "https://lean-as-policy.github.io/"
@@ -457,7 +749,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 4,
+    "up": 5,
     "repo": "https://github.com/PAWTeam-EAI/em-wam",
     "stars": 0,
     "proj": "https://pawteam-eai.github.io/em-wam/"
@@ -641,9 +933,9 @@
    "cat": "cs.CV",
    "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "hf": {
-    "up": 3,
+    "up": 40,
     "repo": "https://github.com/GarlicBa/EponaX",
-    "stars": null,
+    "stars": 6,
     "proj": "https://garlicba.github.io/EponaX/"
    },
    "code_in_text": []
@@ -1500,305 +1792,6 @@
    "abstract": "In vision-based teleoperation of robotic hands, the operator receives no haptic feedback and therefore struggles to regulate the grasp force, while adding tactile sensors to the fingers increases wiring, cost and integration complexity. Compliant hands offer an alternative, as their mechanical compl",
    "cat": "cs.RO",
    "comment": "This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible. Project page: https://huijiang-wang.github.io/selfsensing-hand/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32903",
-   "title": "IMPACT-Seg: Consistent Anatomical Segmentation and Representation Learning Across CT, CBCT, and MRI",
-   "date": "2026-11-24",
-   "authors": [
-    "Cédric Hémon",
-    "Valentin Boussot",
-    "Matthew McCormick",
-    "Lukas Zimmermann"
-   ],
-   "abstract": "Computed tomography (CT), cone-beam CT (CBCT), and magnetic resonance imaging (MRI) provide complementary representations of the same underlying anatomy, yet substantial differences in image appearance challenge consistent segmentation and deformable registration in adaptive radiotherapy. We investi",
-   "cat": "cs.CV",
-   "comment": "preprint (https://github.com/HEMONCedric/IMPACTSeg, https://huggingface.co/HCedric/IMPACTSeg)",
-   "code_in_text": [
-    "https://github.com/HEMONCedric/IMPACTSeg"
-   ]
-  },
-  {
-   "id": "2611.32858",
-   "title": "What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions",
-   "date": "2026-11-24",
-   "authors": [
-    "Maximilian Xiling Li",
-    "Nils Blank",
-    "Paul Mattes",
-    "Pankhuri Vanjani"
-   ],
-   "abstract": "Discrete skill policies execute motions drawn from a finite vocabulary. In most current methods, this vocabulary is a latent codebook learned jointly with a selector and a decoder. When such a policy fails in closed loop, the failure cannot be traced to the vocabulary, to the choice of skill or to i",
-   "cat": "cs.RO",
-   "comment": "27 pages, 7 figures, 18 tables. Project page: https://intuitive-robots.github.io/mpq",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32793",
-   "title": "Back to Raw Motion: Latent-Free Diffusion Transformers for Text-to-Motion and Exact Conditional Generation",
-   "date": "2026-11-24",
-   "authors": [
-    "Yun Chen",
-    "Jeonghyeok Do",
-    "Munchurl Kim"
-   ],
-   "abstract": "As generative models tackle larger and more complex datasets, learned codecs enable efficient generation through compact latent representations, but may lose details and cannot guarantee exact preservation of given conditions. Generating directly in the original data space avoids errors introduced b",
-   "cat": "cs.CV",
-   "comment": "The first two authors contributed equally to this work (equal contribution). Please visit our project page at https://kaist-viclab.github.io/RawMo_site",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32722",
-   "title": "AG-WAM: Attention-Guided World Action Model for Accurate and Efficient Robot Manipulation",
-   "date": "2026-11-24",
-   "authors": [
-    "Hongcheng Zhang",
-    "Lei Sun",
-    "Songxuan Liu",
-    "Tengteng Pan"
-   ],
-   "abstract": "Recently developed World Action Models (WAMs) jointly predict future observations and robot actions, providing predictive context for control. However, existing WAMs typically learn implicit attention allocation with limited explicit action-relevant attention guidance, leading to limited performance",
-   "cat": "cs.RO",
-   "comment": "16 pages, 6 figures, 13 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32705",
-   "title": "Knocked Off Course: Tracing Uncommanded Motion from Perception to Action in Embodied VLAs",
-   "date": "2026-11-24",
-   "authors": [
-    "Dan Zlotnikov",
-    "Nadav Alali",
-    "Ohad Ben-Shahar"
-   ],
-   "abstract": "Vision-Language-Action models (VLAs) enable simultaneous processing of egocentric video and textual target descriptions to produce action commands for embodied tracking platforms. However, these platforms rarely move exactly as commanded, in part due to unexpected environmental disturbances such as ",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32665",
-   "title": "DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models",
-   "date": "2026-11-24",
-   "authors": [
-    "Sichen Wu",
-    "Qian Sun",
-    "Mengfan Liu",
-    "Weikai Qin"
-   ],
-   "abstract": "Vision-language-action (VLA) models have achieved strong results in arm-centric manipulation, yet humanoid whole-body control (WBC) requires dynamic balance and tightly coupled full-body coordination. Existing hierarchical humanoid VLAs typically decouple motion generation from physical execution, l",
-   "cat": "cs.RO",
-   "comment": "14 pages, 6 figures, 8 tables. Conference preprint. Corresponding author: Hesheng Wang",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32654",
-   "title": "DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation",
-   "date": "2026-11-24",
-   "authors": [
-    "Hongjia Liu",
-    "Dacheng Zhou",
-    "Minghao Fu",
-    "Chuanjun Guo"
-   ],
-   "abstract": "Robot demonstrations provide more than actions to imitate: they reveal how actions change the world and how those changes contribute to task success. Recent world-action models (WAMs) extend vision-language-action (VLA) models with the first signal by jointly predicting actions and future observatio",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32642",
-   "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
-   "date": "2026-11-24",
-   "authors": [
-    "Zihao Li",
-    "Tong Chen",
-    "Hua Song",
-    "Zitong Ding"
-   ],
-   "abstract": "Dynamic obstacle avoidance is essential for safely deploying humanoid robots in real-world environments, where rapidly approaching objects require immediate evasive responses. Recent advances in reflexive evasion have focused primarily on quadrupeds, which typically rely on large-scale whole-body ma",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32639",
-   "title": "ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning",
-   "date": "2026-11-24",
-   "authors": [
-    "Haoyuan Li",
-    "Wei Huang",
-    "Jiehong Lin",
-    "Shengrong Zhang"
-   ],
-   "abstract": "Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/failure feedback provides little information about where policies encounter bottlenecks. Moreover, repeated full-task rollout",
-   "cat": "cs.RO",
-   "comment": "27 pages, 15 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32584",
-   "title": "An XR-Based System for Enhanced Spatial Awareness in Mobile Robot Teleoperation",
-   "date": "2026-11-24",
-   "authors": [
-    "Subhransu Sourav Priyadarshan",
-    "Valentina Pericu",
-    "Federico Rollo",
-    "Gianni Viardo Vercelli"
-   ],
-   "abstract": "Teleoperation of mobile robots represents a critical capability for operations in hazardous environments, yet maintaining adequate situational awareness remains challenging without effective visualization and control interfaces. This work presents a multi-modal extended reality (XR) system for robot",
-   "cat": "cs.RO",
-   "comment": "8 pages, 6 figures, 1 table. Author accepted manuscript published in the 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM)",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32582",
-   "title": "Design, Control, and Teleoperation of a Dexterous Robotic Hand with Soft-Rigid Hybrid Fingers",
-   "date": "2026-11-24",
-   "authors": [
-    "Chao Liu",
-    "Wil J. Norton",
-    "Branden Romero",
-    "Daniela Rus"
-   ],
-   "abstract": "Adding compliance to robot hands results in higher grasp quality and robust contact with the environment. Soft hands are inherently compliant, but are typically more complex to control and model than rigid equivalents. We extend prior work on soft-rigid hybrid robot fingers into a five-fingered dext",
-   "cat": "cs.RO",
-   "comment": "9 pages,10 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32564",
-   "title": "MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory",
-   "date": "2026-11-24",
-   "authors": [
-    "Jialong Peng",
-    "Shihao Zhou",
-    "Feng Yan",
-    "Wen Xiao"
-   ],
-   "abstract": "In-context learning (ICL) offers robots a way to acquire new skills from a single demonstration without parameter updates. However, existing robotic ICL methods either rely on large-scale pretraining constrained by scarce, costly robot interaction data or require additional annotations yet struggle ",
-   "cat": "cs.RO",
-   "comment": "17 pages, 8 figures, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32523",
-   "title": "AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System",
-   "date": "2026-11-24",
-   "authors": [
-    "Kuan Xu",
-    "Tianxin Hu",
-    "Ruofei Bai",
-    "Ruimeng Liu"
-   ],
-   "abstract": "Visual-inertial-leg (VIL) state estimation offers cost-effective localization for legged robots, adding only a camera to the onboard IMU and joint encoders. However, learning-based leg odometry is limited by its supervision: networks trained in simulation suffer from the sim-to-real gap, while real-",
-   "cat": "cs.RO",
-   "comment": "19 pages,9 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32513",
-   "title": "DiffAnchor: Anchor-Space Diffusion for Monocular 3D Hand Pose Estimation",
-   "date": "2026-11-24",
-   "authors": [
-    "Changlong Jiang",
-    "Youci Tang",
-    "Haohong Kuang",
-    "Hang Xu"
-   ],
-   "abstract": "Accurate and efficient monocular 3D hand pose estimation is an important perception capability for embodied human interaction and dexterous manipulation. Recent diffusion-based methods model pose uncertainty by iteratively denoising 3D joint coordinates. However, directly diffusing the final joints ",
-   "cat": "cs.CV",
-   "comment": "10 pages. Accepted to the 2026 IEEE International Conference on Embodied AI",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32510",
-   "title": "GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving",
-   "date": "2026-11-24",
-   "authors": [
-    "JiaHui Huang",
-    "Songyan Zhang",
-    "Hanbing Li",
-    "Hanchao Leng"
-   ],
-   "abstract": "Vision-language-action (VLA) planners inherit semantic knowledge from pretrained vision-language models, but their reasoning is rarely grounded in 3D scene structure and its evolution over time. We introduce GeoVLDrive, a geometry-grounded VLA framework for 3D spatiotemporal reasoning and planning. ",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32502",
-   "title": "MRCT: An Object-Centric Two-Layer Control Architecture for Heavy-Payload Multi-Robot Transportation",
-   "date": "2026-11-24",
-   "authors": [
-    "Ning Wang",
-    "Yoshihiko Nakamura",
-    "Tianwei Zhang"
-   ],
-   "abstract": "Cooperative transportation of heavy payloads by heterogeneous mobile manipulators requires coordinated payload motion, force distribution, and compliant physical interaction. This paper presents MRCT, an object-centric two-layer control architecture for multi-robot transportation. At the object leve",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32476",
-   "title": "ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation",
-   "date": "2026-11-24",
-   "authors": [
-    "Linjing You",
-    "Zeming Yang",
-    "Zhenhao Shen",
-    "Shengqiang Xu"
-   ],
-   "abstract": "Tactile sensing is essential for contact-rich robotic manipulation, but existing visuo-tactile simulators trade physical fidelity for scalability, and benchmarks largely focus on two-finger grippers. We present ViTacLab, a framework comprising ViTacSim, ViTacBench, and ViTacPolicy. ViTacSim uses a t",
-   "cat": "cs.RO",
-   "comment": "8 pages, 5 figures, 4 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32381",
-   "title": "Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study",
-   "date": "2026-11-24",
-   "authors": [
-    "Barnabas Juhasz",
-    "Rolf Pfister"
-   ],
-   "abstract": "Large language models can write competent robot navigation code, but not only does the research on the topic advance, a model may also, due to the volume of findings, fail to recall relevant findings and apply them to the task at hand. In this work, we test whether providing particular research pape",
-   "cat": "cs.RO",
-   "comment": "10 pages, 4 figures, 6 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32304",
-   "title": "Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\\% Poisoning",
-   "date": "2026-11-24",
-   "authors": [
-    "Simin Huang",
-    "Jiawei Chen",
-    "Shaolong Zhu",
-    "Qiwei Liang"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models advance robotic manipulation, but their reliance on demonstrations exposes them to backdoor threats. Among these threats, trajectory-level targeted backdoors are particularly challenging and may pose greater safety risks than behavior-disrupting attacks: rather th",
-   "cat": "cs.AI",
-   "comment": "15 pages, 7 figures, including supplementary material. Simin Huang and Jiawei Chen contributed equally. Code: https://github.com/vla-attack/Sparse_Poison_Strong_Hijack",
-   "code_in_text": [
-    "https://github.com/vla-attack/Sparse_Poison_Strong_Hijack"
-   ]
-  },
-  {
-   "id": "2611.32260",
-   "title": "EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances",
-   "date": "2026-11-24",
-   "authors": [
-    "Yiming Zeng",
-    "Jiangyuxuan Dai",
-    "Yuheng Na",
-    "Tan Zhu Xuan"
-   ],
-   "abstract": "Training humanoid vision-language-action (VLA) models relies heavily on costly real-robot teleoperation. Recent efforts convert egocentric human demonstrations into humanoid training data. However, most methods still require wearable motion trackers and leave important hand-object interaction cues i",
-   "cat": "cs.RO",
-   "comment": "",
    "code_in_text": []
   }
  ]
