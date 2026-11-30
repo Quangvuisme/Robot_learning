@@ -1,63 +1,47 @@
 {
  "papers": [
   {
-   "id": "2611.35507",
-   "title": "SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices",
-   "date": "2026-11-26",
-   "authors": [
-    "Jiafeng Xu",
-    "Qi Li",
-    "Xinke Chai",
-    "Xiurui Guo"
-   ],
-   "abstract": "Adapting vision-language-action (VLA) models to a deployment requires demonstrations that cover the states the policy actually visits, yet robot-executed human-in-the-loop methods rely on costly physical policy rollouts. We present SteerUMI, a cloud-edge framework for robot-free, policy-guided post-",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35402",
-   "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
-   "date": "2026-11-26",
-   "authors": [
-    "Haoran Guo",
-    "Sicheng Xiong",
-    "Ruilin Zhang",
-    "Haoyang Wang"
-   ],
-   "abstract": "Tactile sensing is critical for dexterous manipulation, yet most robotic hands remain largely fingertip-centric, leaving the palm, the hand's largest continuous interaction surface, unsensed. Our insight is that palm sensing should complement rather than replicate fingertip sensing by providing mult",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35392",
-   "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
-   "date": "2026-11-26",
-   "authors": [
-    "Jiaming He",
-    "Shizhe Zhang",
-    "Jingsong Liang",
-    "Yi Yu"
-   ],
-   "abstract": "A public benchmark for offline policy evaluation also exposes the same robot demonstrations to unauthorized training. Existing unlearnable examples can undermine training, but preserving the appearance of demonstrations does not ensure that frozen policies make comparable predictions on them. We int",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35328",
-   "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+   "id": "2611.35161",
+   "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
    "date": "2026-11-25",
    "authors": [
-    "Jinxian Zhou",
-    "Lin Wu",
-    "Xiangyu Huang",
-    "Yifan Sun"
+    "Jayaraman J. Thiagarajan",
+    "Rushil Anirudh",
+    "Bharathan Balaji"
    ],
-   "abstract": "A key open challenge in humanoid robotics is learning a single policy that autonomously performs diverse whole-body interactions using onboard perception. Existing motion trackers often lack visual feedback, whereas perceptive policies typically specialize in individual task families. Contact-rich r",
+   "abstract": "Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objec",
    "cat": "cs.RO",
    "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35124",
+   "title": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
+   "date": "2026-11-25",
+   "authors": [
+    "Max Burns",
+    "Maisha Khanum",
+    "Ethan T. Le",
+    "Lilian A. Olukutukei"
+   ],
+   "abstract": "Out-of-lab joint estimation systems primarily rely on IMUs, posing a significant challenge for long-term motion tracking due to drift. To explore this challenge, we present Argus, an open-source wearable for prototyping visual-inertial human motion tracking algorithms. Each Argus module is composed ",
+   "cat": "cs.RO",
+   "comment": "Maisha Khanum and Max Burns contributed equally to this work and are listed in random order. 7 pages, 11 figures. This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35081",
+   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "date": "2026-11-25",
+   "authors": [
+    "Mingxiao Li",
+    "Zhijian Shu",
+    "Wei Yin",
+    "Jiawei Xu"
+   ],
+   "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as",
+   "cat": "cs.CV",
+   "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "code_in_text": []
   }
  ],

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 02:03Z",
+ "generated": "2026-11-30 02:33Z",
  "papers": [
   {
    "id": "2611.35507",
@@ -76,6 +76,35 @@
    "code_in_text": []
   },
   {
+   "id": "2611.35161",
+   "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+   "date": "2026-11-25",
+   "authors": [
+    "Jayaraman J. Thiagarajan",
+    "Rushil Anirudh",
+    "Bharathan Balaji"
+   ],
+   "abstract": "Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objec",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35124",
+   "title": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
+   "date": "2026-11-25",
+   "authors": [
+    "Max Burns",
+    "Maisha Khanum",
+    "Ethan T. Le",
+    "Lilian A. Olukutukei"
+   ],
+   "abstract": "Out-of-lab joint estimation systems primarily rely on IMUs, posing a significant challenge for long-term motion tracking due to drift. To explore this challenge, we present Argus, an open-source wearable for prototyping visual-inertial human motion tracking algorithms. Each Argus module is composed ",
+   "cat": "cs.RO",
+   "comment": "Maisha Khanum and Max Burns contributed equally to this work and are listed in random order. 7 pages, 11 figures. This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+   "code_in_text": []
+  },
+  {
    "id": "2611.34936",
    "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
    "date": "2026-11-25",
@@ -88,6 +117,21 @@
    "abstract": "Synthesizing diverse dexterous manipulation policies is challenging: existing simulation-based approaches rely on human demonstrations which are difficult to scale, or use generic reward functions, which provide limited control over the hand-object interactions. We propose DexLink, which addresses t",
    "cat": "cs.RO",
    "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35081",
+   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "date": "2026-11-25",
+   "authors": [
+    "Mingxiao Li",
+    "Zhijian Shu",
+    "Wei Yin",
+    "Jiawei Xu"
+   ],
+   "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as",
+   "cat": "cs.CV",
+   "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "code_in_text": []
   },
   {
@@ -179,6 +223,21 @@
    "abstract": "LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes a sparse, ordered sequence of 6-DoF end",
    "cat": "cs.RO",
    "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.35073",
+   "title": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+   "date": "2026-11-25",
+   "authors": [
+    "Daeho Lee",
+    "Jeongsu Park",
+    "Hyunjin Choi",
+    "Kyoungchul Kong"
+   ],
+   "abstract": "In lower-limb exoskeletons, human movement variability can cause a wearer-robot timing mismatch that increases ground impact at initial contact. Existing controllers modulate assistance via estimated terrain, locomotion mode, or gait phase, rarely using foot-ground distance directly in the control l",
+   "cat": "cs.RO",
+   "comment": "7 pages, 5 figures, 4 tables",
    "code_in_text": []
   },
   {
@@ -1498,7 +1557,7 @@
   },
   {
    "id": "2611.31715",
-   "title": "Sparks of Weight-Space Programming for Robot Foundation Models",
+   "title": "Weight-Space Programming for Targeted Repair of Robot Foundation Models",
    "date": "2026-11-24",
    "authors": [
     "Kyle Coelho",
@@ -1724,64 +1783,6 @@
    "abstract": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.30989",
-   "title": "WorldLeague: Benchmarking Physical Agency",
-   "date": "2026-11-23",
-   "authors": [
-    "Xinyang Zhou",
-    "Qi Li",
-    "Xinchao Wang"
-   ],
-   "abstract": "AI systems can now operate Blender, follow instructions in complex video games, and manipulate objects with robot arms. What range of physical goals can today's AI systems achieve autonomously? Answering this question requires testing systems on tasks that demand different combinations of perception",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.30963",
-   "title": "Foresight Forcing: Learning Spatial Foresight for Robotic Manipulation",
-   "date": "2026-11-23",
-   "authors": [
-    "Mishuo Han",
-    "Zhixuan Liang",
-    "Zhaoyuan Wan",
-    "Wendi Chen"
-   ],
-   "abstract": "Robotic manipulation policies can improve action prediction by anticipating how objects move and how their spatial relationships change. World Action Models (WAMs) learn to predict future visual observations, but their training objectives typically leave the underlying 3D geometric transitions impli",
-   "cat": "cs.RO",
-   "comment": "Project website: https://anson2333.github.io/foresight-forcing",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.30907",
-   "title": "DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation",
-   "date": "2026-11-23",
-   "authors": [
-    "Vinay Udit Mohan",
-    "Xuchuan Huang",
-    "Rolandos Alexandros Potamias"
-   ],
-   "abstract": "World models facilitate planning and control in robotic manipulation by enabling agents to anticipate the consequences of their actions. However, they typically rely on action-labelled interaction data that is costly to acquire and difficult to scale. These models are also often tied to the specific",
-   "cat": "cs.RO",
-   "comment": "15 pages, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.30898",
-   "title": "World Models as Native Latent Action Models",
-   "date": "2026-11-23",
-   "authors": [
-    "Qinyue Li",
-    "Weijie Qiao",
-    "Qingyi Tao",
-    "Zerui Gong"
-   ],
-   "abstract": "Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space. Latent action models (LAMs) can recover these dynamics, but they train their inverse- and forward-dynamics models ",
-   "cat": "cs.CV",
-   "comment": "19 pages, 7 figures, 6 tables. Project page: https://pawteam-eai.github.io/native-lam/",
    "code_in_text": []
   }
  ]
