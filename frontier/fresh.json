@@ -1,6 +1,213 @@
 {
- "generated": "2026-11-30 05:34Z",
+ "generated": "2026-11-30 06:33Z",
  "papers": [
+  {
+   "id": "2611.37948",
+   "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+   "date": "2026-11-27",
+   "authors": [
+    "Yaobo Liang",
+    "Lin Luo",
+    "Chengtang Yao",
+    "Zhenhua Liu"
+   ],
+   "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple,",
+   "cat": "cs.RO",
+   "comment": "Project Webpage: https://microsoft.github.io/CogACT2",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37941",
+   "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+   "date": "2026-11-27",
+   "authors": [
+    "Xiaoshen Han",
+    "Jiahang Cao",
+    "Xinghang Li",
+    "Tao Kong"
+   ],
+   "abstract": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle t",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37909",
+   "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+   "date": "2026-11-27",
+   "authors": [
+    "Daniel Dauner",
+    "Maximilian Igl",
+    "Peter Karkus",
+    "Kashyap Chitta"
+   ],
+   "abstract": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-loop training, such as reinforcement learning (RL), remains challenging. RL for ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37854",
+   "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+   "date": "2026-11-27",
+   "authors": [
+    "Cao Zhuo",
+    "Zhang Yingsheng",
+    "Qi Zekun",
+    "Chen Xuchuan"
+   ],
+   "abstract": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligen",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37830",
+   "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+   "date": "2026-11-27",
+   "authors": [
+    "Weihang Li",
+    "Junwen Huang",
+    "Muayad Chalabi",
+    "Yuan Feng"
+   ],
+   "abstract": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains ",
+   "cat": "cs.RO",
+   "comment": "Project page: https://colin-de.github.io/Metric-VLA/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37799",
+   "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+   "date": "2026-11-27",
+   "authors": [
+    "Haihong Hao",
+    "Hui Zhu",
+    "Tingda Zhuang",
+    "Wenwen Luo"
+   ],
+   "abstract": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling",
+   "cat": "cs.RO",
+   "comment": "21 pages, 12 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37735",
+   "title": "Reinforcement Learning for VLAs Requires Updating Only a Single Layer",
+   "date": "2026-11-27",
+   "authors": [
+    "Yueru Jia",
+    "Perry Dong",
+    "Dorsa Sadigh",
+    "Chelsea Finn"
+   ],
+   "abstract": "Online reinforcement learning (RL) has shown promise for improving vision-language-action (VLA) models and unlocking new manipulation capabilities. While selective VLA fine-tuning has been studied under supervised learning, the trainable capacity required during online RL remains less understood. Un",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37700",
+   "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+   "date": "2026-11-27",
+   "authors": [
+    "Haifeng Zhang",
+    "Yuchen Wang",
+    "Yuchen Bian",
+    "Ningze Qi"
+   ],
+   "abstract": "Embodied AI is moving toward long-horizon loco-manipulation and large-scale pretraining, yet such data are costly to collect on real robots, which calls for generating whole-home scenes and trajectories automatically in simulation. We present RoboHome, a whole-home simulation scene and data generati",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37687",
+   "title": "SCF-NIO: Temporal Neural Inertial Odometry in a Shared Canonical Frame",
+   "date": "2026-11-27",
+   "authors": [
+    "Qizhi Guo",
+    "Defu Lin",
+    "Shaoming He"
+   ],
+   "abstract": "Inertial measurement units (IMUs) offer low cost motion tracking, yet pure inertial integration suffers from rapid trajectory drift. Neural inertial odometry reduces this drift with learned displacement priors. However, inconsistent motion representations can limit temporal displacement estimation, ",
+   "cat": "cs.RO",
+   "comment": "7 pages, 8 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37674",
+   "title": "M-WAM: Motion-Centric World Action Model",
+   "date": "2026-11-27",
+   "authors": [
+    "Guangyang Wu",
+    "Dingyi Zhao",
+    "Xiaohong Liu",
+    "Xiufeng Song"
+   ],
+   "abstract": "World-action models learn robot control alongside future prediction, but their predictive objectives commonly emphasize visual appearance. We investigate dense 3D scene motion as a supervision target for action learning. We introduce M-WAM, which predicts pixel-aligned 3D point trajectories organize",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37622",
+   "title": "PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching",
+   "date": "2026-11-27",
+   "authors": [
+    "Jiahui Zhang",
+    "Zeren Luo",
+    "Yimin Han",
+    "Yeke Chen"
+   ],
+   "abstract": "Adversarial imitation learning enables agents to acquire skills from expert demonstrations, but early discriminator saturation can leave policies with uninformative rewards. We introduce Parallel-Policy Distribution Matching (PDM), a multi-task reinforcement learning framework with separate tracking",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37509",
+   "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+   "date": "2026-11-27",
+   "authors": [
+    "Gang Yang",
+    "Nigel Jian Wei Goh",
+    "Shuo Sun",
+    "Christina Dao Wen Lee"
+   ],
+   "abstract": "Robot manipulation policies, from vision-language-action models (VLAs) and world-action models (WAMs) to, most recently, large language model (LLM) agents, now improve within months. However, each benchmark separates them only over a narrow range: older benchmarks saturate, while on newer ones most ",
+   "cat": "cs.RO",
+   "comment": "29 pages, 21 figures, 12 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37450",
+   "title": "CMC-WAM: Causal Mechanism Coupling for World Action Models",
+   "date": "2026-11-27",
+   "authors": [
+    "Yao Zhou",
+    "Fengge Wu",
+    "Changwen Zheng",
+    "Wenwen Qiang"
+   ],
+   "abstract": "World Action Models (WAMs) jointly generate actions and predict future observations for robotic control. However, existing unified architectures do not explicitly organize the shared and role-specific information required by these processes or characterize their distinct conditioning structures. We ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.37396",
+   "title": "CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation",
+   "date": "2026-11-27",
+   "authors": [
+    "Ningze Sun",
+    "Roya Firoozi"
+   ],
+   "abstract": "Bimanual manipulation requires two arms to divide roles over time, track task progress, and ground actions in a shared scene. Policies that map a joint observation to a joint action couple the two arms inside a single network, so neither agent can be perturbed or delayed on its own. We present CoDex",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
   {
    "id": "2611.37301",
    "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
@@ -362,7 +569,7 @@
    "cat": "cs.RO",
    "comment": "Webpage: https://lean-as-policy.github.io/",
    "hf": {
-    "up": 7,
+    "up": 15,
     "repo": "https://github.com/WeichenFan/LEAP",
     "stars": 2,
     "proj": "https://lean-as-policy.github.io/"
@@ -749,7 +956,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 5,
+    "up": 6,
     "repo": "https://github.com/PAWTeam-EAI/em-wam",
     "stars": 0,
     "proj": "https://pawteam-eai.github.io/em-wam/"
@@ -933,7 +1140,7 @@
    "cat": "cs.CV",
    "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "hf": {
-    "up": 40,
+    "up": 62,
     "repo": "https://github.com/GarlicBa/EponaX",
     "stars": 6,
     "proj": "https://garlicba.github.io/EponaX/"
@@ -1583,215 +1790,6 @@
    "abstract": "Passive single-photon avalanche diode (SPAD) cameras provide short-exposure observations for low-light perception, but collecting task annotations for these sensors remains difficult, and annotated datasets are scarce. We present a 3D simulation pipeline that generates realistic photon detections to",
    "cat": "cs.CV",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33467",
-   "title": "SplatWAM: Splatting World Action Models for Real-Time 3D Imagination",
-   "date": "2026-11-24",
-   "authors": [
-    "Frank Tsu-Fang Lu",
-    "Karthik Sundar Senthilkumar",
-    "Christopher Thirgood",
-    "Oscar Mendez"
-   ],
-   "abstract": "World models typically predict future observations in pixel or latent space, limiting their ability to directly represent true 3D scene evolution. We present SplatWAM (Splatting World Action Model), a generative world model that learns action-conditioned dynamics directly over compact 3D Gaussian pr",
-   "cat": "cs.CV",
-   "comment": "21 pages, 15 figures, 13 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33460",
-   "title": "Fast Muscle-Driven Whole-Body Motion Tracking with a Differentiable World Model",
-   "date": "2026-11-24",
-   "authors": [
-    "Kaibo He",
-    "Maciej Bakowicz",
-    "Shihe Zhou",
-    "Yusen Feng"
-   ],
-   "abstract": "Tracking motion capture with a whole-body musculoskeletal model means coordinating hundreds of muscles through contact, and current controllers take hours to days of GPU time to train, so every tuning decision is expensive. SuperMimic trains a tracking policy by backpropagating through the rollouts ",
-   "cat": "cs.LG",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33407",
-   "title": "An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining",
-   "date": "2026-11-24",
-   "authors": [
-    "Nathan A. C. Hogg",
-    "Matt Hyatt",
-    "Neil Klingensmith",
-    "George K. Thiruvathukal"
-   ],
-   "abstract": "Agile humanoid locomotion requires controllers that can adapt to rapidly changing motion demands while remaining stable and robust. Recent locomotion controllers are typically designed with either a dense reward that is carefully shaped to encourage steps and penalize falling, or by using a referenc",
-   "cat": "cs.RO",
-   "comment": "8 pages, 13 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33398",
-   "title": "Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models",
-   "date": "2026-11-24",
-   "authors": [
-    "Vanshaj Khattar",
-    "Jing Liu",
-    "Toshiaki Koike-Akino",
-    "Ming Jin"
-   ],
-   "abstract": "Vision-language-action (VLA) models have shown promise for general-purpose robotic manipulation, but adapting to changing environmental conditions still remains challenging. Recent test-time steering methods have shown promise in enabling adaptive VLA policies by utilizing additional computation dur",
-   "cat": "cs.RO",
-   "comment": "17 pages, 11 figures, to be presented at 1st Workshop on Physical World AI at NeurIPS 2026",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33380",
-   "title": "FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots",
-   "date": "2026-11-24",
-   "authors": [
-    "Mario Gomez Andreu",
-    "Carlos Martinez Cuenca",
-    "Maximum Wilder-Smith",
-    "Victor Klemm"
-   ],
-   "abstract": "3D Gaussian Splatting (3DGS) has recently gained popularity as a faster alternative to Neural Radiance Fields (NeRFs) in 3D reconstruction and view synthesis methods. Leveraging the spatial information encoded in 3DGS, this work proposes FOCI (Field Overlap Collision Integral), an algorithm that is ",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33352",
-   "title": "Why Does Sensor Depth Fail Learned Manipulation Policies? Finding the Failure Mode with ACT",
-   "date": "2026-11-24",
-   "authors": [
-    "Inayat Rasool",
-    "Chulwoo Pack",
-    "Shabbir Ahmed"
-   ],
-   "abstract": "Learned manipulation policies, from task-specific imitation policies to vision-language-action (VLA) models, rely primarily on RGB images. While some studies report gains from sensor depth, others avoid depth cameras because of measurement noise. Depth cameras introduce both noise and missing depth ",
-   "cat": "cs.RO",
-   "comment": "8 pages, 4 figures, 2 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33296",
-   "title": "CoSMo: A Compact Spectral Space of Body Motion in Video",
-   "date": "2026-11-24",
-   "authors": [
-    "Maham Tanveer",
-    "Hao Zhang"
-   ],
-   "abstract": "We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated, composed, scaled in intensity and detail, or sampled anew. Our encoder expresses how a clip's DINO",
-   "cat": "cs.CV",
-   "comment": "Project page: https://cosmospectral.github.io/cosmo/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33144",
-   "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-   "date": "2026-11-24",
-   "authors": [
-    "Feixiang Ruan",
-    "Guodong Lv",
-    "Kewei Zhang",
-    "Wenbo Huang"
-   ],
-   "abstract": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force feedback to the operator, and exoskeleton-based collection is hard to scale up. We present PyRUA-Dex, a framework that enables coding",
-   "cat": "cs.RO",
-   "comment": "23 pages, 9 figures, 7 tables. Project page: https://vme0522.github.io/PyRUA-Dex/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33141",
-   "title": "iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction",
-   "date": "2026-11-24",
-   "authors": [
-    "Vansh Kapoor",
-    "Max Sobol Mark",
-    "Sreyas Venkataraman",
-    "Max Simchowitz"
-   ],
-   "abstract": "World-action models (WAMs) build policies on pretrained video-generation models, on the premise that predicting how a scene evolves helps determine how to act. However, generating future scenes is expensive for real-time control. This motivates efficient proxies for future imagination, but how to tr",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33137",
-   "title": "Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action",
-   "date": "2026-11-24",
-   "authors": [
-    "Yueh-Cheng Liu",
-    "Snehal Jauhri",
-    "Matthias Nießner",
-    "Angela Dai"
-   ],
-   "abstract": "We present Physicl Scenes, a high-quality artist-created and curated dataset of 6,499 3D scenes spanning household rooms, public interiors, and outdoor spaces. The dataset combines detailed geometry, physically based materials, and carefully composed environments with object- and part-level semantic",
-   "cat": "cs.CV",
-   "comment": "Project: https://liu115.github.io/physicl video: https://youtu.be/UgyQFQSU-oc",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33130",
-   "title": "Exploratory Midtraining for Robot Policies",
-   "date": "2026-11-24",
-   "authors": [
-    " Kshitiz",
-    "Zheyuan Hu",
-    "Robyn Wu",
-    "Yizhou Li"
-   ],
-   "abstract": "Robot policies predominantly learn from human-collected data emphasizing competent behavior, limiting coverage of the low-level behaviors needed to support autonomous improvement. We study how a form of midtraining can be used to build coverage over diverse low-level behaviors that connect challengi",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33010",
-   "title": "Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies",
-   "date": "2026-11-24",
-   "authors": [
-    "Xuanchen Liu",
-    "Hejun Zhang",
-    "Boxuan Dong",
-    "Ying Wu"
-   ],
-   "abstract": "Can a simple mirror expose the limitations of today's robotic manipulation policies? Inspired by the mirror self-recognition test in animal cognition, we investigate whether robot policies can reliably manipulate physical objects in scenes containing their reflections. We introduce RoboDojo-Mirror, ",
-   "cat": "cs.CV",
-   "comment": "Code: https://github.com/iPPLab/robodojo-mirror",
-   "code_in_text": [
-    "https://github.com/iPPLab/robodojo-mirror"
-   ]
-  },
-  {
-   "id": "2611.32944",
-   "title": "DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking",
-   "date": "2026-11-24",
-   "authors": [
-    "Chaoyue Xing",
-    "Linyi Huang",
-    "Yiting He",
-    "Yixuan Yin"
-   ],
-   "abstract": "Whole-body motion tracking enables humanoid robots to reproduce diverse skills from human demonstrations. Existing model-free reinforcement learning methods either distill motion specialists into a single policy at the cost of performance or train a generalist policy directly using cluster-scale com",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.32937",
-   "title": "Self-Sensing Compliant Anthropomorphic Hand for Speed-Dictated Shared Force Control in Teleoperation",
-   "date": "2026-11-24",
-   "authors": [
-    "Huijiang Wang",
-    "Yu Zhang",
-    "Rui Chen",
-    "Tristan Bonato"
-   ],
-   "abstract": "In vision-based teleoperation of robotic hands, the operator receives no haptic feedback and therefore struggles to regulate the grasp force, while adding tactile sensors to the fingers increases wiring, cost and integration complexity. Compliant hands offer an alternative, as their mechanical compl",
-   "cat": "cs.RO",
-   "comment": "This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible. Project page: https://huijiang-wang.github.io/selfsensing-hand/",
    "code_in_text": []
   }
  ]

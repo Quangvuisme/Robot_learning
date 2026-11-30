@@ -848,5 +848,10 @@
   "title": "Action-conditioned world models for Rust",
   "arxiv": null,
   "repo": "AndrejOrsula/world_model"
+ },
+ {
+  "title": "Project page of Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models",
+  "arxiv": null,
+  "repo": "kevin2000A/lend_me_your_hands"
  }
 ]
