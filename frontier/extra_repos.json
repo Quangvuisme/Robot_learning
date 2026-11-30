@@ -853,5 +853,10 @@
   "title": "Project page of Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models",
   "arxiv": null,
   "repo": "kevin2000A/lend_me_your_hands"
+ },
+ {
+  "title": "Code and records for 'Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks'",
+  "arxiv": null,
+  "repo": "Dabao-Team/act-on-the-low-frequencies"
  }
 ]
