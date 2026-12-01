@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 09:03Z",
+ "generated": "2026-12-01 09:34Z",
  "papers": [
   {
    "id": "2611.41908",
@@ -29,6 +29,12 @@
    "abstract": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the correct moving link and ",
    "cat": "cs.CV",
    "comment": "23 pages, 14 figures. Project page: https://alvinyh.github.io/Art2Sim/",
+   "hf": {
+    "up": 3,
+    "repo": "https://github.com/AlvinYH/Art2Sim",
+    "stars": null,
+    "proj": "https://alvinyh.github.io/Art2Sim/"
+   },
    "code_in_text": []
   },
   {
