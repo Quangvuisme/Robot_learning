@@ -968,5 +968,10 @@
   "title": "Research papers on latent action world models, action representations, and policy pretraining.",
   "arxiv": null,
   "repo": "Tianjoker/awesome-latent-action-world-models"
+ },
+ {
+  "title": "world-models-in-action",
+  "arxiv": null,
+  "repo": "nishant7021/world-models-in-action"
  }
 ]

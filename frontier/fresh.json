@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 11:04Z",
+ "generated": "2026-12-01 11:34Z",
  "papers": [
   {
    "id": "2611.41908",
@@ -29,6 +29,12 @@
    "abstract": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the correct moving link and ",
    "cat": "cs.CV",
    "comment": "23 pages, 14 figures. Project page: https://alvinyh.github.io/Art2Sim/",
+   "hf": {
+    "up": 3,
+    "repo": "https://github.com/AlvinYH/Art2Sim",
+    "stars": 9,
+    "proj": "https://alvinyh.github.io/Art2Sim/"
+   },
    "code_in_text": []
   },
   {
@@ -1738,6 +1744,12 @@
    "abstract": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligen",
    "cat": "cs.RO",
    "comment": "",
+   "hf": {
+    "up": 16,
+    "repo": "https://github.com/GalaxyGeneralRobotics/ALV",
+    "stars": 13,
+    "proj": "https://galaxygeneralrobotics.github.io/alv/"
+   },
    "code_in_text": []
   },
   {
