@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 07:03Z",
+ "generated": "2026-12-01 07:33Z",
  "papers": [
   {
    "id": "2611.41707",
@@ -216,6 +216,167 @@
    "abstract": "World-action models (WAMs) improve robot policies by augmenting action learning with future prediction, yet it remains unclear which design choices matter when future dynamics are modeled in pretrained visual feature spaces. We study this question through DINO-WAM, a compact WAM that simultaneously ",
    "cat": "cs.CV",
    "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41455",
+   "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+   "date": "2026-11-30",
+   "authors": [
+    "Yikai Zheng",
+    "Fu Chen",
+    "Xin Ding",
+    "Kejun Gao"
+   ],
+   "abstract": "Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection. We propose Zetta-RSR, which bootstraps multiple rounds of autonomous data collection and training through Real--Sim--Real from a small set of human demonstrations. In simulation, the a",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41449",
+   "title": "A Dataset and Benchmark for End-of-Life Desktop Disassembly",
+   "date": "2026-11-30",
+   "authors": [
+    "Chang Liu",
+    "Haiyang Zhao",
+    "Jiurun Song",
+    "Badrinath Balasubramaniam"
+   ],
+   "abstract": "End-of-life (EoL) desktop disassembly requires understanding the product's current state, identifying and locating components, and determining subsequent operations for both computer-assisted human disassembly and robotic planning and execution. Collected EoL desktops often vary across brands and mo",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41406",
+   "title": "Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs",
+   "date": "2026-11-30",
+   "authors": [
+    "Tianze Chang",
+    "Ziqing Yang",
+    "Mingjie Li",
+    "Yang Zhang"
+   ],
+   "abstract": "Large models now control robots, either as vision-language-action models (VLAs) or as vision-language model (VLM) agents that call motion tools. A harmless instruction can still cause harm when the scene is dangerous, such as closing a microwave while a cat sits in the door's path. We present LBJ-Be",
+   "cat": "cs.RO",
+   "comment": "18 pages, 5 figures, 13 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41370",
+   "title": "Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion",
+   "date": "2026-11-30",
+   "authors": [
+    "Tianyu Liu",
+    "Wen Yang",
+    "Haoran Ding",
+    "Yoshihiko Nakamura"
+   ],
+   "abstract": "Trajectory optimization is fundamental to robotics and model predictive control (MPC), but in contact-rich or nonconvex settings, it often behaves as a local method whose outcome is dominated by initialization. Moreover, many tasks are intrinsically multi-modal, admitting several qualitatively disti",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41351",
+   "title": "Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models",
+   "date": "2026-11-30",
+   "authors": [
+    "Junming Zhao",
+    "Shi Sheng",
+    "Jiacheng You",
+    "Chenxi Li"
+   ],
+   "abstract": "World-Action Models (WAMs) rely on visual latent spaces for both policy perception and future prediction. Yet most prevailing WAMs inherit frozen latents from pixel VAEs or general vision encoders, which are optimized independently of action. In this paper, we explore a direct alternative: jointly l",
+   "cat": "cs.RO",
+   "comment": "51 pages, 21 figures, including references and appendices. Project page: http://e2ewam.github.io",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41337",
+   "title": "HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation",
+   "date": "2026-11-30",
+   "authors": [
+    "Jiajun Fu",
+    "Shuanghao Bai",
+    "Youyi Kou",
+    "Changjing He"
+   ],
+   "abstract": "Recent advances in vision-language-action models and whole-body control have rapidly expanded the capabilities of humanoid loco-manipulation, enabling generalist policies to perform increasingly diverse tasks with a single model. However, existing benchmarks often focus on individual tasks or small ",
+   "cat": "cs.RO",
+   "comment": "Technical report. Project page: https://symbiosis-robotics.github.io/HUMANO/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41252",
+   "title": "ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing",
+   "date": "2026-11-30",
+   "authors": [
+    "Xiaowen Chang",
+    "Haoming Xu",
+    "Yiqi Deng",
+    "Yaqing Xu"
+   ],
+   "abstract": "Reinforcement learning (RL) inside learned world models (WMs) can post-train vision-language-action (VLA) policies with less physical interaction. However, WM-only training can exploit visual and dynamics prediction errors, degrading transfer to simulators and physical robots. Hybrid training with e",
+   "cat": "cs.RO",
+   "comment": "Project page: https://zhachang2.github.io/ReCal-VLA-page/ ; Code: https://github.com/zhaChang2/ReCal-VLA",
+   "code_in_text": [
+    "https://github.com/zhaChang2/ReCal-VLA"
+   ]
+  },
+  {
+   "id": "2611.41246",
+   "title": "Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies",
+   "date": "2026-11-30",
+   "authors": [
+    "Mehmet Turan Yardımcı"
+   ],
+   "abstract": "Some tasks cannot be solved from the current camera image: a robot that boils an egg has to know how long the egg has been in the water. A vision-language-action (VLA) policy has a vision-language model (VLM) and an action head that outputs the actions. The VLM can keep such history as text, and a w",
+   "cat": "cs.RO",
+   "comment": "6 pages, 1 figure",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41235",
+   "title": "Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies",
+   "date": "2026-11-30",
+   "authors": [
+    "Mehmet Turan Yardımcı"
+   ],
+   "abstract": "A robot may work in the same environment for years and will meet tasks that its pretraining never covered. Online reinforcement learning (RL) can teach such tasks from the robot's own experience. The usual way to explore injects noise into the sampling of the actions. This noise only varies what the",
+   "cat": "cs.RO",
+   "comment": "6 pages, 1 figure",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41225",
+   "title": "SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs",
+   "date": "2026-11-30",
+   "authors": [
+    "Farida Mohsen",
+    "Thowayba Elkaffash",
+    "Hasan Kurban",
+    "Mohamed Mabrok"
+   ],
+   "abstract": "Action-chunked vision-language-action (VLA) policies amortise high inference costs by executing predicted trajectory chunks open-loop. On resource-constrained, low-cost manipulators, this open-loop execution renders the robot highly vulnerable to joint friction, tracking lag, and actuator command at",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41170",
+   "title": "Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks",
+   "date": "2026-11-30",
+   "authors": [
+    "Ziming Wang",
+    "Jingmin Zhu",
+    "Chutian Wang",
+    "Wenhao Zhang"
+   ],
+   "abstract": "Vision-language-action (VLA) policies control a robot by predicting short sequences of future actions, called action chunks. When the policy runs on a remote server, every chunk travels to the robot as a message. Existing ways to shorten this message compress the chunk so that it can be reconstructe",
+   "cat": "cs.RO",
+   "comment": "34 pages, 12 figures, 15 tables",
    "code_in_text": []
   },
   {
@@ -1598,165 +1759,6 @@
    "abstract": "World-action models learn robot control alongside future prediction, but their predictive objectives commonly emphasize visual appearance. We investigate dense 3D scene motion as a supervision target for action learning. We introduce M-WAM, which predicts pixel-aligned 3D point trajectories organize",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37622",
-   "title": "PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching",
-   "date": "2026-11-27",
-   "authors": [
-    "Jiahui Zhang",
-    "Zeren Luo",
-    "Yimin Han",
-    "Yeke Chen"
-   ],
-   "abstract": "Adversarial imitation learning enables agents to acquire skills from expert demonstrations, but early discriminator saturation can leave policies with uninformative rewards. We introduce Parallel-Policy Distribution Matching (PDM), a multi-task reinforcement learning framework with separate tracking",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37509",
-   "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
-   "date": "2026-11-27",
-   "authors": [
-    "Gang Yang",
-    "Nigel Jian Wei Goh",
-    "Shuo Sun",
-    "Christina Dao Wen Lee"
-   ],
-   "abstract": "Robot manipulation policies, from vision-language-action models (VLAs) and world-action models (WAMs) to, most recently, large language model (LLM) agents, now improve within months. However, each benchmark separates them only over a narrow range: older benchmarks saturate, while on newer ones most ",
-   "cat": "cs.RO",
-   "comment": "29 pages, 21 figures, 12 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37450",
-   "title": "CMC-WAM: Causal Mechanism Coupling for World Action Models",
-   "date": "2026-11-27",
-   "authors": [
-    "Yao Zhou",
-    "Fengge Wu",
-    "Changwen Zheng",
-    "Wenwen Qiang"
-   ],
-   "abstract": "World Action Models (WAMs) jointly generate actions and predict future observations for robotic control. However, existing unified architectures do not explicitly organize the shared and role-specific information required by these processes or characterize their distinct conditioning structures. We ",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37396",
-   "title": "CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation",
-   "date": "2026-11-27",
-   "authors": [
-    "Ningze Sun",
-    "Roya Firoozi"
-   ],
-   "abstract": "Bimanual manipulation requires two arms to divide roles over time, track task progress, and ground actions in a shared scene. Policies that map a joint observation to a joint action couple the two arms inside a single network, so neither agent can be perturbed or delayed on its own. We present CoDex",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37301",
-   "title": "What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience",
-   "date": "2026-11-27",
-   "authors": [
-    "Jintao Kong",
-    "Yingnan Guo",
-    "Zedong Chu",
-    "Mu Xu"
-   ],
-   "abstract": "To guide data collection across embodiments, we study which navigation behaviors transfer through shared experience and which failures require corrections at states reached after policy deviations. We propose NaviBridge, a unified world-action model that jointly predicts future observations and acti",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37300",
-   "title": "Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces",
-   "date": "2026-11-27",
-   "authors": [
-    "Qiyin Huang",
-    "Yijia Lei",
-    "Yue Wang",
-    "Lunwei Zhang"
-   ],
-   "abstract": "Two-fingered in-hand object reorientation showcases robotic dexterity but requires real-time adaptation to dynamically changing external forces, such as gravity and contact forces. Among them, object-environment contact forces are particularly complex and variable. Existing methods often rely on exp",
-   "cat": "cs.RO",
-   "comment": "18 pages, 13 figures, 4 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37282",
-   "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
-   "date": "2026-11-27",
-   "authors": [
-    "Qiushen Pan",
-    "Haoming Zhao",
-    "Chen Lin",
-    "Song Ran"
-   ],
-   "abstract": "Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous manipulation is scarce---diluted by non-manipulat",
-   "cat": "cs.CV",
-   "comment": "15 pages, 2 figures, 8 tables. Dataset: https://huggingface.co/datasets/zatt-ai/ZEGO",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37248",
-   "title": "Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence",
-   "date": "2026-11-27",
-   "authors": [
-    "Huseyin Tugcan Dinc",
-    "Johannes Heidersberger",
-    "Christos Kyriazis",
-    "Tobias Wagner"
-   ],
-   "abstract": "Assembling a lunar base from Earth requires operation across a round-trip delay of around three seconds, making direct teleoperation demanding, while autonomy alone cannot handle all situations remotely. We present a unified Earth-to-Moon robotic manipulation framework that combines learning from de",
-   "cat": "cs.RO",
-   "comment": "6 pages, 7 Figures, Accepted and presented in IEEE Conference on Telepresence 2026, Bristol, UK",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37211",
-   "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
-   "date": "2026-11-27",
-   "authors": [
-    "Christian Bianchi",
-    "Mehdi Amlal",
-    "Alessio Palma",
-    "Matteo Gioia"
-   ],
-   "abstract": "Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a nove",
-   "cat": "cs.RO",
-   "comment": "8 pages, 4 figures, 2 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37173",
-   "title": "Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation",
-   "date": "2026-11-27",
-   "authors": [
-    "Ji Pei"
-   ],
-   "abstract": "World-action models (WAMs) predict future video together with actions, on the premise that a policy which imagines the future acts better. We test whether this foresight survives deployment, on a nine-stage bimanual routine with two 7-DoF arms and two 20-DoF hands, learned from 2,932 glove-teleopera",
-   "cat": "cs.RO",
-   "comment": "6 pages, 3 figures, 5 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37099",
-   "title": "Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation",
-   "date": "2026-11-27",
-   "authors": [
-    "Mahdi Nozari",
-    "Aghil Yousefi-Koma",
-    "Alireza Naeini"
-   ],
-   "abstract": "The advancement of smart materials has contributed to their expanded role in robotics, despite their typically low operational frequency. Examples of these materials include SMA wires and TCPs, which are activated by heat and require cooling to return to their original state without external forces.",
-   "cat": "cs.RO",
-   "comment": "6 pages, 9 figures. Published in the 12th RSI International Conference on Robotics and Mechatronics (ICRoM 2024)",
    "code_in_text": []
   }
  ]

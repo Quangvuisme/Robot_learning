@@ -943,5 +943,10 @@
   "title": "[RoboKata] is a world action model for in-context imitation from a single video demonstration.",
   "arxiv": null,
   "repo": "gulucaptain/RoboKata"
+ },
+ {
+  "title": "\u4eba\u5f62\u6a5f\u5668\u4eba\u53f0\u80a1\u5f37\u5f31",
+  "arxiv": null,
+  "repo": "nikeru8/humanoid-tw"
  }
 ]
