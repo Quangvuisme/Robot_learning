@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 08:03Z",
+ "generated": "2026-12-01 08:33Z",
  "papers": [
   {
    "id": "2611.41908",
@@ -1741,7 +1741,7 @@
    "hf": {
     "up": 16,
     "repo": "https://github.com/GalaxyGeneralRobotics/ALV",
-    "stars": 11,
+    "stars": 13,
     "proj": "https://galaxygeneralrobotics.github.io/alv/"
    },
    "code_in_text": []
