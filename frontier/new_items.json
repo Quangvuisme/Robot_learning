@@ -1,23 +1,4 @@
 {
  "papers": [],
- "repos": [
-  {
-   "title": "world-models-in-action",
-   "arxiv": null,
-   "repo": "nishant7021/world-models-in-action",
-   "id_in_readme": false,
-   "title_in_readme": true,
-   "name_in_readme": true,
-   "official_claim": false,
-   "unofficial_claim": false,
-   "coming_soon": false,
-   "usage": true,
-   "weights": true,
-   "len": 2966,
-   "evidence": [],
-   "head": " World Models in Action Chapter 3 regression tests Code companion for World Models in Action. This branch reorganizes Chapter 3 so the implementation worth studying line by line is separate from full experiment runners a",
-   "tier": "B",
-   "why": "paper cited + runnable usage, no explicit 'official' claim"
-  }
- ]
+ "repos": []
 }
