@@ -928,5 +928,10 @@
   "title": "Deep performance profiling for Vision-Language-Action (VLA) models.",
   "arxiv": null,
   "repo": "qinxiangrui-dev/vla-profiler"
+ },
+ {
+  "title": "Imagine before you act: an action-conditioned world model + VLM verifier that vetoes bad robot actions before execution (PyTorch, MuJoCo, BridgeData V2, Claude)",
+  "arxiv": null,
+  "repo": "s21sharan/world-model-action-verifier"
  }
 ]
