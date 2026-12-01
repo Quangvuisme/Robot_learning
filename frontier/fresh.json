@@ -1,6 +1,151 @@
 {
- "generated": "2026-12-01 01:34Z",
+ "generated": "2026-12-01 02:03Z",
  "papers": [
+  {
+   "id": "2611.38630",
+   "title": "FMP: Flow-Matching Motion Prior for Humanoid Control",
+   "date": "2026-11-28",
+   "authors": [
+    "Jin Cheng",
+    "Fatemeh Zargarbashi",
+    "Yijiang Huang",
+    "Taerim Yoon"
+   ],
+   "abstract": "Rewards for a whole-body humanoid skill are often defined by its outcome, but such rewards do not determine the intermediate motion that leads to it. A tennis return, for example, can be rewarded by where the ball lands, leaving the approach, the preparation of the swing, and the follow-through unsp",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38624",
+   "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+   "date": "2026-11-28",
+   "authors": [
+    "Leo Fung",
+    " Jamie",
+    "Jack Yu",
+    "Zhao Wang"
+   ],
+   "abstract": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet many motion datasets caption entire clips without marking where each action begin",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38619",
+   "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving",
+   "date": "2026-11-28",
+   "authors": [
+    "Mengjie Tian",
+    "Xinrui Zhang",
+    "Peizhi Zhang",
+    "Guirong Zhuo"
+   ],
+   "abstract": "Understanding and responding to dynamic interactions is fundamental to automated driving systems (ADSs), particularly end-to-end and vision-language-action (VLA) models. However, many existing interaction-oriented datasets primarily support short-horizon motion forecasting and rarely characterize th",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38555",
+   "title": "MARCH: Morphable Affine Robot with Cellular Hierarchy",
+   "date": "2026-11-28",
+   "authors": [
+    "Eric Lewis",
+    "Mile Chen",
+    "Hossein Rastgoftar"
+   ],
+   "abstract": "This paper presents an affine-transformation framework for coordinating the deformation of a morphable ground vehicle composed of mechanically interconnected powered and unpowered cells. Three boundary cells specify the desired global affine motion, while interior-cell reference positions are define",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38548",
+   "title": "Contact-Consistent Learning of Persistent Route Memory for Blind Legged Navigation",
+   "date": "2026-11-28",
+   "authors": [
+    "Zichen Feng",
+    "Hansheng Liang",
+    "Weifeng Huang",
+    "Bin Xu"
+   ],
+   "abstract": "Legged robots can recover from collisions using proprioceptive feedback, but recovery does not imply route memory: that a later decision remembers what the contact revealed. We find that widening the privileged teacher that supervises such memory from contacted wall segments to the full map makes it",
+   "cat": "cs.AI",
+   "comment": "8 pages, 5 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38542",
+   "title": "Yuheng: Toward Universal Progress Modeling through In-Context Learning and Semantic Alignment",
+   "date": "2026-11-28",
+   "authors": [
+    "Zihao Liu",
+    "Chunfeng Wang",
+    "Xinpan Meng",
+    "Siyi Lang"
+   ],
+   "abstract": "Generalizable task progress estimation is essential for embodied policy refinement, execution monitoring, and robotics data curation. However, prevailing reward and progress models rely on elapsed time over successful demonstrations and unanchored language instructions, miscalibrating intermediate m",
+   "cat": "cs.RO",
+   "comment": "Yuheng version 1, project page: https://primotion-ai.github.io/yuheng.github.io/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38538",
+   "title": "Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids",
+   "date": "2026-11-28",
+   "authors": [
+    "Jeonghyeon Kim",
+    "Jaesang Kim",
+    "Shinsuk Park"
+   ],
+   "abstract": "In-place push recovery preserves a humanoid's task stance. Without force/torque sensors, the controller must decide whether to hold using a delayed and noisy estimate, but how much delay and error it can tolerate is unclear. We measure this information requirement on a simulated Unitree G1 by feedin",
+   "cat": "cs.RO",
+   "comment": "8 pages, 4 figures, 2 tables. Project page and videos: https://juunghyeon.github.io/hold-before-you-step/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38496",
+   "title": "BFA-WAM: Bridging Future Motion and Robot Action Generation",
+   "date": "2026-11-28",
+   "authors": [
+    "Fengyuan Liu",
+    "Fu Rong",
+    "Shaoyu Chen",
+    "Hui Sun"
+   ],
+   "abstract": "World action models (WAMs) use predictive world representations to guide robotic action generation. However, appearance-oriented prediction supervises motion only indirectly, while token-wise attention does not explicitly turn world information into shared modulation of action-layer updates. We intr",
+   "cat": "cs.CV",
+   "comment": "12 pages, 4 figures, 9 tables. Includes supplementary material",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38435",
+   "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
+   "date": "2026-11-28",
+   "authors": [
+    "Jike Zhong",
+    "Yuxiang Lai",
+    "Ke Wang",
+    "Ming Li"
+   ],
+   "abstract": "Vision-language-action (VLA) policies act on the current observation, yet many manipulation tasks hinge on facts that are no longer visible: how many times a lamp blinked, which bin holds an object, whether the last placement succeeded. Existing memory-augmented VLAs either compress visual history i",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38400",
+   "title": "Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios",
+   "date": "2026-11-28",
+   "authors": [
+    "Meghna Pal"
+   ],
+   "abstract": "Automated vehicles still fail in the long tail of rare and ambiguous situations, where a conservative planner either breaks a rule unsafely or freezes in place. Vision language action models (VLAs) can reason about such scenes, but they are slow, carry no safety guarantee, and lack training data for",
+   "cat": "cs.RO",
+   "comment": "14 pages, 1 figure",
+   "code_in_text": []
+  },
   {
    "id": "2611.37948",
    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
@@ -1648,158 +1793,6 @@
     "Wenyao Zhang"
    ],
    "abstract": "World action models (WAMs) support robot control through visual prediction, but dense future modeling repeatedly encodes static context already available in the current observation, while action-relevant changes are often spatially sparse. We study sparse dynamic representation learning, retaining t",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33797",
-   "title": "DriftWAM: Faster World-Action Models via Action-Aware Video Drifting",
-   "date": "2026-11-25",
-   "authors": [
-    "Minyang Li",
-    "Siyu Xu",
-    "Yunke Wang",
-    "Ying-Cong Chen"
-   ],
-   "abstract": "World-action models (WAMs) unify future video prediction and action generation for robotic control, but their reliance on iterative denoising incurs substantial inference costs. Distilling these models into few-step generators offers a promising route to efficient deployment, yet maintaining task pe",
-   "cat": "cs.CV",
-   "comment": "16 pages, 5 figures; added project page link and improved layout; results unchanged",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33769",
-   "title": "FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers",
-   "date": "2026-11-25",
-   "authors": [
-    "Zirui Li",
-    "Yujie Yan",
-    "Jingxuan Qian",
-    "Yangang Ren"
-   ],
-   "abstract": "Human takeovers offer corrective supervision for vision-language-action (VLA) policies, but their contribution to offline post-training must be separated from that of continued optimization. We introduce FailPoint-X, a benchmark for offline VLA post-training with human takeovers. To represent uncert",
-   "cat": "cs.RO",
-   "comment": "34 pages (8-page main paper, references, and 24-page supplementary material), 9 figures, 20 tables. Zirui Li and Yujie Yan contributed equally. Project page: https://lzrbit.github.io/FailPoint_X/ ; Code: https://github.com/yujieyan81/failpoint-x",
-   "code_in_text": [
-    "https://github.com/yujieyan81/failpoint-x"
-   ]
-  },
-  {
-   "id": "2611.33739",
-   "title": "RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills",
-   "date": "2026-11-25",
-   "authors": [
-    "Shengming Liu",
-    "Yunyi Gao",
-    "Xinyi Wang",
-    "Jianyong Sun"
-   ],
-   "abstract": "Code-as-Policy agents generate, execute, and revise robot programs, but often lack explicit mechanisms to govern what persists across executions: which actions are retained within a trial and which code modifications carry over to subsequent runs. This leaves two critical aspects of agent behavior i",
-   "cat": "cs.RO",
-   "comment": "18 pages, 7 figures, including the appendix",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33731",
-   "title": "RoboJackVR: Turning Robot Tasks into VR Games for Scalable Demonstration Collection",
-   "date": "2026-11-25",
-   "authors": [
-    "Ben Ma",
-    "Jixuan Cai"
-   ],
-   "abstract": "Scaling robot demonstration datasets requires collection systems that accommodate more participants and diverse tasks, yet teleoperation barriers and task-adaptation effort limit this expansion. We present RoboJackVR, a standalone virtual reality (VR) game in which players manipulate simulated robot",
-   "cat": "cs.RO",
-   "comment": "8 pages, 3 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33721",
-   "title": "A general-purpose safe manipulator planning framework for diverse environments without retraining",
-   "date": "2026-11-25",
-   "authors": [
-    "Mingkang Long",
-    "Rong Su",
-    "Luhang Hong",
-    "Qingqing Wang"
-   ],
-   "abstract": "Nowadays, robots need to be retrained whenever their operating environment changes, and this prohibitive training cost keeps them far from daily use. The community is calling for innovations that bestow on a robot the ability to safely grasp different objects under different conditions without exces",
-   "cat": "cs.RO",
-   "comment": "46 pages, 7 figures; main text and supplementary materials",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33710",
-   "title": "$\\mathrm{M}^{2}$-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models",
-   "date": "2026-11-25",
-   "authors": [
-    "Xiaopeng Zhang",
-    "Weiqi Yuan",
-    "Xin Zhu",
-    "Jiaxi Huang"
-   ],
-   "abstract": "Long-horizon robotic manipulation requires historical context, yet retaining extensive visual histories incurs growing storage and retrieval costs, while aggressive compression risks losing fine-grained information needed for subsequent decisions. Moreover, executed action histories capture intermed",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33702",
-   "title": "Systematic study of the performance of small robots on controlled laboratory substrates",
-   "date": "2026-11-25",
-   "authors": [
-    "Chen Li",
-    "Aaron M. Hoover",
-    "Paul Birkmeyer",
-    "Paul B. Umbanhowar"
-   ],
-   "abstract": "The design of robots able to locomote effectively over a diversity of terrain requires detailed ground interaction models; unfortunately such models are lacking due to the complicated response of real world substrates which can yield and flow in response to loading. To advance our understanding of t",
-   "cat": "physics.bio-ph",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33635",
-   "title": "FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models",
-   "date": "2026-11-25",
-   "authors": [
-    "Jiaming Liang",
-    "Yifeng Zhan",
-    "Rongyi He",
-    "Mu Li"
-   ],
-   "abstract": "Learning reusable latent actions from action-free videos offers an effective route to improving Vision-Language-Action (VLA) policies. However, reconstruction-oriented latent actions do not necessarily benefit policy learning: as they may encode task-irrelevant static appearance with scene identity,",
-   "cat": "cs.RO",
-   "comment": "20 pages",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33579",
-   "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
-   "date": "2026-11-25",
-   "authors": [
-    "Wongyun Yu",
-    "Honggeun Kim",
-    "Donguk Lee",
-    "Minchan Kim"
-   ],
-   "abstract": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be produced efficiently at scale. We present DexEngine, a simulat",
-   "cat": "cs.RO",
-   "comment": "Project page: https://wongyun-yu.github.io/dexengine/ Code: https://github.com/wongyun-yu/DexEngine Data: https://huggingface.co/datasets/Wongyun/DexEngine",
-   "code_in_text": [
-    "https://github.com/wongyun-yu/DexEngine"
-   ]
-  },
-  {
-   "id": "2611.33498",
-   "title": "A 3D Simulator for Passive SPAD Imaging",
-   "date": "2026-11-24",
-   "authors": [
-    "Elia Mergaert",
-    "Rong Zou",
-    "Roberto Pellerito",
-    "Simone Nascivera"
-   ],
-   "abstract": "Passive single-photon avalanche diode (SPAD) cameras provide short-exposure observations for low-light perception, but collecting task annotations for these sensors remains difficult, and annotated datasets are scarce. We present a 3D simulation pipeline that generates realistic photon detections to",
    "cat": "cs.CV",
    "comment": "",
    "code_in_text": []

@@ -1,23 +1,108 @@
 {
- "papers": [],
- "repos": [
+ "papers": [
   {
-   "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
-   "arxiv": null,
-   "repo": "Songyao-Jin/less-fusion-same-action",
-   "id_in_readme": false,
-   "title_in_readme": true,
-   "name_in_readme": true,
-   "official_claim": false,
-   "unofficial_claim": false,
-   "coming_soon": false,
-   "usage": true,
-   "weights": true,
-   "len": 13754,
-   "evidence": [],
-   "head": " &nbsp;Less Fusion, Same Action Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He, Jinglin Cao, Lingjun Mao, Wenpeng Xu, Fan Feng, Biwei Hu",
-   "tier": "B",
-   "why": "paper cited + runnable usage, no explicit 'official' claim"
+   "id": "2611.38630",
+   "title": "FMP: Flow-Matching Motion Prior for Humanoid Control",
+   "date": "2026-11-28",
+   "authors": [
+    "Jin Cheng",
+    "Fatemeh Zargarbashi",
+    "Yijiang Huang",
+    "Taerim Yoon"
+   ],
+   "abstract": "Rewards for a whole-body humanoid skill are often defined by its outcome, but such rewards do not determine the intermediate motion that leads to it. A tennis return, for example, can be rewarded by where the ball lands, leaving the approach, the preparation of the swing, and the follow-through unsp",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38619",
+   "title": "InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving",
+   "date": "2026-11-28",
+   "authors": [
+    "Mengjie Tian",
+    "Xinrui Zhang",
+    "Peizhi Zhang",
+    "Guirong Zhuo"
+   ],
+   "abstract": "Understanding and responding to dynamic interactions is fundamental to automated driving systems (ADSs), particularly end-to-end and vision-language-action (VLA) models. However, many existing interaction-oriented datasets primarily support short-horizon motion forecasting and rarely characterize th",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38555",
+   "title": "MARCH: Morphable Affine Robot with Cellular Hierarchy",
+   "date": "2026-11-28",
+   "authors": [
+    "Eric Lewis",
+    "Mile Chen",
+    "Hossein Rastgoftar"
+   ],
+   "abstract": "This paper presents an affine-transformation framework for coordinating the deformation of a morphable ground vehicle composed of mechanically interconnected powered and unpowered cells. Three boundary cells specify the desired global affine motion, while interior-cell reference positions are define",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38548",
+   "title": "Contact-Consistent Learning of Persistent Route Memory for Blind Legged Navigation",
+   "date": "2026-11-28",
+   "authors": [
+    "Zichen Feng",
+    "Hansheng Liang",
+    "Weifeng Huang",
+    "Bin Xu"
+   ],
+   "abstract": "Legged robots can recover from collisions using proprioceptive feedback, but recovery does not imply route memory: that a later decision remembers what the contact revealed. We find that widening the privileged teacher that supervises such memory from contacted wall segments to the full map makes it",
+   "cat": "cs.AI",
+   "comment": "8 pages, 5 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38538",
+   "title": "Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids",
+   "date": "2026-11-28",
+   "authors": [
+    "Jeonghyeon Kim",
+    "Jaesang Kim",
+    "Shinsuk Park"
+   ],
+   "abstract": "In-place push recovery preserves a humanoid's task stance. Without force/torque sensors, the controller must decide whether to hold using a delayed and noisy estimate, but how much delay and error it can tolerate is unclear. We measure this information requirement on a simulated Unitree G1 by feedin",
+   "cat": "cs.RO",
+   "comment": "8 pages, 4 figures, 2 tables. Project page and videos: https://juunghyeon.github.io/hold-before-you-step/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38496",
+   "title": "BFA-WAM: Bridging Future Motion and Robot Action Generation",
+   "date": "2026-11-28",
+   "authors": [
+    "Fengyuan Liu",
+    "Fu Rong",
+    "Shaoyu Chen",
+    "Hui Sun"
+   ],
+   "abstract": "World action models (WAMs) use predictive world representations to guide robotic action generation. However, appearance-oriented prediction supervises motion only indirectly, while token-wise attention does not explicitly turn world information into shared modulation of action-layer updates. We intr",
+   "cat": "cs.CV",
+   "comment": "12 pages, 4 figures, 9 tables. Includes supplementary material",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38435",
+   "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
+   "date": "2026-11-28",
+   "authors": [
+    "Jike Zhong",
+    "Yuxiang Lai",
+    "Ke Wang",
+    "Ming Li"
+   ],
+   "abstract": "Vision-language-action (VLA) policies act on the current observation, yet many manipulation tasks hinge on facts that are no longer visible: how many times a lamp blinked, which bin holds an object, whether the last placement succeeded. Existing memory-augmented VLAs either compress visual history i",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
   }
- ]
+ ],
+ "repos": []
 }
