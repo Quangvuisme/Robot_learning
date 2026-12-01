@@ -1,4 +1,25 @@
 {
  "papers": [],
- "repos": []
+ "repos": [
+  {
+   "title": "AUTONOMOUS-HUMANOID",
+   "arxiv": null,
+   "repo": "DhiaAlhemdani/AUTONOMOUS-HUMANOID",
+   "id_in_readme": false,
+   "title_in_readme": true,
+   "name_in_readme": true,
+   "official_claim": true,
+   "unofficial_claim": false,
+   "coming_soon": false,
+   "usage": true,
+   "weights": true,
+   "len": 19838,
+   "evidence": [
+    "official: ... perceptive control\">   </a> </p>  This repository provides the official implementation of our paper, **[NEXUS: Perceptive Whole-Body Control for T..."
+   ],
+   "head": " AUTONOMOUS-HUMANOID \u2014 this repository is a mirror of NEXUS (perceptive whole-body control for terrain-adaptive humanoid teleoperation), used as the starting point for our autonomous humanoid. All code, assets and docume",
+   "tier": "A",
+   "why": "paper cited + official claim + runnable usage"
+  }
+ ]
 }
