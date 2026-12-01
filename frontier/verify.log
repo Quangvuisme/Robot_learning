@@ -1,4 +1,4 @@
-Counter({'X': 94, 'L': 84, 'S': 62, 'B': 46, 'R': 5, 'A': 1})
+Counter({'X': 94, 'L': 84, 'S': 62, 'B': 47, 'R': 5, 'A': 1})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -51,3 +51,4 @@ B ToxicVulcan/NeuroTech-Robotics-Hackathon-Team-Gold-diggers | A humanoid roboti
 B AndrejOrsula/world_model | Action-conditioned world models for Rust | paper cited + runnable usage, no explicit 'official' claim | weights
 B Songyao-Jin/less-fusion-same-action | Less Fusion, Same Action: Revisiting Redundan | paper cited + runnable usage, no explicit 'official' claim | weights
 B nishant7021/world-models-in-action | world-models-in-action | paper cited + runnable usage, no explicit 'official' claim | weights
+B HowieHsu0126/ICUWorld | System-2 Belief-Filtered World-Action Models  | paper cited + runnable usage, no explicit 'official' claim | weights
