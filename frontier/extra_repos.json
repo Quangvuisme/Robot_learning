@@ -933,5 +933,10 @@
   "title": "Imagine before you act: an action-conditioned world model + VLM verifier that vetoes bad robot actions before execution (PyTorch, MuJoCo, BridgeData V2, Claude)",
   "arxiv": null,
   "repo": "s21sharan/world-model-action-verifier"
+ },
+ {
+  "title": "Closed-loop Vision-Language-Action (VLA) character agent for a 5-DOF articulated lamp robot, combining local VLM scene memory, gaze-driven engagement, and velocity-clamped PyBullet kinematics on CPU-only Ubuntu 24.04.",
+  "arxiv": null,
+  "repo": "gtfrans2re/lumen-vla"
  }
 ]

@@ -1,4 +1,4 @@
-Counter({'X': 89, 'L': 83, 'S': 60, 'B': 45, 'R': 5, 'A': 1})
+Counter({'X': 91, 'L': 83, 'S': 60, 'B': 44, 'R': 5, 'A': 1})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -14,7 +14,6 @@ B Jordanlllll/FORTH | FORTH: Grounding Tactile VLA Execution via Fo | paper cite
 B Mind2Act/Mind2Act_World | Mind2Act World: A Diagnostic Benchmark for Em | paper cited + runnable usage, no explicit 'official' claim | weights
 B robfiras/loco-mujoco | LocoMuJoCo: A Comprehensive Imitation Learnin | paper cited + runnable usage, no explicit 'official' claim 
 B franciscoliu/SAFI | Teaching Vision-Language-Action Models to Sto | paper cited + runnable usage, no explicit 'official' claim | weights
-B dipper13579/urbantwin-sim2real-lidar | Fixing the Twin, Not the Detector: Sim-to-Rea | paper cited + runnable usage, no explicit 'official' claim | weights
 B LigphiDonk/ActMem | ActMem: From Latent Memory Reasoning to Groun | paper cited + runnable usage, no explicit 'official' claim | weights
 B starsholic/AeroRSI | AeroRSI: Recursive Self-Improvement for Aeria | paper cited + runnable usage, no explicit 'official' claim | weights
 B AIGeeksGroup/WAM-Policy | WAM-Policy: World Action Models with On-Polic | paper cited + runnable usage, no explicit 'official' claim | weights

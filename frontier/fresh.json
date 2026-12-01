@@ -1,6 +1,139 @@
 {
- "generated": "2026-12-01 04:33Z",
+ "generated": "2026-12-01 05:03Z",
  "papers": [
+  {
+   "id": "2611.40488",
+   "title": "X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots",
+   "date": "2026-11-30",
+   "authors": [
+    "Kaige Liu",
+    "Wentao Dong",
+    "Kangning Yin",
+    "Yiming Sun"
+   ],
+   "abstract": "High-dynamic robot-to-robot interaction, exemplified by boxing, remains a major challenge for fully autonomous humanoid operation. Existing adversarial policies are typically learned via self-play on a single humanoid embodiment. Although this paradigm has made significant progress, extending such c",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40464",
+   "title": "SVA-WAM: Learning Future Representations for World Action Models via Subgoals and Visual-Action",
+   "date": "2026-11-30",
+   "authors": [
+    "Wenqi Zhu",
+    "Fan Jia",
+    "Tiancai Wang",
+    "Jiale Cao"
+   ],
+   "abstract": "World Action Models (WAMs) predict future visual dynamics and robot actions, using future representations to guide action generation. Effective guidance requires richer task and robot motion information in these future representations. However, most existing methods predict only short-horizon future",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40453",
+   "title": "PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies",
+   "date": "2026-11-30",
+   "authors": [
+    "Duy Tran Thanh",
+    "Thien-Phuc Doan",
+    "Long Nguyen-Vu",
+    "Ngo Tan Vu Khanh"
+   ],
+   "abstract": "Vision-language-action (VLA) policies achieve strong results in robot manipulation. Their size makes deployment on robot hardware costly, so they are pruned. Current methods select the components to remove with importance scores borrowed from language-model pruning. These scores are computed without",
+   "cat": "cs.CV",
+   "comment": "17 pages, 5 figures, 3 tables, supplementary information included. Submitted to Scientific Reports",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40448",
+   "title": "Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model",
+   "date": "2026-11-30",
+   "authors": [
+    "Yifei Yuan",
+    "Xianlian Zhou"
+   ],
+   "abstract": "Generalist motion-tracking policies trained on hundreds of hours of motion capture reproduce diverse human movements with humanoid robots and torque-driven characters. However, extending this capability to musculoskeletal models remains costly because of their more complex joint structures and muscl",
+   "cat": "cs.RO",
+   "comment": "28 pages, 11 figures, 19 tables. Project page: https://fitz-yuan.github.io/Myodyssey/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40433",
+   "title": "Streaming Visual Memory for Generative World-Action Models",
+   "date": "2026-11-30",
+   "authors": [
+    "Shizhuo Zhang",
+    "Jiajun Wen",
+    "Yuanpeng He",
+    "Hao Tang"
+   ],
+   "abstract": "Generative world-action models (WAMs) jointly denoise future video and robot actions, yet manipulation often depends on visual evidence that is no longer visible. Explicitly conditioning on past frames increases the context processed at every denoising iteration. We introduce streaming visual memory",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40406",
+   "title": "FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos",
+   "date": "2026-11-30",
+   "authors": [
+    "Zhe-Han Mo",
+    "Jia-Ning Li",
+    "Jiaxi Song",
+    "Meng-Hao Guo"
+   ],
+   "abstract": "Adapting pretrained Vision-Language-Action (VLA) policies to new deployment environments typically requires collecting expert demonstrations in each target domain, which is costly and difficult to scale. In this paper, we present FreeAct, a framework for demonstration-free robot adaptation that conv",
+   "cat": "cs.RO",
+   "comment": "Accepted to NeurIPS 2026. 22 pages, 11 figures. Project page: https://freeact.pages.dev",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40348",
+   "title": "Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation",
+   "date": "2026-11-30",
+   "authors": [
+    "Jian Deng",
+    "Yuandong Wang",
+    "Yangfu Zhu",
+    "Tao Feng"
+   ],
+   "abstract": "Robotic manipulation is shifting from task-specific learning towards general-purpose vision-language-action (VLA) models. Despite their strong semantic generalization, these models remain sensitive to geometric transformations such as rotations. Existing approaches introduce equivariance through spe",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40310",
+   "title": "AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training",
+   "date": "2026-11-30",
+   "authors": [
+    "Ryosuke Takanami",
+    "Petr Khrapchenkov",
+    "Jumpei Arima",
+    "Takuya Okubo"
+   ],
+   "abstract": "Robot policies are often pre-trained on diverse real-world demonstrations and then fine-tuned for individual tasks. For mobile manipulation tasks such as shelf restocking, demonstrations must capture both base motion and object handling. Collecting such data across sites requires consistent procedur",
+   "cat": "cs.RO",
+   "comment": "13 pages, 7 figures, 4 tables. This work has been submitted to the IEEE for possible publication. Project page: https://research.airoa.io/publications/moma/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40282",
+   "title": "WorldAug: Augmenting Robot Demonstrations through Physical-World Randomization and Controlled Perturbations",
+   "date": "2026-11-30",
+   "authors": [
+    "Imran Kabir",
+    "Yaoyu He",
+    "Md Alimoor Reza",
+    "Syed M. Billah"
+   ],
+   "abstract": "Learning from demonstration requires data that cover the visual and physical conditions a robot will encounter. Collecting this variation manually is labor-intensive, while augmentation must preserve consistency between observations and executable actions. We present WorldAug, a system that turns a ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
   {
    "id": "2611.39834",
    "title": "Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation",
@@ -1641,142 +1774,6 @@
    "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal ",
    "cat": "cs.CV",
    "comment": "Accepted at NeurIPS 2026. 17 pages, 8 figures, 5 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35840",
-   "title": "Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping",
-   "date": "2026-11-26",
-   "authors": [
-    "Xuanyu Zhang",
-    "He Li",
-    "Xinxiang Lou",
-    "Lu Chen"
-   ],
-   "abstract": "Dexterous grasping in densely packed same-category clutter remains challenging for Vision-Language-Action (VLA) policies, in part because text-prompted VLAs provide little guidance for selecting among visually identical instances. Although external object masks are commonly provided as visual prompt",
-   "cat": "cs.RO",
-   "comment": "Accepted at the 10th Conference on Robot Learning (CoRL 2026)",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35838",
-   "title": "Mirror Stress Test of TotalSegmentator and CADS: Position Dependence and Left-Right Labeling in CT Organ Segmentation",
-   "date": "2026-11-26",
-   "authors": [
-    "Ehsan Rassekh"
-   ],
-   "abstract": "Whole-body CT segmentation tools such as TotalSegmentator label more than one hundred structures, including pairs such as the left and the right kidney. Models of this kind are usually trained without left-right mirroring, because mirrored training images would make the left and right labels ambiguo",
-   "cat": "cs.CV",
-   "comment": "9 pages, 4 figures, 6 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35826",
-   "title": "Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot",
-   "date": "2026-11-26",
-   "authors": [
-    "Junyao He",
-    "Zaide Zhang"
-   ],
-   "abstract": "Inspection robots commonly mount their RGB-D cameras on an articulated head while the LiDAR remains fixed to the chassis, so a single rigid extrinsic between the two sensors is valid only at the joint configuration in which it was measured. In this paper, we present Robot View, a mapping and inspect",
-   "cat": "cs.RO",
-   "comment": "13 pages, 6 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35808",
-   "title": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking",
-   "date": "2026-11-26",
-   "authors": [
-    "Yibo Xia",
-    "Rui Li",
-    "RongSheng Qu",
-    "Weixin Li"
-   ],
-   "abstract": "Human--humanoid collaborative carrying requires establishing contact for lifting, maintaining it during carrying, and releasing it after placing. Existing approaches either rely on model-based pipelines with hand-crafted subtasks and per-subtask contact constraints, or learn only lifting or carrying",
-   "cat": "cs.RO",
-   "comment": "This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35793",
-   "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
-   "date": "2026-11-26",
-   "authors": [
-    "Mingzhe Ye",
-    "Xiao Xia",
-    "Congsheng Xu",
-    "Zhongxi Chen"
-   ],
-   "abstract": "Test-time training (TTT) equips vision-language-action (VLA) policies with episodic memory by adapting fast weights online. However, training one flat state end to end with the action loss can overwrite early cues, leaves retention unsupervised, and forces slow sequential optimization. We present Me",
-   "cat": "cs.RO",
-   "comment": "28 pages, including appendix",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35752",
-   "title": "Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model",
-   "date": "2026-11-26",
-   "authors": [
-    "Zikun Zhuang",
-    "Ming Lei",
-    "Jun Wang",
-    "Malin Wang"
-   ],
-   "abstract": "Humanoid behavior foundation models (BFMs) provide coordinated whole-body behavior, but terrain-independent references can prescribe contacts that are incompatible with the current scene. We present Perceptive SONIC, a perceptive joint-action residual framework that reuses off-the-shelf SONIC. This ",
-   "cat": "cs.RO",
-   "comment": "8 pages, 7 figures, 7 tables. Project page: https://perceptive-sonic.github.io/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35721",
-   "title": "AngularFM: Flow Matching on Joint Circles for Robot Manipulation",
-   "date": "2026-11-26",
-   "authors": [
-    "Jiahang Tu",
-    "Yucheng Wang",
-    "Yuzhuo Chen",
-    "Xiaohan Li"
-   ],
-   "abstract": "Many robot policies, including vision-language-action models and world action models, generate actions using diffusion or flow matching. For a fixed robot, generating joint-position targets avoids inverse kinematics. Revolute-joint angles can be represented on the unit circle $\\mathbb{S}^1$, motivat",
-   "cat": "cs.RO",
-   "comment": "22 pages, 7 figures. Project Page: https://ttuhamg.github.io/AngularFM/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35694",
-   "title": "Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision-Language-Action Models",
-   "date": "2026-11-26",
-   "authors": [
-    "Yunkai Guo",
-    "Chenhui Shi",
-    "Genming Cui",
-    "Zonghao Guo"
-   ],
-   "abstract": "Recently, vision-language-action (VLA) models have demonstrated exceptional capability in completing specified tasks. However, most VLAs allocate the same patch density to task-relevant regions as to the background. Existing solutions attempt to implicitly strengthen attention of encoded patch featu",
-   "cat": "cs.CV",
-   "comment": "17 pages, 12 figures, 8 tables. Project page: https://guoyunkai2002.github.io/FoFo/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35690",
-   "title": "Endogenous and Exogenous Memory for World Action Models",
-   "date": "2026-11-26",
-   "authors": [
-    "Zerui Gong",
-    "Marina Barannikov",
-    "Zhonghua Wu",
-    "Shanshan Lu"
-   ],
-   "abstract": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing methods typically either retain all past frames, or compress frames by their position in the episode ra",
-   "cat": "cs.RO",
-   "comment": "",
-   "hf": {
-    "up": 8,
-    "repo": "https://github.com/PAWTeam-EAI/em-wam",
-    "stars": 0,
-    "proj": "https://pawteam-eai.github.io/em-wam/"
-   },
    "code_in_text": []
   }
  ]
