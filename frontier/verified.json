@@ -2309,19 +2309,8 @@
   "title": "Procedural low-poly humanoid for three.js: data-driven characters, layered pose animation and a live character editor.",
   "arxiv": null,
   "repo": "SpaceChakra/humanoid-rig",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 2300,
-  "evidence": [],
-  "head": " Low-Poly Humanoid Rig + Character Editor (three.js) One procedural humanoid, dressed up by data. No model files and no animation clips: every character is built from code, and every pose is computed. From Anarcontra (Sp",
   "tier": "X",
-  "why": "README does not mention the paper"
+  "why": "no README or private"
  },
  {
   "title": "MINI-Humanoids",
@@ -2872,8 +2861,19 @@
   "title": "Closed-loop Vision-Language-Action (SmolVLA / LeRobot) pipeline for a UR10e manipulator on a linear rail in Gazebo Harmonic and ROS 2 Humble.",
   "arxiv": null,
   "repo": "emirArn/ifarlab-vla",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": false,
+  "len": 3472,
+  "evidence": [],
+  "head": "English T\u00fcrk\u00e7e(README.tr.md) IFARLAB VLA \u2014 Vision-Language-Action Pipeline End-to-end Vision-Language-Action (VLA) pipeline for closed-loop robotic manipulation on a UR10e manipulator mounted on a linear rail with a VGC1",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  },
  {
   "title": "Fine-tuning NVIDIA's GR00T N1.7 to control a Unitree G1 humanoid on a single 16 GB GPU",
@@ -5213,5 +5213,23 @@
   "head": " Captura de movimiento corporal con visi\u00f3n artificial, retargeting a Blender y ROS 2 \u2014 robot MOON Pr\u00e1ctica de Rob\u00f3tica (EMI). Robot humanoide MOON (modelado en Blender) animado por dos caminos: Camino Flujo Carpeta -----",
   "tier": "B",
   "why": "paper cited + runnable usage, no explicit 'official' claim"
+ },
+ {
+  "title": "[AAAI 2027] FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models",
+  "arxiv": null,
+  "repo": "may210297/FoMoVLA",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 16909,
+  "evidence": [],
+  "head": " FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models AAAI 2027 Wei Li1, Peijin Jia1, Yuan Ma1\u2021, Xuefeng Jiang2, Titong Jiang3, Sheng Sun2, Yujian Li1, Xin Wen1, Han Hong1, Zhikang Liu",
+  "tier": "X",
+  "why": "README does not mention the paper"
  }
 ]
