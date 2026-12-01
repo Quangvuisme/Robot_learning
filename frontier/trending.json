@@ -41,7 +41,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2152,
+  "stars": 2153,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -49,7 +49,7 @@
  },
  {
   "repo": "unitreerobotics/xr_teleoperate",
-  "stars": 1747,
+  "stars": 1748,
   "pushed": "2026-11-17",
   "created": "2024-08-05",
   "desc": "This repository implements teleoperation of the Unitree humanoid robot using XR Devices.",
@@ -113,7 +113,7 @@
  },
  {
   "repo": "Roboparty/UFO",
-  "stars": 354,
+  "stars": 355,
   "pushed": "2026-11-23",
   "created": "2026-07-13",
   "desc": "An open-source unsupervised RL framework for humanoid control with FB/TeCH training, robot-aware motion import",
@@ -153,7 +153,7 @@
  },
  {
   "repo": "Roboparty/P-BFM",
-  "stars": 137,
+  "stars": 139,
   "pushed": "2026-11-17",
   "created": "2026-10-04",
   "desc": "Perceptive behavioral foundation models for terrain-adaptive humanoid control: motion tracking, goal reaching,",
