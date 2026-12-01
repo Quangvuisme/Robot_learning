@@ -898,5 +898,25 @@
   "title": "Cosmos Engine: Efficient Inference Engine for World Action Models",
   "arxiv": null,
   "repo": "CosmosEngineTeam/CosmosEngine"
+ },
+ {
+  "title": "humanoid-tabletop-sorting",
+  "arxiv": null,
+  "repo": "NatalyaLeshchenko/humanoid-tabletop-sorting"
+ },
+ {
+  "title": "Humanoid_Robot_Head",
+  "arxiv": null,
+  "repo": "tharukshidananjana/Humanoid_Robot_Head"
+ },
+ {
+  "title": "lerobot-humanoid-rl-",
+  "arxiv": null,
+  "repo": "Seydinaa17/lerobot-humanoid-rl-"
+ },
+ {
+  "title": "PPO walking policy for the ToddlerBot humanoid in MuJoCo MJX (JAX/Brax): asymmetric actor-critic, domain randomization, push recovery, zero-shot sim-to-sim transfer",
+  "arxiv": null,
+  "repo": "Prudhv1Raju/humanoid-locomotion-rl"
  }
 ]
