@@ -988,5 +988,15 @@
   "title": "System-2 Belief-Filtered World-Action Models for Asynchronous Clinical Trajectories",
   "arxiv": null,
   "repo": "HowieHsu0126/ICUWorld"
+ },
+ {
+  "title": "humanoid-2",
+  "arxiv": null,
+  "repo": "varilltosh/humanoid-2"
+ },
+ {
+  "title": "AUTONOMOUS-HUMANOID",
+  "arxiv": null,
+  "repo": "DhiaAlhemdani/AUTONOMOUS-HUMANOID"
  }
 ]
