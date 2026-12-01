@@ -1,23 +1,4 @@
 {
  "papers": [],
- "repos": [
-  {
-   "title": "Robot_Humanoide",
-   "arxiv": null,
-   "repo": "Lunita44840/Robot_Humanoide",
-   "id_in_readme": false,
-   "title_in_readme": true,
-   "name_in_readme": false,
-   "official_claim": false,
-   "unofficial_claim": false,
-   "coming_soon": false,
-   "usage": true,
-   "weights": false,
-   "len": 2150,
-   "evidence": [],
-   "head": " Captura de movimiento corporal con visi\u00f3n artificial, retargeting a Blender y ROS 2 \u2014 robot MOON Pr\u00e1ctica de Rob\u00f3tica (EMI). Robot humanoide MOON (modelado en Blender) animado por dos caminos: Camino Flujo Carpeta -----",
-   "tier": "B",
-   "why": "paper cited + runnable usage, no explicit 'official' claim"
-  }
- ]
+ "repos": []
 }
