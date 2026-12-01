@@ -3,8 +3,22 @@
   "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
   "arxiv": "2611.34884",
   "repo": "zyjOrz/FineDex",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": true,
+  "unofficial_claim": false,
+  "coming_soon": true,
+  "usage": false,
+  "weights": false,
+  "len": 535,
+  "evidence": [
+   "official: ...sp;&nbsp; <sup>2</sup>Harvard University  </div>  ## About  Official repository for **FineDex**.  ## \ud83d\ude80 Coming Soon  Code will be rele...",
+   "soon: .../div>  ## About  Official repository for **FineDex**.  ## \ud83d\ude80 Coming Soon  Code will be released soon.  ..."
+  ],
+  "head": " FineDex: Bridging Fine-Grained Human\u2013Object Interaction Generation to Dexterous Humanoid Manipulation Yujia Zeng1, Yuxin Chen1, Yuzhen Song1, Runhan Huang2, Chensheng Peng1, Yiyang Shao1, Koushil Sreenath1, Masayoshi To",
+  "tier": "S",
+  "why": "code coming soon"
  },
  {
   "title": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
@@ -5059,5 +5073,23 @@
   "head": " YOURA Agentic Humanoid Robot YOURA \u2014 Agentic Humanoid Robot A Robot for a More Human Home Understand Your Home. Be with Your Family. Make Life Better Together. YOURA is a home-first agentic humanoid robot concept develo",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "Research papers on latent action world models, action representations, and policy pretraining.",
+  "arxiv": null,
+  "repo": "Tianjoker/awesome-latent-action-world-models",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": false,
+  "len": 8132,
+  "evidence": [],
+  "head": " Awesome Latent Action World Models \u6d4f\u89c8\u8bba\u6587\u7f51\u7ad9 \u00b7 \u63a8\u8350\u8bba\u6587 \u4ece\u4e00\u6bb5\u89c6\u9891\u4e2d\u5b66\u5230\u7684\u52a8\u4f5c\uff0c\u80fd\u5426\u7528\u5728\u53e6\u4e00\u6bb5\u89c6\u9891\u91cc\uff0c\u9884\u6d4b\u63a5\u4e0b\u6765\u4f1a\u53d1\u751f\u4ec0\u4e48\uff1f\u8fd9\u4e2a\u76ee\u5f55\u6536\u96c6\u56f4\u7ed5\u8fd9\u4e00\u95ee\u9898\u7684\u8bba\u6587\u3002\u4e16\u754c\u6a21\u578b\u680f\u6536\u5f55\u7528\u6f5c\u52a8\u4f5c\u9884\u6d4b\u672a\u6765\u89c2\u6d4b\u6216\u72b6\u6001\u7684\u5de5\u4f5c\u3002\u76f8\u5173\u65b9\u6cd5\u680f\u6536\u5f55\u52a8\u4f5c\u8868\u793a\u7814\u7a76\u4e0e\u7b56\u7565\u9884\u8bad\u7ec3\u3002\u53ef\u4ee5\u641c\u7d22\u6807\u9898\u3001\u4f5c\u8005\u6216\u4e2d\u6587\u65b9\u6cd5\u8bf4\u660e\uff0c\u4e5f\u53ef\u4ee5\u6309\u52a8\u4f5c\u8868\u793a\u7b5b\u9009\u8bba\u6587\uff0c\u518d\u6309\u9996\u53d1\u65e5\u671f\u6392\u5e8f\u3002 \u6f5c\u52a8\u4f5c\u4e16\u754c\u6a21\u578b\uff0821\uff09 - 2026-11-24 \u00b7 Relation ",
+  "tier": "L",
+  "why": "list/site repo"
  }
 ]

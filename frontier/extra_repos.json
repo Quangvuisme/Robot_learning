@@ -963,5 +963,10 @@
   "title": "YOURA Agentic Humanoid Robot \u2014 One Robot Platform for Retail and Home",
   "arxiv": null,
   "repo": "Synwyn-ULA/youra-agentic-humanoid"
+ },
+ {
+  "title": "Research papers on latent action world models, action representations, and policy pretraining.",
+  "arxiv": null,
+  "repo": "Tianjoker/awesome-latent-action-world-models"
  }
 ]
