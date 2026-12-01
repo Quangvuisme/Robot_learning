@@ -918,5 +918,10 @@
   "title": "PPO walking policy for the ToddlerBot humanoid in MuJoCo MJX (JAX/Brax): asymmetric actor-critic, domain randomization, push recovery, zero-shot sim-to-sim transfer",
   "arxiv": null,
   "repo": "Prudhv1Raju/humanoid-locomotion-rl"
+ },
+ {
+  "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
+  "arxiv": null,
+  "repo": "Songyao-Jin/less-fusion-same-action"
  }
 ]

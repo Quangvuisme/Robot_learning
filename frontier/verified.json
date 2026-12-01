@@ -2674,19 +2674,8 @@
   "title": "Bagel Labs\u2019 open-weight world-action model for bimanual robot manipulation, with training code and RoboDojo-Sim evaluation.",
   "arxiv": null,
   "repo": "bageldotcom/Bagel-Robotics-1",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": true,
-  "len": 10635,
-  "evidence": [],
-  "head": " Bagel-Robotics-1 Bagel-Robotics-1 is Bagel Labs\u2019 open-weight world-action model for bimanual robot manipulation. Given a task instruction, three camera views and the robot\u2019s current state, it predicts how to move both a",
-  "tier": "B",
-  "why": "paper cited + runnable usage, no explicit 'official' claim"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "Project page for Model Predictive Shape Controller Guided by a JEPA World Action Model",
@@ -3025,19 +3014,8 @@
   "title": "An AI-powered Voice Recognition module for the Humanoid Robot AI project. It uses SpeechBrain ECAPA-TDNN speaker embeddings to identify and verify speakers through microphone input, with Voice Activity Detection (VAD) and DeepFilterNet-based noise suppression for improved recognition in noisy environments. Built with Python, PyTorch, and audio-proc",
   "arxiv": null,
   "repo": "pramodpjingade/HumanoidRobotAI-Voice-Recognition",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": false,
-  "len": 2665,
-  "evidence": [],
-  "head": " Humanoid AI \u2013 Voice Recognition System An AI-powered voice recognition system designed for humanoid robots to identify individuals based on their unique voice characteristics using speaker recognition and deep learning.",
-  "tier": "S",
-  "why": "mentions paper but no usage instructions"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "Speculative Action Generation for World Action Models \u2014 project website.",
@@ -3735,19 +3713,8 @@
   "title": "Paired action responses in contact-graph world models. Reproducibility code and experimental data.",
   "arxiv": null,
   "repo": "LudwigWangMu/contact-graph-action-responses",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": false,
-  "len": 3734,
-  "evidence": [],
-  "head": " How Far Does a Push Travel? Paired Action Responses in Contact-Graph World Models The experiments compare contact propagation, event-based predictions and learned corrections using paired initial states. The physical co",
-  "tier": "B",
-  "why": "paper cited + runnable usage, no explicit 'official' claim"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "A lightweight world action model for robotics, integrating latent world prediction and future-aware action generation on consumer-grade GPUs.",
@@ -4913,5 +4880,23 @@
   "head": " Humanoid Locomotion via Reinforcement Learning A walking policy for Stanford's open-source ToddlerBot 2XC humanoid (30 DoF, 0.56 m, 3.45 kg), trained with PPO in MuJoCo MJX (Warp backend) using JAX/Brax, with 4,096 robo",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
+  "arxiv": null,
+  "repo": "Songyao-Jin/less-fusion-same-action",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 13754,
+  "evidence": [],
+  "head": " &nbsp;Less Fusion, Same Action Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He, Jinglin Cao, Lingjun Mao, Wenpeng Xu, Fan Feng, Biwei Hu",
+  "tier": "B",
+  "why": "paper cited + runnable usage, no explicit 'official' claim"
  }
 ]
