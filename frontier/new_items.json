@@ -1,48 +1,93 @@
 {
  "papers": [
   {
-   "id": "2611.38331",
-   "title": "AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations",
-   "date": "2026-11-27",
+   "id": "2611.39251",
+   "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+   "date": "2026-11-29",
    "authors": [
-    "Yashuai Yan",
-    "Tobias Egle",
-    "Christian Ott",
-    "Dongheui Lee"
+    "Zhi Cao",
+    "Zesen Zhao",
+    "Zixuan Lu",
+    "Yining Hong"
    ],
-   "abstract": "This paper presents AnSER, an end-to-end reinforcement learning (RL) framework for robust bipedal locomotion that unifies footstep planning and whole-body control within a single policy. The policy jointly predicts stepping parameters, including foot placement and timing, together with leg-joint tar",
+   "abstract": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models need no such data, but they accumulate skills that overfit to the task they were found on. We argue ",
    "cat": "cs.RO",
+   "comment": "25 pages, 10 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39249",
+   "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+   "date": "2026-11-29",
+   "authors": [
+    "Ahmet Berke Gokmen",
+    "Atakan Topcu",
+    "Fiona Ryan",
+    "Yutong Bai"
+   ],
+   "abstract": "Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy toward a desired outco",
+   "cat": "cs.RO",
+   "comment": "Project page: https://berkegokmen1.github.io/contrastive-direction-steering/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39194",
+   "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+   "date": "2026-11-29",
+   "authors": [
+    "Junli Ren",
+    "Kaixiang Yao",
+    "Junfeng Long",
+    "Tao Huang"
+   ],
+   "abstract": "Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from on",
+   "cat": "cs.RO",
+   "comment": "Technical report, 23 pages. Project page: https://atlas-humanoid.github.io",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39179",
+   "title": "RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts",
+   "date": "2026-11-29",
+   "authors": [
+    "Kuancheng Wang",
+    "Seungho Yeom",
+    "Yuheng Zhi",
+    "Nikhil Shinde"
+   ],
+   "abstract": "Robots in shared workspaces must handle other agents, who may undo completed steps of a task or complete upcoming ones. Memory policies learned by imitation degrade sharply under such task-progress shifts, and demonstrating them is labor-intensive, as shifts in either direction at any timestep form ",
+   "cat": "cs.RO",
+   "comment": "Website: https://kuanchengwang.github.io/RoboRAM/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39152",
+   "title": "Human Teleoperation for Tele-Ultrasound with Mobile Augmented Reality",
+   "date": "2026-11-28",
+   "authors": [
+    "Elizabeth Klosa",
+    "Inzaghi Moniaga",
+    "Victoria Lessoway",
+    "Jessica Li"
+   ],
+   "abstract": "Access to diagnostic ultrasound remains limited in remote communities where geographical isolation restricts sonographer availability. Human Teleoperation enables sonographers to remotely guide novices wearing mixed-reality headsets to align a physical probe with a virtual probe. However, headset co",
+   "cat": "cs.HC",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2611.38172",
-   "title": "Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation",
-   "date": "2026-11-27",
+   "id": "2611.39105",
+   "title": "ViSiR-Parkour: Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour",
+   "date": "2026-11-28",
    "authors": [
-    "Wensi Huang",
-    "Yangkun Zhu",
-    "Tutian Tang",
-    "Wanli Xing"
+    "Haitong Wang",
+    "Souren Pashangpour",
+    "Matthew Lisondra",
+    "Yaseen Rehman"
    ],
-   "abstract": "Recent progress in robotic hardware and foundation models has enabled sophisticated dexterous skills, including tool use and deformable object manipulation. However, while existing methods predominantly investigate tactile and force feedback in such contact-rich tasks, fine-grained visual perception",
+   "abstract": "Visual locomotion methods for legged robot parkour face challenges in transferring policies from simulations to real-world environments as well as generalizing to unseen terrain geometries and layouts. In this paper, we introduce Visual Sim-to-Real Parkour (ViSiR-Parkour), a novel architecture for g",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.38170",
-   "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
-   "date": "2026-11-27",
-   "authors": [
-    "Xingyu Ji",
-    "Tutian Tang",
-    "Wanli Xing",
-    "Wensi Huang"
-   ],
-   "abstract": "Dexterous manipulation demands rapid, continuous adaptation to changing contact forces, yet current vision-language-action (VLA) models with chunked execution struggle to respond to tactile feedback within an action chunk. When per-step tactile refinement is introduced into asynchronous real-time ch",
-   "cat": "cs.RO",
-   "comment": "Project page: https://jxyjxyw.github.io/RT2C",
    "code_in_text": []
   }
  ],

@@ -2375,13 +2375,11 @@
   "name_in_readme": false,
   "official_claim": false,
   "unofficial_claim": false,
-  "coming_soon": true,
+  "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 2855,
-  "evidence": [
-   "soon: ...version when ready. arXiv and Code remain clearly marked as coming soon until their actual public URLs are available; this website ..."
-  ],
+  "len": 2786,
+  "evidence": [],
   "head": " FluentAct project page A static, responsive academic project page for FluentAct. - Website: https://shuobao214.github.io/FluentAct/ - Personal homepage: https://shuobao214.github.io/ Open index.html, or serve this direc",
   "tier": "X",
   "why": "README does not mention the paper"

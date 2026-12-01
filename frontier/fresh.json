@@ -1,6 +1,109 @@
 {
- "generated": "2026-12-01 02:33Z",
+ "generated": "2026-12-01 03:03Z",
  "papers": [
+  {
+   "id": "2611.39251",
+   "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+   "date": "2026-11-29",
+   "authors": [
+    "Zhi Cao",
+    "Zesen Zhao",
+    "Zixuan Lu",
+    "Yining Hong"
+   ],
+   "abstract": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models need no such data, but they accumulate skills that overfit to the task they were found on. We argue ",
+   "cat": "cs.RO",
+   "comment": "25 pages, 10 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39249",
+   "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+   "date": "2026-11-29",
+   "authors": [
+    "Ahmet Berke Gokmen",
+    "Atakan Topcu",
+    "Fiona Ryan",
+    "Yutong Bai"
+   ],
+   "abstract": "Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy toward a desired outco",
+   "cat": "cs.RO",
+   "comment": "Project page: https://berkegokmen1.github.io/contrastive-direction-steering/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39194",
+   "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+   "date": "2026-11-29",
+   "authors": [
+    "Junli Ren",
+    "Kaixiang Yao",
+    "Junfeng Long",
+    "Tao Huang"
+   ],
+   "abstract": "Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from on",
+   "cat": "cs.RO",
+   "comment": "Technical report, 23 pages. Project page: https://atlas-humanoid.github.io",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39179",
+   "title": "RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts",
+   "date": "2026-11-29",
+   "authors": [
+    "Kuancheng Wang",
+    "Seungho Yeom",
+    "Yuheng Zhi",
+    "Nikhil Shinde"
+   ],
+   "abstract": "Robots in shared workspaces must handle other agents, who may undo completed steps of a task or complete upcoming ones. Memory policies learned by imitation degrade sharply under such task-progress shifts, and demonstrating them is labor-intensive, as shifts in either direction at any timestep form ",
+   "cat": "cs.RO",
+   "comment": "Website: https://kuanchengwang.github.io/RoboRAM/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39152",
+   "title": "Human Teleoperation for Tele-Ultrasound with Mobile Augmented Reality",
+   "date": "2026-11-28",
+   "authors": [
+    "Elizabeth Klosa",
+    "Inzaghi Moniaga",
+    "Victoria Lessoway",
+    "Jessica Li"
+   ],
+   "abstract": "Access to diagnostic ultrasound remains limited in remote communities where geographical isolation restricts sonographer availability. Human Teleoperation enables sonographers to remotely guide novices wearing mixed-reality headsets to align a physical probe with a virtual probe. However, headset co",
+   "cat": "cs.HC",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39105",
+   "title": "ViSiR-Parkour: Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour",
+   "date": "2026-11-28",
+   "authors": [
+    "Haitong Wang",
+    "Souren Pashangpour",
+    "Matthew Lisondra",
+    "Yaseen Rehman"
+   ],
+   "abstract": "Visual locomotion methods for legged robot parkour face challenges in transferring policies from simulations to real-world environments as well as generalizing to unseen terrain geometries and layouts. In this paper, we introduce Visual Sim-to-Real Parkour (ViSiR-Parkour), a novel architecture for g",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39092",
+   "title": "OpenVeil: detect, verify and mosaic people in video datasets before release, with an interactive human review tool",
+   "date": "2026-11-28",
+   "authors": [
+    "Haiyu Yang",
+    "Miel Hostens"
+   ],
+   "abstract": "Video recorded on farms, in factories and in laboratories has value beyond the study it was made for: labelled, it trains behaviour and event detectors; unlabelled, it can pre-train video encoders and world models for its domain. The same footage shows staff and visitors, and it cannot be released u",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
   {
    "id": "2611.38630",
    "title": "FMP: Flow-Matching Motion Prior for Humanoid Control",
@@ -780,7 +883,7 @@
    "cat": "cs.RO",
    "comment": "Webpage: https://lean-as-policy.github.io/",
    "hf": {
-    "up": 25,
+    "up": 26,
     "repo": "https://github.com/WeichenFan/LEAP",
     "stars": 12,
     "proj": "https://lean-as-policy.github.io/"
@@ -1357,7 +1460,7 @@
    "cat": "cs.CV",
    "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "hf": {
-    "up": 107,
+    "up": 108,
     "repo": "https://github.com/GarlicBa/EponaX",
     "stars": 8,
     "proj": "https://garlicba.github.io/EponaX/"
@@ -1691,111 +1794,6 @@
    "abstract": "Vision-Language-Action (VLA) models benefit from large, diverse datasets for robotic manipulation, yet collecting robot demonstrations remains costly. Recent work has explored egocentric videos as a source of supervision, primarily drawing on demonstrations of human-object interaction. We show that ",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34124",
-   "title": "WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models",
-   "date": "2026-11-25",
-   "authors": [
-    "Ziyu Shan",
-    "Xiao Ma",
-    "Kangrui Yu",
-    "Changjie Wang"
-   ],
-   "abstract": "World-action models (WAMs) couple future imagination with action generation, but they execute every action chunk while ignoring the potential risk. To fill this gap, we present WAtcher, a safety-aware world-action framework in which the policy imagines the outcome of the candidate chunk before execu",
-   "cat": "cs.RO",
-   "comment": "45 pages (10-page main text, plus references and appendix), 12 figures, 25 tables. Code: https://github.com/maxiaovivi/WAtcher",
-   "code_in_text": [
-    "https://github.com/maxiaovivi/WAtcher"
-   ]
-  },
-  {
-   "id": "2611.34117",
-   "title": "CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation",
-   "date": "2026-11-25",
-   "authors": [
-    "Lei Jin",
-    "Yiding Ma",
-    "Zhuohang Li",
-    "Jiachen Liu"
-   ],
-   "abstract": "We present CoTacWAM, a world-action model that learns shared contact semantics between wrist vision and touch, achieving the best observed performance in our nominal manipulation and missing-input evaluations. The two modalities observe the same local interaction through different signals: wrist ima",
-   "cat": "cs.RO",
-   "comment": "19 pages, including appendix",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33993",
-   "title": "Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation",
-   "date": "2026-11-25",
-   "authors": [
-    "Lennox Wei",
-    "Jiaqi Yao",
-    "Shixin Sun",
-    "Yuanzheng Zhang"
-   ],
-   "abstract": "Dynamic object manipulation requires maintaining spatial and temporal alignment with targets that continue to move during inference and execution. Although future prediction can inform action correction, an accurate forecast does not establish whether modifying an existing action would be beneficial",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33963",
-   "title": "Targeted Adaptation of World-Action Models via Interaction and Motion Heads",
-   "date": "2026-11-25",
-   "authors": [
-    "Yuze Zhu",
-    "Jacky Li",
-    "Yusen Luo",
-    "Ken Jiankun Zheng"
-   ],
-   "abstract": "World-Action Models (WAMs) are a promising new paradigm of robot manipulation policies that jointly generate future video and actions. Successful manipulation requires both identifying where to interact and modeling how the robot and objects move. Yet standard adaptation methods, such as full fine-t",
-   "cat": "cs.RO",
-   "comment": "Project page: https://headlight-wam.github.io/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33934",
-   "title": "Towards 360$^\\circ$ Embodied UAV Tracking Without Turning",
-   "date": "2026-11-25",
-   "authors": [
-    "Bingyu Li",
-    "Wu Du",
-    "Zhiyuan Zhao",
-    "Junyu Gao"
-   ],
-   "abstract": "Conventional embodied UAV tracking couples target observability with heading control because targets may leave the field of view of forward-facing cameras. We investigate a complementary paradigm that uses full-spherical perception to follow designated targets without active heading adjustment. To s",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33917",
-   "title": "Event-WAM: Learning to Act with Event-Derived Futures",
-   "date": "2026-11-25",
-   "authors": [
-    "Jongseong Bae",
-    "Hyunwoo Kim",
-    "Yeongin Lee",
-    "Eubin So"
-   ],
-   "abstract": "World Action Models (WAMs) leverage future visual modeling for robotic action learning, with recent studies exploring alternative or complementary objectives beyond conventional RGB prediction. We introduce Event-WAM, which incorporates event-derived visual changes as auxiliary future supervision al",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33880",
-   "title": "Integration of Vision-Language-Action Control for Autonomous Forklift Unloading with Limited Real-World Data",
-   "date": "2026-11-25",
-   "authors": [
-    "Koshi Oishi",
-    "Seigo Ito"
-   ],
-   "abstract": "Forklifts play a critical role in warehousing and distribution, but existing automation systems remain limited in handling complex tasks that require sequential decision-making. Recently, vision--language--action (VLA) models have emerged as a promising approach for multi-step decision-making by dir",
-   "cat": "cs.RO",
-   "comment": "accepted SII2027",
    "code_in_text": []
   }
  ]
