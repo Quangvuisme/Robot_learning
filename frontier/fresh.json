@@ -1,6 +1,111 @@
 {
- "generated": "2026-12-01 03:34Z",
+ "generated": "2026-12-01 04:04Z",
  "papers": [
+  {
+   "id": "2611.39834",
+   "title": "Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation",
+   "date": "2026-11-29",
+   "authors": [
+    "Lijun Guo",
+    "Haoyu Zhao",
+    "Xianda Guo",
+    "Chengwei Wu"
+   ],
+   "abstract": "Successful manipulation requires understanding scene geometry and anticipating how scene points will move during interaction. Action imitation supervises robot commands, but does not explicitly shape the vision-language-action (VLA) model's representations of these spatial and temporal relationships",
+   "cat": "cs.CV",
+   "comment": "22 pages, 9 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39826",
+   "title": "DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation",
+   "date": "2026-11-29",
+   "authors": [
+    "Leiyao Cui",
+    "Lifang Liang",
+    "Lecheng Ruan",
+    "Zihang Zhao"
+   ],
+   "abstract": "Capturing fine-grained human hand-object interactions (HOIs) is essential for machines to understand and learn manipulation skills. However, existing datasets offer limited coverage of dexterous manipulation involving intricate hand movements and complex object dynamics, such as pen spinning. To add",
+   "cat": "cs.CV",
+   "comment": "Project page: https://dexhoi27.github.io",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39775",
+   "title": "A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families",
+   "date": "2026-11-29",
+   "authors": [
+    "Ebasa Temesgen",
+    "Minghao Zou",
+    "Maria Gini",
+    "Karthik Desingh"
+   ],
+   "abstract": "Arm-mediated pushing lets a mobile manipulator reposition large or geometrically complex objects without first acquiring a grasp. Learning this behavior is difficult because rewards based on object motion provide little guidance for establishing a useful robot-object contact. We present a hierarchic",
+   "cat": "cs.RO",
+   "comment": "7 pages, 7 figures, 4 tables. Project page: https://reach-to-push.github.io",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39685",
+   "title": "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models",
+   "date": "2026-11-29",
+   "authors": [
+    "Xueyang Guo",
+    "Yihan Zhou",
+    "Jiayu Qu",
+    "Hongrui Zhu"
+   ],
+   "abstract": "Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly. Freezing the backbone and training compact adapters reduces this overhead, but how adapter design governs VLA post-training remains po",
+   "cat": "cs.LG",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39682",
+   "title": "SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining",
+   "date": "2026-11-29",
+   "authors": [
+    "Yuankai Luo",
+    "Woping Chen",
+    "Tong Liang",
+    "Zhenguo Li"
+   ],
+   "abstract": "Vision-Language-Action policies typically retain pretrained language components, yet on finite, recurring task inventories the role of that retention is rarely tested directly. Action training itself can erode the competence a pretrained backbone contributes, and what remains often fails to transfer",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39651",
+   "title": "DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training",
+   "date": "2026-11-29",
+   "authors": [
+    "Yitian Liu",
+    "Yuhao Wu",
+    "Weijie Shen",
+    "Zhixuan Liang"
+   ],
+   "abstract": "World-Action Models (WAMs) empower robot manipulation by using training-time future visual supervision to learn action-relevant dynamics, yet prevailing WAMs rely on continuous formulations for both their video backbones and action heads. However, as discrete video generators using iterative global ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39611",
+   "title": "Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling",
+   "date": "2026-11-29",
+   "authors": [
+    "Yang Gao",
+    "Yingjing Xiao",
+    "Junbin Ren",
+    "Chenxu Zhang"
+   ],
+   "abstract": "We present a Neuro-inspired Structured Model (NiSM) for fine-grained finger-level contact force estimation during dexterous grasping from sparse wearable sensing. NiSM uses a thumb-mounted inertial measurement unit (IMU) and a single-channel wrist electromyography (EMG) sensor, while deriving grasp ",
+   "cat": "cs.RO",
+   "comment": "Accepted at NeurIPS 2026 (poster). 32 pages, 7 figures, including supplementary material",
+   "code_in_text": []
+  },
   {
    "id": "2611.39251",
    "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
@@ -1594,7 +1699,7 @@
    "cat": "cs.CV",
    "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "hf": {
-    "up": 108,
+    "up": 109,
     "repo": "https://github.com/GarlicBa/EponaX",
     "stars": 8,
     "proj": "https://garlicba.github.io/EponaX/"
@@ -1690,110 +1795,6 @@
    "abstract": "LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes a sparse, ordered sequence of 6-DoF end",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35073",
-   "title": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
-   "date": "2026-11-25",
-   "authors": [
-    "Daeho Lee",
-    "Jeongsu Park",
-    "Hyunjin Choi",
-    "Kyoungchul Kong"
-   ],
-   "abstract": "In lower-limb exoskeletons, human movement variability can cause a wearer-robot timing mismatch that increases ground impact at initial contact. Existing controllers modulate assistance via estimated terrain, locomotion mode, or gait phase, rarely using foot-ground distance directly in the control l",
-   "cat": "cs.RO",
-   "comment": "7 pages, 5 figures, 4 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34698",
-   "title": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models",
-   "date": "2026-11-25",
-   "authors": [
-    "Yuhao Luo",
-    "Zihao Sheng",
-    "Zilin Huang",
-    "Zhengyang Wan"
-   ],
-   "abstract": "Pretrained vision-language-action (VLA) models rarely satisfy all behavioral requirements of a new platform, and teams without a large deployed fleet lack the data to address the resulting failures. We propose a failure-driven data flywheel for post-training such models. It constructs target scenari",
-   "cat": "cs.AI",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34675",
-   "title": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
-   "date": "2026-11-25",
-   "authors": [
-    "Chenzhi Liu",
-    "Jiehong Lin",
-    "Wei Huang",
-    "Xuzhao Huang"
-   ],
-   "abstract": "Robots should adapt to unfamiliar environments and acquire new skills through interaction, then execute those skills efficiently with practice. Vision-language-action policies provide efficient control, but often need additional human demonstrations to handle unfamiliar settings; reasoning agents ca",
-   "cat": "cs.RO",
-   "comment": "Project page: https://kaiknower.github.io/RoboEvo2/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34655",
-   "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
-   "date": "2026-11-25",
-   "authors": [
-    "Yusen Feng",
-    "Zixi Kang",
-    "Zhijun Yin",
-    "Changxiao Liu"
-   ],
-   "abstract": "Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments. However, existing systems face two challenges. First, navigation remains too coarse for downstream manipulation, which often requires a precise base position and approach orientation ",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34614",
-   "title": "Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models",
-   "date": "2026-11-25",
-   "authors": [
-    "Zikai Zhang",
-    "Hubert P. Shum",
-    "Toby Breckon"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models introduce language reasoning into end-to-end autonomous driving. They output a language decision together with a trajectory, which makes the planner more interpretable. However, in existing methods the language decision is either an independent output or an index ",
-   "cat": "cs.CV",
-   "comment": "28 pages, 9 figures, 19 tables. Includes supplementary material. Code will be released soon",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34569",
-   "title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
-   "date": "2026-11-25",
-   "authors": [
-    "Yinglei Zhu",
-    "Qin Li",
-    "Honghao Pan",
-    "Bozhao Wang"
-   ],
-   "abstract": "Humanoid robots on deformable elastic terrains face a surface whose position and motion are coupled in space and time: deflection and rebound persist between contacts, and load at one foothold alters the support at others, so training must capture how each contact changes the support that follows. W",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34560",
-   "title": "M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation",
-   "date": "2026-11-25",
-   "authors": [
-    "Liufan Tan",
-    "Tong Wang",
-    "Yuehao Yin",
-    "Jian Chen"
-   ],
-   "abstract": "Effective robotic manipulation calls for multimodal memory and rapid adaptation to shifts in contact dynamics. However, many existing policies, which retain either visual or wrench history, may miss key cues from the other modality. Moreover, even with wrench memory, fixed policies can struggle when",
-   "cat": "cs.RO",
-   "comment": "16 pages, 11 figures, 8 tables, including supplementary material",
    "code_in_text": []
   }
  ]

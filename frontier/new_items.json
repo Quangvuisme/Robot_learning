@@ -1,93 +1,78 @@
 {
  "papers": [
   {
-   "id": "2611.38808",
-   "title": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
-   "date": "2026-11-28",
+   "id": "2611.39826",
+   "title": "DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation",
+   "date": "2026-11-29",
    "authors": [
-    "Sahar Salimpour",
-    "Murtaza Hazara"
+    "Leiyao Cui",
+    "Lifang Liang",
+    "Lecheng Ruan",
+    "Zihang Zhao"
    ],
-   "abstract": "Vision-language-action (VLA) models are emerging as robot foundation policies, yet their generalization beyond manipulation remains insufficiently understood. Mobile robot navigation provides a complementary test because policies must map visual observations, proprioceptive state, and language instr",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.38725",
-   "title": "Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning",
-   "date": "2026-11-28",
-   "authors": [
-    "Li-Jun Zhao",
-    "Haowen Xiao",
-    "Haoqian Wang",
-    "Bairan Zhang"
-   ],
-   "abstract": "Continual learning of vision-language-action (VLA) models aims to preserve previously learned behaviors while acquiring new manipulation tasks, requiring a careful balance between stability and plasticity. However, conventional preservation strategies from continual learning, including experience re",
+   "abstract": "Capturing fine-grained human hand-object interactions (HOIs) is essential for machines to understand and learn manipulation skills. However, existing datasets offer limited coverage of dexterous manipulation involving intricate hand movements and complex object dynamics, such as pen spinning. To add",
    "cat": "cs.CV",
-   "comment": "17 pages",
+   "comment": "Project page: https://dexhoi27.github.io",
    "code_in_text": []
   },
   {
-   "id": "2611.38699",
-   "title": "DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models",
-   "date": "2026-11-28",
+   "id": "2611.39775",
+   "title": "A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families",
+   "date": "2026-11-29",
    "authors": [
-    "Xinyi Chen",
-    "Bin Wang",
-    "Zhongxi Chen",
-    "Haotian Liang"
+    "Ebasa Temesgen",
+    "Minghao Zou",
+    "Maria Gini",
+    "Karthik Desingh"
    ],
-   "abstract": "World models for dexterous manipulation promise to support planning and policy learning by predicting the consequences of robot actions. Their utility depends on faithfully capturing fine-grained finger motions and hand-object interactions, where small control differences can change manipulation out",
+   "abstract": "Arm-mediated pushing lets a mobile manipulator reposition large or geometrically complex objects without first acquiring a grasp. Learning this behavior is difficult because rewards based on object motion provide little guidance for establishing a useful robot-object contact. We present a hierarchic",
+   "cat": "cs.RO",
+   "comment": "7 pages, 7 figures, 4 tables. Project page: https://reach-to-push.github.io",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39685",
+   "title": "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models",
+   "date": "2026-11-29",
+   "authors": [
+    "Xueyang Guo",
+    "Yihan Zhou",
+    "Jiayu Qu",
+    "Hongrui Zhu"
+   ],
+   "abstract": "Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly. Freezing the backbone and training compact adapters reduces this overhead, but how adapter design governs VLA post-training remains po",
+   "cat": "cs.LG",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39682",
+   "title": "SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining",
+   "date": "2026-11-29",
+   "authors": [
+    "Yuankai Luo",
+    "Woping Chen",
+    "Tong Liang",
+    "Zhenguo Li"
+   ],
+   "abstract": "Vision-Language-Action policies typically retain pretrained language components, yet on finite, recurring task inventories the role of that retention is rarely tested directly. Action training itself can erode the competence a pretrained backbone contributes, and what remains often fails to transfer",
    "cat": "cs.CV",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2611.38696",
-   "title": "PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation",
-   "date": "2026-11-28",
+   "id": "2611.39651",
+   "title": "DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training",
+   "date": "2026-11-29",
    "authors": [
-    "Hengxing Cai",
-    "Jinhan Dong",
-    "Changhao Nai",
-    "Yijie Rao"
+    "Yitian Liu",
+    "Yuhao Wu",
+    "Weijie Shen",
+    "Zhixuan Liang"
    ],
-   "abstract": "Unmanned Aerial Vehicle (UAV) Vision-and-Language Navigation (VLN) requires agents to autonomously complete navigation tasks in environments following natural language instructions. Existing methods generate action sequences directly from current observations and instructions, lacking modeling of ac",
+   "abstract": "World-Action Models (WAMs) empower robot manipulation by using training-time future visual supervision to learn action-relevant dynamics, yet prevailing WAMs rely on continuous formulations for both their video backbones and action heads. However, as discrete video generators using iterative global ",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.38676",
-   "title": "Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation",
-   "date": "2026-11-28",
-   "authors": [
-    "Kohsuke Ide",
-    "Hiroki Nishizawa",
-    "Ryousuke Yamada",
-    "Yue Qiu"
-   ],
-   "abstract": "Success rates on standard manipulation benchmarks are the primary evidence for comparing vision-language-action (VLA) models. But a success rate is not a model property: it is measured under conditions fixed by the benchmark or by the configuration distributed with the model. We show that three of t",
-   "cat": "cs.RO",
-   "comment": "36 pages, 9 figures, 30 tables. Code: https://github.com/KohsukeIde/success-rates-are-not-model-properties",
-   "code_in_text": [
-    "https://github.com/KohsukeIde/success-rates-are-not-model-properties"
-   ]
-  },
-  {
-   "id": "2611.38651",
-   "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
-   "date": "2026-11-28",
-   "authors": [
-    " Jamie",
-    "Leo Fung",
-    "Jack Yu",
-    "Zhao Wang"
-   ],
-   "abstract": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution. Recent post-hoc fine-tuning with simulation-based tracking feedback treats recov",
-   "cat": "cs.RO",
-   "comment": "Submitted to CVPR2027",
    "code_in_text": []
   }
  ],
