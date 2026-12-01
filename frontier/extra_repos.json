@@ -953,5 +953,10 @@
   "title": "Frequency-prefix execution (FPE) of vision-language-action chunks and the PairGap certificate. Code and recorded outcomes for arXiv:2611.41170.",
   "arxiv": null,
   "repo": "ZenAlexa/act-on-the-low-frequencies"
+ },
+ {
+  "title": "PyTorch RL & Robot Learning portfolio: TD3, SAC, PPO, GRPO, Action Chunking (ACT), World Models, VAE, and ManiSkill practice",
+  "arxiv": null,
+  "repo": "MuhammadZakiAhmad/rl-robot-learning-portfolio"
  }
 ]
