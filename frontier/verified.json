@@ -161,16 +161,15 @@
   "id_in_readme": false,
   "title_in_readme": false,
   "name_in_readme": false,
-  "official_claim": true,
+  "official_claim": false,
   "unofficial_claim": true,
   "coming_soon": true,
-  "usage": false,
+  "usage": true,
   "weights": true,
-  "len": 2155692,
+  "len": 2765155,
   "evidence": [
-   "official: ...tablished competitors without zero-support prior shortcuts. The official code is publicly available atthis https URL.   </details>  - **[...",
-   "unofficial: ... then polishes the winner with verified local rewrites, and a reproduction of the competition scorer judges it. On the 60-problem final b...",
-   "soon: ...dge its completion comparable to the strongest editors. The code will be released.   </details>  - **[Let It Glow: Controllable Emissificatio..."
+   "unofficial: ...fts the design objective of a communication system from the faithful reproduction of bits to the faithful delivery of meaning, task-relevant inf...",
+   "soon: ...ing stable sparsification and lower computational overhead. Code will be made publicly available.   </details>  - **[General-purpose Medi..."
   ],
   "head": " \ud83d\ude80 Daily AI arXiv Digest Total Papers() Last Updated arXiv API License(LICENSE) \ud83d\udccc \u200bTracking Breakthroughs in: AI \u2022 NLP \u2022 CV \u2022 ML \u2022 Robotics \u23f0 \u200bUpdate Schedule: UTC 02:00 GMT+8 10:00 \ud83c\udf1f Today's Highlights - \ud83d\udd25 Hot Topic - B",
   "tier": "L",
@@ -1257,9 +1256,9 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 160211,
+  "len": 158683,
   "evidence": [],
-  "head": " Updated on 2026.12.01 Top 50 most recent papers per topic. For full filtering by date or tag, see GitHub Pages(./docs/). Total corpus: 21876 papers across 26 months. Table of Contents Scientific Machine Learning & PINNs",
+  "head": " Updated on 2026.12.01 Top 50 most recent papers per topic. For full filtering by date or tag, see GitHub Pages(./docs/). Total corpus: 21352 papers across 25 months. Table of Contents Scientific Machine Learning & PINNs",
   "tier": "L",
   "why": "list/site repo"
  },
@@ -1486,8 +1485,21 @@
   "title": "ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control",
   "arxiv": "2611.04424",
   "repo": "MinusModulo/reflexarc-website",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": true,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": true,
+  "usage": false,
+  "weights": false,
+  "len": 1511,
+  "evidence": [
+   "soon: ...e paper \u5747\u6253\u5f00\u8be5\u9875\u9762\u3002 - `dist/config.js` \u4e2d\u7684 `github`\uff1a\u8bba\u6587 Code \u5165\u53e3\u4ecd\u4e3a Coming soon\u3002\u7f51\u7ad9\u4ed3\u5e93\u4e0e\u8bba\u6587 Code \u94fe\u63a5\u5206\u522b\u7ba1\u7406\u3002 - `dist/config.js` \u4e2d\u7684 `bibtex` \u5df2\u586b\u5165\u4f5c\u8005\u63d0\u4f9b..."
+  ],
+  "head": " ReflexArc website ReflexArc \u8bba\u6587\u4e3b\u9875\uff0c\u5305\u542b\u5b9e\u9a8c\u89c6\u9891\u3001\u65b9\u6cd5\u4ecb\u7ecd\u3001\u6d88\u878d\u7ed3\u679c\u4e0e\u6d4f\u89c8\u5668\u5185\u4ea4\u4e92 policy\u3002 \u8fd9\u4e2a\u4ed3\u5e93\u7528\u4e8e\u72ec\u7acb\u7ef4\u62a4\u7f51\u7ad9\u3002\u5df2\u6dfb\u52a0\u624b\u52a8\u53d1\u5e03\u5de5\u4f5c\u6d41 .github/workflows/pages.yml\uff0c\u6ca1\u6709\u81ea\u52a8\u53d1\u5e03\u3002 \u672c\u5730\u9884\u89c8 bash python3 -m http.server 8765 --bind 127.0.0.1 --directory dist \u8bbf\u95ee http://127.0.0.1:87",
+  "tier": "S",
+  "why": "code coming soon"
  },
  {
   "title": "Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation",
@@ -3731,8 +3743,19 @@
   "title": "Paired action responses in contact-graph world models. Reproducibility code and experimental data.",
   "arxiv": null,
   "repo": "LudwigWangMu/contact-graph-action-responses",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": false,
+  "len": 3734,
+  "evidence": [],
+  "head": " How Far Does a Push Travel? Paired Action Responses in Contact-Graph World Models The experiments compare contact propagation, event-based predictions and learned corrections using paired initial states. The physical co",
+  "tier": "B",
+  "why": "paper cited + runnable usage, no explicit 'official' claim"
  },
  {
   "title": "A lightweight world action model for robotics, integrating latent world prediction and future-aware action generation on consumer-grade GPUs.",
