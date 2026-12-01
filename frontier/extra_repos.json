@@ -958,5 +958,10 @@
   "title": "PyTorch RL & Robot Learning portfolio: TD3, SAC, PPO, GRPO, Action Chunking (ACT), World Models, VAE, and ManiSkill practice",
   "arxiv": null,
   "repo": "MuhammadZakiAhmad/rl-robot-learning-portfolio"
+ },
+ {
+  "title": "YOURA Agentic Humanoid Robot \u2014 One Robot Platform for Retail and Home",
+  "arxiv": null,
+  "repo": "Synwyn-ULA/youra-agentic-humanoid"
  }
 ]

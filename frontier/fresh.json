@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 10:03Z",
+ "generated": "2026-12-01 10:33Z",
  "papers": [
   {
    "id": "2611.41908",
@@ -32,7 +32,7 @@
    "hf": {
     "up": 3,
     "repo": "https://github.com/AlvinYH/Art2Sim",
-    "stars": null,
+    "stars": 9,
     "proj": "https://alvinyh.github.io/Art2Sim/"
    },
    "code_in_text": []
