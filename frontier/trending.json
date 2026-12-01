@@ -41,7 +41,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2149,
+  "stars": 2152,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -57,7 +57,7 @@
  },
  {
   "repo": "RainBowLuoCS/Gamer",
-  "stars": 1730,
+  "stars": 1731,
   "pushed": "2026-11-16",
   "created": "2026-10-30",
   "desc": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-T",
@@ -88,6 +88,14 @@
   "q": "vision-language-action"
  },
  {
+  "repo": "HorizonRobotics/HoloMotion",
+  "stars": 779,
+  "pushed": "2026-12-01",
+  "created": "2025-07-30",
+  "desc": "A Foundation Model for Whole-Body Humanoid Control",
+  "q": "humanoid whole-body control"
+ },
+ {
   "repo": "shengshu-ai/Motus2",
   "stars": 754,
   "pushed": "2026-11-22",
@@ -113,7 +121,7 @@
  },
  {
   "repo": "Motphys/Uni-SuperMimic",
-  "stars": 325,
+  "stars": 326,
   "pushed": "2026-11-29",
   "created": "2026-10-22",
   "desc": "SuperMimic-UniLab: An Independent reproduction of SuperMimic on UniLab for whole-body humanoid motion tracking",
