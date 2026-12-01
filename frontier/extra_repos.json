@@ -973,5 +973,15 @@
   "title": "world-models-in-action",
   "arxiv": null,
   "repo": "nishant7021/world-models-in-action"
+ },
+ {
+  "title": "A Vision-Language-Action robotic system for natural language object manipulation using PyTorch, computer vision and PyBullet.",
+  "arxiv": null,
+  "repo": "mehak242006/VLA-Robotics"
+ },
+ {
+  "title": "End-to-end Vision-Language-Action (VLA) manipulation benchmark connecting Isaac Sim 6.2 / Isaac Lab 3.0, cuRobo, LeRobot v0.6.1,  and SmolVLA.",
+  "arxiv": null,
+  "repo": "Maxlium/isaac-vla-lab"
  }
 ]
