@@ -684,7 +684,7 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 79131,
+  "len": 85675,
   "evidence": [
    "unofficial: ... a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; t..."
   ],
@@ -4640,7 +4640,7 @@
   "coming_soon": false,
   "usage": false,
   "weights": false,
-  "len": 8465,
+  "len": 8468,
   "evidence": [],
   "head": " oppa-humanoid Video to Unitree G1 Dance: Motion Imitation Pipeline This project takes a human dance video and teaches a simulated Unitree G1 humanoid robot to reproduce the movements. The system combines human pose esti",
   "tier": "S",
@@ -5132,8 +5132,8 @@
   "unofficial_claim": false,
   "coming_soon": false,
   "usage": true,
-  "weights": false,
-  "len": 12998,
+  "weights": true,
+  "len": 21673,
   "evidence": [],
   "head": " Vision-Language-Action Robotics This project aims to let a simulated Franka Panda execute natural-language tabletop manipulation commands. The PyBullet scene includes a fixed-base Panda, a ground plane, a solid tabletop",
   "tier": "X",
@@ -5179,19 +5179,8 @@
   "title": "humanoid-2",
   "arxiv": null,
   "repo": "varilltosh/humanoid-2",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 12,
-  "evidence": [],
-  "head": " humanoid-2",
-  "tier": "S",
-  "why": "mentions paper but no usage instructions"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "AUTONOMOUS-HUMANOID",
@@ -5199,5 +5188,23 @@
   "repo": "DhiaAlhemdani/AUTONOMOUS-HUMANOID",
   "tier": "X",
   "why": "no README or private"
+ },
+ {
+  "title": "Motubrain 2.0: An Agentic World Action Model with Aligned and Scaled Data",
+  "arxiv": null,
+  "repo": "shengshu-ai/Motubrain-2.0",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 27717,
+  "evidence": [],
+  "head": " Motubrain 2.0: An Agentic World Action Model with Aligned and Scaled Data Overview \u00b7 News \u00b7 Quickstart \u00b7 Model \u00b7 Results Overview Motubrain 2.0 is a 20-billion-parameter world\u2013action model (WAM) for language-guided robo",
+  "tier": "B",
+  "why": "paper cited + runnable usage, no explicit 'official' claim"
  }
 ]

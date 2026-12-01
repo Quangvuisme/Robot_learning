@@ -998,5 +998,10 @@
   "title": "AUTONOMOUS-HUMANOID",
   "arxiv": null,
   "repo": "DhiaAlhemdani/AUTONOMOUS-HUMANOID"
+ },
+ {
+  "title": "Motubrain 2.0: An Agentic World Action Model with Aligned and Scaled Data",
+  "arxiv": null,
+  "repo": "shengshu-ai/Motubrain-2.0"
  }
 ]
