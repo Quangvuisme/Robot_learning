@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 02:03Z",
+ "generated": "2026-12-01 02:33Z",
  "papers": [
   {
    "id": "2611.38630",
@@ -144,6 +144,66 @@
    "abstract": "Automated vehicles still fail in the long tail of rare and ambiguous situations, where a conservative planner either breaks a rule unsafely or freezes in place. Vision language action models (VLAs) can reason about such scenes, but they are slow, carry no safety guarantee, and lack training data for",
    "cat": "cs.RO",
    "comment": "14 pages, 1 figure",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38331",
+   "title": "AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations",
+   "date": "2026-11-27",
+   "authors": [
+    "Yashuai Yan",
+    "Tobias Egle",
+    "Christian Ott",
+    "Dongheui Lee"
+   ],
+   "abstract": "This paper presents AnSER, an end-to-end reinforcement learning (RL) framework for robust bipedal locomotion that unifies footstep planning and whole-body control within a single policy. The policy jointly predicts stepping parameters, including foot placement and timing, together with leg-joint tar",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38281",
+   "title": "Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions",
+   "date": "2026-11-27",
+   "authors": [
+    "Anas Houssaini",
+    "Francois Hogan",
+    "Kenneth Shaw",
+    "Mustafa Mukadam"
+   ],
+   "abstract": "While agentic models excel at generating coarse robotic behaviors, their direct application to dexterous manipulation is bottlenecked by a lack of precision and physical grounding. These high-level models successfully plan macro-intentions, such as reaching toward a target, but struggle to resolve t",
+   "cat": "cs.RO",
+   "comment": "13 pages, 10 figures. Project page: https://dexs0.com",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38172",
+   "title": "Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation",
+   "date": "2026-11-27",
+   "authors": [
+    "Wensi Huang",
+    "Yangkun Zhu",
+    "Tutian Tang",
+    "Wanli Xing"
+   ],
+   "abstract": "Recent progress in robotic hardware and foundation models has enabled sophisticated dexterous skills, including tool use and deformable object manipulation. However, while existing methods predominantly investigate tactile and force feedback in such contact-rich tasks, fine-grained visual perception",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38170",
+   "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
+   "date": "2026-11-27",
+   "authors": [
+    "Xingyu Ji",
+    "Tutian Tang",
+    "Wanli Xing",
+    "Wensi Huang"
+   ],
+   "abstract": "Dexterous manipulation demands rapid, continuous adaptation to changing contact forces, yet current vision-language-action (VLA) models with chunked execution struggle to respond to tactile feedback within an action chunk. When per-step tactile refinement is introduced into asynchronous real-time ch",
+   "cat": "cs.RO",
+   "comment": "Project page: https://jxyjxyw.github.io/RT2C",
    "code_in_text": []
   },
   {
@@ -1297,7 +1357,7 @@
    "cat": "cs.CV",
    "comment": "Technical Report; 31 pages, 15 figures, 12 tables; Project Page at https://garlicba.github.io/EponaX",
    "hf": {
-    "up": 106,
+    "up": 107,
     "repo": "https://github.com/GarlicBa/EponaX",
     "stars": 8,
     "proj": "https://garlicba.github.io/EponaX/"
@@ -1736,65 +1796,6 @@
    "abstract": "Forklifts play a critical role in warehousing and distribution, but existing automation systems remain limited in handling complex tasks that require sequential decision-making. Recently, vision--language--action (VLA) models have emerged as a promising approach for multi-step decision-making by dir",
    "cat": "cs.RO",
    "comment": "accepted SII2027",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33828",
-   "title": "Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid",
-   "date": "2026-11-25",
-   "authors": [
-    "Rikuto Hidaka",
-    "Tsung-Yuan Chen",
-    "Kento Kawaharazuka"
-   ],
-   "abstract": "Through pivot walking, humans can transport objects that are too heavy to lift. Previous humanoid studies have relied on planned sequences in which object manipulation and stepping are executed separately and the object is brought to rest between successive rotations. However, few studies have devel",
-   "cat": "cs.RO",
-   "comment": "Accepted to IEEE-RAS Humanoids 2026. 8 pages, 7 figures, 3 tables. Project page: https://uni963.github.io/pivot-walking/ Video: https://youtu.be/8lKDYrlzyZ4",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33816",
-   "title": "$\\widetilde{\\varepsilon}$: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?",
-   "date": "2026-11-25",
-   "authors": [
-    "Junmyeong Lee",
-    "Dongmin Shin",
-    "Wooseok Jeon",
-    "JunGyu Lee"
-   ],
-   "abstract": "Vision-language-action models (VLAs) have widely adopted diffusion-based action generation for continuous robot motions, enabling fine-grained control across diverse tasks. However, recent studies have shown that their performance is highly sensitive to initial noise, with resulting action errors th",
-   "cat": "cs.RO",
-   "comment": "Project page: https://june65.github.io/Epsilon-Tilde",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33810",
-   "title": "FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips",
-   "date": "2026-11-25",
-   "authors": [
-    "Zexi Zhao",
-    "Zizhen Liu",
-    "Jing Justin Ye",
-    "Huawei Li"
-   ],
-   "abstract": "Vision-language-action (VLA) models generate robot actions from visual observations and language instructions in real-world environments, making malicious model tampering a potential threat to physical safety. We study whether object-triggered backdoors can be implanted through a small, fixed set of",
-   "cat": "cs.CV",
-   "comment": "14 pages, including references and supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.33799",
-   "title": "Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models",
-   "date": "2026-11-25",
-   "authors": [
-    "Ziqiang Li",
-    "Shisheng Chen",
-    "Yunnan Wang",
-    "Wenyao Zhang"
-   ],
-   "abstract": "World action models (WAMs) support robot control through visual prediction, but dense future modeling repeatedly encodes static context already available in the current observation, while action-relevant changes are often spatially sparse. We study sparse dynamic representation learning, retaining t",
-   "cat": "cs.CV",
-   "comment": "",
    "code_in_text": []
   }
  ]
