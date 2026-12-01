@@ -938,5 +938,10 @@
   "title": "Closed-loop Vision-Language-Action (VLA) character agent for a 5-DOF articulated lamp robot, combining local VLM scene memory, gaze-driven engagement, and velocity-clamped PyBullet kinematics on CPU-only Ubuntu 24.04.",
   "arxiv": null,
   "repo": "gtfrans2re/lumen-vla"
+ },
+ {
+  "title": "[RoboKata] is a world action model for in-context imitation from a single video demonstration.",
+  "arxiv": null,
+  "repo": "gulucaptain/RoboKata"
  }
 ]

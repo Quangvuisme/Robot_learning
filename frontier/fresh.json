@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 05:03Z",
+ "generated": "2026-12-01 05:33Z",
  "papers": [
   {
    "id": "2611.40488",
@@ -132,6 +132,91 @@
    "abstract": "Learning from demonstration requires data that cover the visual and physical conditions a robot will encounter. Collecting this variation manually is labor-intensive, while augmentation must preserve consistency between observations and executable actions. We present WorldAug, a system that turns a ",
    "cat": "cs.RO",
    "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40248",
+   "title": "Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking",
+   "date": "2026-11-30",
+   "authors": [
+    "Jinkun Cao",
+    "Shibo Zhao",
+    "Adam Setapen",
+    "Guanya Shi"
+   ],
+   "abstract": "Whole-body motion trackers turn human motion into commands for humanoid robots, and have become a core tool for teleoperation and data collection. In this work, we present Holosoma-Tracker, an open, reproducible, and deployable whole-body tracker for the Unitree G1. Holosoma-Tracker is open, as it i",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40244",
+   "title": "QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation",
+   "date": "2026-11-30",
+   "authors": [
+    "Zhiming Xu",
+    "Xu Li",
+    "Yi Zou",
+    "Lei Zhao"
+   ],
+   "abstract": "Autonomous quadrupedal loco-manipulation systems remain underexplored. Extending humanoid vision-language-action (VLA) pipelines is not straightforward, as this composite embodiment has no direct kinematic counterpart from which motion references can be retargeted. This raises two open questions: ho",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40241",
+   "title": "Long-Term Composition of Human-Object Interactions",
+   "date": "2026-11-30",
+   "authors": [
+    "Dayoung Gong",
+    "Minsu Cho",
+    "Gül Varol"
+   ],
+   "abstract": "Real-world human activities unfold as sequences of temporally dependent human-object interactions (HOIs), yet existing methods address either atomic HOIs in isolation or text-driven motion composition without object or scene context. To bridge this gap, we introduce the task of long-term action comp",
+   "cat": "cs.CV",
+   "comment": "Accepted at NeurIPS 2026",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.40107",
+   "title": "Human Predictive Control of Welding Robot through Generative AI Enhanced Human-Robot Collaboration",
+   "date": "2026-11-29",
+   "authors": [
+    "Yue Cao",
+    "Ninshu Ma",
+    "Qiang Ye",
+    "YuMing Zhang"
+   ],
+   "abstract": "Human-robot collaboration (HRC) provides a transformative approach to robotize complex manufacturing processes like arc welding, which requires enabling adaptive human control of the robotic process first and then extracting human intelligence for autonomy. However, an effective HRC welding system m",
+   "cat": "cs.RO",
+   "comment": "18 pages, 11 figures, 1 table",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39991",
+   "title": "Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation",
+   "date": "2026-11-29",
+   "authors": [
+    "Rajmeet Singh",
+    "Bater Makhabel"
+   ],
+   "abstract": "This paper presents a hierarchical control framework for language-guided locomotion of a small-scale bipedal robot. We address three interrelated challenges on the MicroDuck platform, a 25 cm, 800 g, 14-DOF biped actuated by Dynamixel XL330 servos with 0.60 Nm stall torque: (1) training stable walki",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.39976",
+   "title": "HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours",
+   "date": "2026-11-29",
+   "authors": [
+    "Yucheng Wang",
+    "Zhizhong Su"
+   ],
+   "abstract": "HoloMotion-1 demonstrated zero-shot humanoid tracking with a 0.4B-parameter sparse MoE Transformer trained in about 9,200 GPU-hours. HoloMotion-1.5 retains this architecture for real-time control, running one shared generalist expert and just two of 1,024 residual experts per control step. Imagined ",
+   "cat": "cs.RO",
+   "comment": "18 pages, 5 figures, 6 tables. Technical report",
    "code_in_text": []
   },
   {
@@ -1543,9 +1628,9 @@
     "Xiancong Ren",
     "Chenhui Deng"
    ],
-   "abstract": "Collecting real-robot demonstrations across varied layouts and visual conditions is costly. Simulation can broaden this coverage, but discrepancies in geometry, contact dynamics, and appearance often hinder sim-to-real policy transfer.We introduce RoboExpand, an agentic Real2Sim2Real data engine tha",
+   "abstract": "Collecting real-robot demonstrations across varied layouts and visual conditions is costly. Simulation can broaden this coverage, but discrepancies in geometry, contact dynamics, and appearance often hinder sim-to-real policy transfer. We introduce RoboExpand, an agentic Real2Sim2Real data engine th",
    "cat": "cs.RO",
-   "comment": "",
+   "comment": "Project page: https://geomem-vla.github.io/",
    "code_in_text": []
   },
   {
@@ -1684,96 +1769,6 @@
    "abstract": "Teleoperation and AR interfaces make demonstrations easier to collect, but not necessarily easier for robots to learn from. This paper introduces DEMT, which evaluates successful demonstrations through robot deployment and converts into AR guidance for human training. In simulation, all demonstratio",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.36161",
-   "title": "RoboField: Unstructured Scene Generation and Task-Adaptive Simulation",
-   "date": "2026-11-26",
-   "authors": [
-    "Yujia Xie",
-    "Pengjun Niu",
-    "Yimo Wang",
-    "Yubo Zhao"
-   ],
-   "abstract": "Interactive unstructured scenes are essential for robotics, yet their generation and physical simulation remain particularly time-consuming. RoboField connects multimodal-model-guided scene planning, retrieval and on-demand generation of missing assets, and procedural synthesis to task-adaptive simu",
-   "cat": "cs.RO",
-   "comment": "26 pages and 18 figures, including supplementary material. Project page: http://www.liukepku.com/robofield/index.html",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.36143",
-   "title": "Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs",
-   "date": "2026-11-26",
-   "authors": [
-    "Simon Won-Jin Kim",
-    "Hyung-Soon Park"
-   ],
-   "abstract": "Vision-language-action (VLA) models rely on cameras, so they need another sensing modality when the camera images carry no useful information. For example, a camera-only VLA cannot locate an object in complete darkness. In-hand time-of-flight (ToF) proximity sensors, which measure distance by timing",
-   "cat": "cs.RO",
-   "comment": "13 pages, 8 figures, 4 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.36064",
-   "title": "TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics",
-   "date": "2026-11-26",
-   "authors": [
-    "Haibo Hu",
-    "Weilan Wang",
-    "Qiao Li",
-    "Nan Guan"
-   ],
-   "abstract": "Low-latency inference is essential for deploying autoregressive vision-language-action (VLA) models in robotic manipulation. However, existing acceleration methods often reduce computation without fully addressing the serial dependencies of action generation. We introduce TrailBlazer-R, an approxima",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.36009",
-   "title": "Speculative Action Generation for World Action Models",
-   "date": "2026-11-26",
-   "authors": [
-    "Lingkun Xiu",
-    "Xiaobo Wang",
-    "Bingwen Wei",
-    "Ruoyu Zhao"
-   ],
-   "abstract": "World Action Models (WAMs) have shown strong capabilities in robotic manipulation by jointly predicting actions and future visual observations. However, iterative denoising incurs high inference latency, hindering continuous robot control in real time. Although recent methods have reduced the cost o",
-   "cat": "cs.RO",
-   "comment": "21 pages, 4 figures. Project page: https://sag-wam.github.io/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.35981",
-   "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
-   "date": "2026-11-26",
-   "authors": [
-    "Yuchen Sun",
-    "Haoyu Wang",
-    "Hang Zhang",
-    "Qihang Yan"
-   ],
-   "abstract": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context c",
-   "cat": "cs.RO",
-   "comment": "Code: https://github.com/embodied-manipulation/stage-robotics",
-   "code_in_text": [
-    "https://github.com/embodied-manipulation/stage-robotics"
-   ]
-  },
-  {
-   "id": "2611.35954",
-   "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
-   "date": "2026-11-26",
-   "authors": [
-    "Zhenyu Wei",
-    "Haoyang Luo",
-    "Chixuan Zhang",
-    "Guo Chen"
-   ],
-   "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal ",
-   "cat": "cs.CV",
-   "comment": "Accepted at NeurIPS 2026. 17 pages, 8 figures, 5 tables",
    "code_in_text": []
   }
  ]

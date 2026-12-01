@@ -676,8 +676,21 @@
   "title": "Z-sight: Unifying Vision-Language-Action and Latent World Modeling",
   "arxiv": "2611.24940",
   "repo": "amani-td/World-models",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": true,
+  "title_in_readme": true,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": true,
+  "coming_soon": false,
+  "usage": false,
+  "weights": true,
+  "len": 79131,
+  "evidence": [
+   "unofficial: ... a repository that is not online yet. Repositories marked *(unofficial)* are by other people and cite the paper in their README; t..."
+  ],
+  "head": " World Models: JEPA paper collection This is a collection of JEPA papers and the latent world models built on them, together with closely related non-JEPA world models. Each entry links to the paper, to its published ver",
+  "tier": "S",
+  "why": "unofficial, no usage"
  },
  {
   "title": "Z-sight: Unifying Vision-Language-Action and Latent World Modeling",
@@ -1537,9 +1550,9 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 24138,
+  "len": 24368,
   "evidence": [],
-  "head": " ResearchWorkbench \u00b7 \u6295\u7814\u7b14\u8bb0\u672c\uff08Leuchtturm1917 Edition\uff09 \u66f4\u65b0\u65e5\u671f\uff1a2026-12-01 \u00b7 8 \u4e2a\u6838\u5fc3\u8d5b\u9053\u56fe\u8c31 \u00b7 764 \u4e2a\u4e00\u624b\u4fe1\u6e90\u4e3b\u4f53 \u00b7 342 \u7bc7\u5355\u7bc7\u5bfc\u8bfb \u00b7 5 \u4efd\u4e13\u9898\u6df1\u6316 01 \u00b7 \u5f53\u524d\u7814\u7a76\u91cd\u70b9\uff08Focus\uff09 1. \u5177\u8eab\u667a\u80fd\uff1a\u5168\u8eab\u8fd0\u63a7\u8d8b\u4e8e\u6536\u655b\uff0c\u80dc\u8d1f\u624b\u79fb\u81f3\u7aef\u4fa7\u64cd\u4f5c\u4e0e\u771f\u673a\u89e6\u89c9\uff1b\u5343\u4e07\u5c0f\u65f6\u91cd\u5728\u4fe1\u606f\u5bc6\u5ea6\u4e0e I/O\uff0c\u771f\u673a\u89e6\u89c9\u8865\u9f50\u89c6\u9891\u7f3a\u53e3 2. AI\u5e94\u7528\u4e0e\u5f00\u53d1\u5de5\u5177\uff1a\u751f\u6210\u8fb9\u9645\u6210\u672c\u5f52\u96f6\uff0c\u74f6\u9888\u79fb\u81f3\u957f",
+  "head": " ResearchWorkbench \u00b7 \u6295\u7814\u7b14\u8bb0\u672c\uff08Leuchtturm1917 Edition\uff09 \u66f4\u65b0\u65e5\u671f\uff1a2026-12-01 \u00b7 8 \u4e2a\u6838\u5fc3\u8d5b\u9053\u56fe\u8c31 \u00b7 764 \u4e2a\u4e00\u624b\u4fe1\u6e90\u4e3b\u4f53 \u00b7 342 \u7bc7\u5355\u7bc7\u5bfc\u8bfb \u00b7 6 \u4efd\u4e13\u9898\u6df1\u6316 01 \u00b7 \u5f53\u524d\u7814\u7a76\u91cd\u70b9\uff08Focus\uff09 1. \u5177\u8eab\u667a\u80fd\uff1a\u5168\u8eab\u8fd0\u63a7\u8d8b\u4e8e\u6536\u655b\uff0c\u80dc\u8d1f\u624b\u79fb\u81f3\u7aef\u4fa7\u64cd\u4f5c\u4e0e\u771f\u673a\u89e6\u89c9\uff1b\u5343\u4e07\u5c0f\u65f6\u91cd\u5728\u4fe1\u606f\u5bc6\u5ea6\u4e0e I/O\uff0c\u771f\u673a\u89e6\u89c9\u8865\u9f50\u89c6\u9891\u7f3a\u53e3 2. AI\u5e94\u7528\u4e0e\u5f00\u53d1\u5de5\u5177\uff1a\u751f\u6210\u8fb9\u9645\u6210\u672c\u5f52\u96f6\uff0c\u74f6\u9888\u79fb\u81f3\u957f",
   "tier": "L",
   "why": "list/site repo"
  },
@@ -2044,8 +2057,19 @@
   "title": "Fixing the Twin, Not the Detector: Sim-to-Real Roadside LiDAR Detection from Digital-Twin Data",
   "arxiv": "2611.26035",
   "repo": "dipper13579/urbantwin-sim2real-lidar",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": true,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 14866,
+  "evidence": [],
+  "head": " UrbanTwin Sim2Real: final LUMPI and V2X submissions Team: dipper13579 Code and challenge entry: KuanLin Chen \u2014 Department of Industrial and Systems Engineering, Chung Yuan Christian University (\u4e2d\u539f\u5927\u5b78\u5de5\u696d\u8207\u7cfb\u7d71\u5de5\u7a0b\u5b78\u7cfb). Challenge",
+  "tier": "B",
+  "why": "paper cited + runnable usage, no explicit 'official' claim"
  },
  {
   "title": "ActMem: From Latent Memory Reasoning to Grounded Robotic Action",
@@ -4948,5 +4972,23 @@
   "head": " Lumen-VLA: Live Character Robot Agent A closed-loop Vision-Language-Action (VLA) character system built around the 5-DOF articulated lamp robot (dummy_lamp_5dof.urdf). Engineered to run locally on a CPU-only Ubuntu 24.0",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "[RoboKata] is a world action model for in-context imitation from a single video demonstration.",
+  "arxiv": null,
+  "repo": "gulucaptain/RoboKata",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 6700,
+  "evidence": [],
+  "head": " Watching the Demo, or Ignoring It?Demonstration-Faithful In-Context Imitation for World Action Models Haoyu Zhao1, Shanrui Xie1, Xingyao Lin2, Pin Tang3, Xudong Wang1, Guibin Zhang1, Yeying Jin1,4, Ziyi Ye2, Shuicheng Y",
+  "tier": "X",
+  "why": "README does not mention the paper"
  }
 ]
