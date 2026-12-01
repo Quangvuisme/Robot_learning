@@ -4945,7 +4945,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 20253,
+  "len": 21041,
   "evidence": [],
   "head": " &nbsp;Less Fusion, Same Action Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He, Jinglin Cao, Lingjun Mao, Wenpeng Xu, Fan Feng, Biwei Hu",
   "tier": "B",
@@ -5254,5 +5254,12 @@
   "head": " FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models AAAI 2027 Wei Li1, Peijin Jia1, Yuan Ma1\u2021, Xuefeng Jiang2, Titong Jiang3, Sheng Sun2, Yujian Li1, Xin Wen1, Han Hong1, Zhikang Liu",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "Humanoid-Safety",
+  "arxiv": null,
+  "repo": "ShrishChou/Humanoid-Safety",
+  "tier": "X",
+  "why": "no README or private"
  }
 ]

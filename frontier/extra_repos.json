@@ -1013,5 +1013,10 @@
   "title": "[AAAI 2027] FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models",
   "arxiv": null,
   "repo": "may210297/FoMoVLA"
+ },
+ {
+  "title": "Humanoid-Safety",
+  "arxiv": null,
+  "repo": "ShrishChou/Humanoid-Safety"
  }
 ]
