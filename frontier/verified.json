@@ -3077,8 +3077,19 @@
   "title": "3D-printed original humanoid robot & VLA research plan (target: Jan 2028)",
   "arxiv": null,
   "repo": "mutomasa/kawasemi-humanoid",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 1303,
+  "evidence": [],
+  "head": " Kawasemi Humanoid Berkeley Humanoid Lite\u3092\u6280\u8853\u7684\u306a\u53c2\u8003\u306b\u3057\u305f\u30013D\u30d7\u30ea\u30f3\u30c8\u88fd\u306e\u30aa\u30ea\u30b8\u30ca\u30eb\u30d2\u30e5\u30fc\u30de\u30ce\u30a4\u30c9\u3068\u3001VLA\u7814\u7a76\u306e\u958b\u767a\u8a08\u753b\u3067\u3059\u3002 \u5b8c\u6210\u76ee\u6a19\uff1a2028\u5e741\u6708 Kawasemi Humanoid \u30b3\u30f3\u30bb\u30d7\u30c8\u30a4\u30e1\u30fc\u30b8(docs/images/kawasemi-concept.svg) \u30c7\u30b6\u30a4\u30f3\u30b3\u30f3\u30bb\u30d7\u30c8\uff1a\u30ab\u30ef\u30bb\u30df \u540d\u524d\u306e\u3068\u304a\u308a\u3001\u30ab\u30ef\u30bb\u30df\uff08\u7fe1\u7fe0\uff09\u306e\u59ff\u3068\u8272\u3092\u30e2\u30c1\u30fc\u30d5\u306b\u3057\u307e\u3059\u3002 \u90e8\u4f4d \u30ab\u30ef\u30bb\u30df\u306e\u30e2\u30c1\u30fc\u30d5",
   "tier": "X",
-  "why": "no README or private"
+  "why": "README does not mention the paper"
  },
  {
   "title": "HumanoidRobot",
@@ -4144,8 +4155,19 @@
   "title": "Legged locomotion reproduction",
   "arxiv": null,
   "repo": "Yufeng1216/Microduck",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 8307,
+  "evidence": [],
+  "head": " English \u00b7 \u7b80\u4f53\u4e2d\u6587(README.zh-CN.md) mjlab MuJoCo Python PyTorch WSL2 GPU What is this project: motion tracking on Microduck (Pollen Robotics' bipedal duck robot, 800 g, 25 cm tall). We give it a reference motion (walking fo",
   "tier": "X",
-  "why": "no README or private"
+  "why": "README does not mention the paper"
  },
  {
   "title": "world-model-action-",
@@ -4689,8 +4711,19 @@
   "title": "Code and records for 'Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks'",
   "arxiv": null,
   "repo": "Dabao-Team/act-on-the-low-frequencies",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 20767,
+  "evidence": [],
+  "head": " Act on the Low Frequencies:Prefix Execution of Vision-Language-Action Chunks Ziming Wang1&ensp; Jingmin Zhu2&ensp; Chutian Wang3&ensp; Wenhao Zhang4&ensp; Xiuyu Li5 1The Hong Kong University of Science and Technology&em",
   "tier": "X",
-  "why": "no README or private"
+  "why": "README does not mention the paper"
  },
  {
   "title": "Swerve reduces action-response latency in interactive video world models by letting new camera commands take effect mid-chunk. It is training-free and plug-and-play, with tested support for minWM and HY-WorldPlay.",
@@ -4984,6 +5017,24 @@
   "len": 44,
   "evidence": [],
   "head": " \u4eba\u5f62\u6a5f\u5668\u4eba\u53f0\u80a1\u5f37\u5f31 2026-12-01 \u6536\u76e4\u6574\u7406\u3002\u50c5\u4f9b\u7814\u7a76\u53c3\u8003\uff0c\u4e0d\u662f\u6295\u8cc7\u5efa\u8b70\u3002 ",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "Frequency-prefix execution (FPE) of vision-language-action chunks and the PairGap certificate. Code and recorded outcomes for arXiv:2611.41170.",
+  "arxiv": null,
+  "repo": "ZenAlexa/act-on-the-low-frequencies",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 20767,
+  "evidence": [],
+  "head": " Act on the Low Frequencies:Prefix Execution of Vision-Language-Action Chunks Ziming Wang1&ensp; Jingmin Zhu2&ensp; Chutian Wang3&ensp; Wenhao Zhang4&ensp; Xiuyu Li5 1The Hong Kong University of Science and Technology&em",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
  }

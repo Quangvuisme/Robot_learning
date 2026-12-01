@@ -1,134 +1,62 @@
 {
  "papers": [
   {
-   "id": "2611.41455",
-   "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+   "id": "2611.41908",
+   "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
    "date": "2026-11-30",
    "authors": [
-    "Yikai Zheng",
-    "Fu Chen",
-    "Xin Ding",
-    "Kejun Gao"
+    "Xueyi Liu",
+    "Haozhe Cui",
+    "Xizhe Feng",
+    "He Wang"
    ],
-   "abstract": "Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection. We propose Zetta-RSR, which bootstraps multiple rounds of autonomous data collection and training through Real--Sim--Real from a small set of human demonstrations. In simulation, the a",
+   "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio",
    "cat": "cs.RO",
-   "comment": "",
+   "comment": "Project website: https://robopser.pages.dev/",
    "code_in_text": []
   },
   {
-   "id": "2611.41406",
-   "title": "Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs",
+   "id": "2611.41803",
+   "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
    "date": "2026-11-30",
    "authors": [
-    "Tianze Chang",
-    "Ziqing Yang",
-    "Mingjie Li",
-    "Yang Zhang"
+    "Hang Ye",
+    "Yuan Xu",
+    "Baiting Zhan",
+    "Jinlu Zhang"
    ],
-   "abstract": "Large models now control robots, either as vision-language-action models (VLAs) or as vision-language model (VLM) agents that call motion tools. A harmless instruction can still cause harm when the scene is dangerous, such as closing a microwave while a cat sits in the door's path. We present LBJ-Be",
-   "cat": "cs.RO",
-   "comment": "18 pages, 5 figures, 13 tables",
+   "abstract": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the correct moving link and ",
+   "cat": "cs.CV",
+   "comment": "23 pages, 14 figures. Project page: https://alvinyh.github.io/Art2Sim/",
    "code_in_text": []
   },
   {
-   "id": "2611.41351",
-   "title": "Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models",
+   "id": "2611.41771",
+   "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
    "date": "2026-11-30",
    "authors": [
-    "Junming Zhao",
-    "Shi Sheng",
-    "Jiacheng You",
-    "Chenxi Li"
+    "Matthias Heyrman",
+    "Marco Hutter"
    ],
-   "abstract": "World-Action Models (WAMs) rely on visual latent spaces for both policy perception and future prediction. Yet most prevailing WAMs inherit frozen latents from pixel VAEs or general vision encoders, which are optimized independently of action. In this paper, we explore a direct alternative: jointly l",
+   "abstract": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforceme",
    "cat": "cs.RO",
-   "comment": "51 pages, 21 figures, including references and appendices. Project page: http://e2ewam.github.io",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41337",
-   "title": "HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation",
-   "date": "2026-11-30",
-   "authors": [
-    "Jiajun Fu",
-    "Shuanghao Bai",
-    "Youyi Kou",
-    "Changjing He"
-   ],
-   "abstract": "Recent advances in vision-language-action models and whole-body control have rapidly expanded the capabilities of humanoid loco-manipulation, enabling generalist policies to perform increasingly diverse tasks with a single model. However, existing benchmarks often focus on individual tasks or small ",
-   "cat": "cs.RO",
-   "comment": "Technical report. Project page: https://symbiosis-robotics.github.io/HUMANO/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41252",
-   "title": "ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing",
-   "date": "2026-11-30",
-   "authors": [
-    "Xiaowen Chang",
-    "Haoming Xu",
-    "Yiqi Deng",
-    "Yaqing Xu"
-   ],
-   "abstract": "Reinforcement learning (RL) inside learned world models (WMs) can post-train vision-language-action (VLA) policies with less physical interaction. However, WM-only training can exploit visual and dynamics prediction errors, degrading transfer to simulators and physical robots. Hybrid training with e",
-   "cat": "cs.RO",
-   "comment": "Project page: https://zhachang2.github.io/ReCal-VLA-page/ ; Code: https://github.com/zhaChang2/ReCal-VLA",
+   "comment": "8 pages, 5 figures, 7 tables, Project page: https://github.com/leggedrobotics/terrain-grounded-imagination",
    "code_in_text": [
-    "https://github.com/zhaChang2/ReCal-VLA"
+    "https://github.com/leggedrobotics/terrain-grounded-imagination"
    ]
   },
   {
-   "id": "2611.41246",
-   "title": "Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies",
+   "id": "2611.41730",
+   "title": "Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections",
    "date": "2026-11-30",
    "authors": [
-    "Mehmet Turan Yard\u0131mc\u0131"
+    "Jae Hun Hwang",
+    "Yechan Seo",
+    "Hong-In Won"
    ],
-   "abstract": "Some tasks cannot be solved from the current camera image: a robot that boils an egg has to know how long the egg has been in the water. A vision-language-action (VLA) policy has a vision-language model (VLM) and an action head that outputs the actions. The VLM can keep such history as text, and a w",
+   "abstract": "Changing a robot's gripper can reduce manipulation success even when the task stays the same. We tested public checkpoints from five vision-language-action (VLA) policies in LIBERO simulation. Swapping the gripper's appearance and its physics separately revealed which change caused the larger loss f",
    "cat": "cs.RO",
-   "comment": "6 pages, 1 figure",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41235",
-   "title": "Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies",
-   "date": "2026-11-30",
-   "authors": [
-    "Mehmet Turan Yard\u0131mc\u0131"
-   ],
-   "abstract": "A robot may work in the same environment for years and will meet tasks that its pretraining never covered. Online reinforcement learning (RL) can teach such tasks from the robot's own experience. The usual way to explore injects noise into the sampling of the actions. This noise only varies what the",
-   "cat": "cs.RO",
-   "comment": "6 pages, 1 figure",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41225",
-   "title": "SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs",
-   "date": "2026-11-30",
-   "authors": [
-    "Farida Mohsen",
-    "Thowayba Elkaffash",
-    "Hasan Kurban",
-    "Mohamed Mabrok"
-   ],
-   "abstract": "Action-chunked vision-language-action (VLA) policies amortise high inference costs by executing predicted trajectory chunks open-loop. On resource-constrained, low-cost manipulators, this open-loop execution renders the robot highly vulnerable to joint friction, tracking lag, and actuator command at",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41170",
-   "title": "Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks",
-   "date": "2026-11-30",
-   "authors": [
-    "Ziming Wang",
-    "Jingmin Zhu",
-    "Chutian Wang",
-    "Wenhao Zhang"
-   ],
-   "abstract": "Vision-language-action (VLA) policies control a robot by predicting short sequences of future actions, called action chunks. When the policy runs on a remote server, every chunk travels to the robot as a message. Existing ways to shorten this message compress the chunk so that it can be reconstructe",
-   "cat": "cs.RO",
-   "comment": "34 pages, 12 figures, 15 tables",
+   "comment": "9 pages. Supplementary material and correction-experiment data and code are included as ancillary files",
    "code_in_text": []
   }
  ],

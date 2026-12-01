@@ -948,5 +948,10 @@
   "title": "\u4eba\u5f62\u6a5f\u5668\u4eba\u53f0\u80a1\u5f37\u5f31",
   "arxiv": null,
   "repo": "nikeru8/humanoid-tw"
+ },
+ {
+  "title": "Frequency-prefix execution (FPE) of vision-language-action chunks and the PairGap certificate. Code and recorded outcomes for arXiv:2611.41170.",
+  "arxiv": null,
+  "repo": "ZenAlexa/act-on-the-low-frequencies"
  }
 ]

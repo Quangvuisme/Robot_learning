@@ -1,6 +1,80 @@
 {
- "generated": "2026-12-01 07:33Z",
+ "generated": "2026-12-01 08:03Z",
  "papers": [
+  {
+   "id": "2611.41908",
+   "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+   "date": "2026-11-30",
+   "authors": [
+    "Xueyi Liu",
+    "Haozhe Cui",
+    "Xizhe Feng",
+    "He Wang"
+   ],
+   "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio",
+   "cat": "cs.RO",
+   "comment": "Project website: https://robopser.pages.dev/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41803",
+   "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+   "date": "2026-11-30",
+   "authors": [
+    "Hang Ye",
+    "Yuan Xu",
+    "Baiting Zhan",
+    "Jinlu Zhang"
+   ],
+   "abstract": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the correct moving link and ",
+   "cat": "cs.CV",
+   "comment": "23 pages, 14 figures. Project page: https://alvinyh.github.io/Art2Sim/",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41794",
+   "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+   "date": "2026-11-30",
+   "authors": [
+    "Tzu-Yuan Huang",
+    "Yi Yue",
+    "Dai-Jie Wu",
+    "Stefan Sosnowski"
+   ],
+   "abstract": "Generative models have emerged as a powerful paradigm for data-driven robotic planning. Existing flow-matching planners typically rely on multi-step sampling and lack principled mechanisms for enforcing safety constraints at test time. Bridging these limitations is essential for real-world deploymen",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.41771",
+   "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+   "date": "2026-11-30",
+   "authors": [
+    "Matthias Heyrman",
+    "Marco Hutter"
+   ],
+   "abstract": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforceme",
+   "cat": "cs.RO",
+   "comment": "8 pages, 5 figures, 7 tables, Project page: https://github.com/leggedrobotics/terrain-grounded-imagination",
+   "code_in_text": [
+    "https://github.com/leggedrobotics/terrain-grounded-imagination"
+   ]
+  },
+  {
+   "id": "2611.41730",
+   "title": "Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections",
+   "date": "2026-11-30",
+   "authors": [
+    "Jae Hun Hwang",
+    "Yechan Seo",
+    "Hong-In Won"
+   ],
+   "abstract": "Changing a robot's gripper can reduce manipulation success even when the task stays the same. We tested public checkpoints from five vision-language-action (VLA) policies in LIBERO simulation. Swapping the gripper's appearance and its physics separately revealed which change caused the larger loss f",
+   "cat": "cs.RO",
+   "comment": "9 pages. Supplementary material and correction-experiment data and code are included as ancillary files",
+   "code_in_text": []
+  },
   {
    "id": "2611.41707",
    "title": "Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity",
@@ -1685,80 +1759,6 @@
    "abstract": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains ",
    "cat": "cs.RO",
    "comment": "Project page: https://colin-de.github.io/Metric-VLA/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37799",
-   "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
-   "date": "2026-11-27",
-   "authors": [
-    "Haihong Hao",
-    "Hui Zhu",
-    "Tingda Zhuang",
-    "Wenwen Luo"
-   ],
-   "abstract": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling",
-   "cat": "cs.RO",
-   "comment": "21 pages, 12 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37735",
-   "title": "Reinforcement Learning for VLAs Requires Updating Only a Single Layer",
-   "date": "2026-11-27",
-   "authors": [
-    "Yueru Jia",
-    "Perry Dong",
-    "Dorsa Sadigh",
-    "Chelsea Finn"
-   ],
-   "abstract": "Online reinforcement learning (RL) has shown promise for improving vision-language-action (VLA) models and unlocking new manipulation capabilities. While selective VLA fine-tuning has been studied under supervised learning, the trainable capacity required during online RL remains less understood. Un",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37700",
-   "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
-   "date": "2026-11-27",
-   "authors": [
-    "Haifeng Zhang",
-    "Yuchen Wang",
-    "Yuchen Bian",
-    "Ningze Qi"
-   ],
-   "abstract": "Embodied AI is moving toward long-horizon loco-manipulation and large-scale pretraining, yet such data are costly to collect on real robots, which calls for generating whole-home scenes and trajectories automatically in simulation. We present RoboHome, a whole-home simulation scene and data generati",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37687",
-   "title": "SCF-NIO: Temporal Neural Inertial Odometry in a Shared Canonical Frame",
-   "date": "2026-11-27",
-   "authors": [
-    "Qizhi Guo",
-    "Defu Lin",
-    "Shaoming He"
-   ],
-   "abstract": "Inertial measurement units (IMUs) offer low cost motion tracking, yet pure inertial integration suffers from rapid trajectory drift. Neural inertial odometry reduces this drift with learned displacement priors. However, inconsistent motion representations can limit temporal displacement estimation, ",
-   "cat": "cs.RO",
-   "comment": "7 pages, 8 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.37674",
-   "title": "M-WAM: Motion-Centric World Action Model",
-   "date": "2026-11-27",
-   "authors": [
-    "Guangyang Wu",
-    "Dingyi Zhao",
-    "Xiaohong Liu",
-    "Xiufeng Song"
-   ],
-   "abstract": "World-action models learn robot control alongside future prediction, but their predictive objectives commonly emphasize visual appearance. We investigate dense 3D scene motion as a supervision target for action learning. We introduce M-WAM, which predicts pixel-aligned 3D point trajectories organize",
-   "cat": "cs.RO",
-   "comment": "",
    "code_in_text": []
   }
  ]
