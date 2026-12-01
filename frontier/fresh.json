@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 03:03Z",
+ "generated": "2026-12-01 03:34Z",
  "papers": [
   {
    "id": "2611.39251",
@@ -102,6 +102,140 @@
    "abstract": "Video recorded on farms, in factories and in laboratories has value beyond the study it was made for: labelled, it trains behaviour and event detectors; unlabelled, it can pre-train video encoders and world models for its domain. The same footage shows staff and visitors, and it cannot be released u",
    "cat": "cs.CV",
    "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38824",
+   "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+   "date": "2026-11-28",
+   "authors": [
+    "Jack Yu",
+    "Jiangtao Hu",
+    " Jamie",
+    "Leo Fung"
+   ],
+   "abstract": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separately encoded speech limits joint speech-motion context modeling, while training only on reference mo",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38817",
+   "title": "Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation",
+   "date": "2026-11-28",
+   "authors": [
+    "Abhishek Seetharamu",
+    "Badrikanath Praharaj",
+    "Sreeram M."
+   ],
+   "abstract": "Underground and subway tunnels are among the hardest settings for autonomous navigation: they are Global Navigation Satellite System (GNSS) denied because no satellite signal penetrates the surrounding rock, and geometrically degenerate - long, featureless, near-uniform cross-sections offer almost n",
+   "cat": "cs.RO",
+   "comment": "3 pages, 4 figures. Oral presentation at the Workshop on Planning and Control with Imperfect Sensors and Perception, Robotics: Science and Systems (RSS) 2026",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38808",
+   "title": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
+   "date": "2026-11-28",
+   "authors": [
+    "Sahar Salimpour",
+    "Murtaza Hazara"
+   ],
+   "abstract": "Vision-language-action (VLA) models are emerging as robot foundation policies, yet their generalization beyond manipulation remains insufficiently understood. Mobile robot navigation provides a complementary test because policies must map visual observations, proprioceptive state, and language instr",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38804",
+   "title": "ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions",
+   "date": "2026-11-28",
+   "authors": [
+    "Qiuyi Gu",
+    "Zhipeng Hu",
+    "Jinyang Xiao",
+    "Feng Gao"
+   ],
+   "abstract": "Post-training of robot foundation models increasingly relies on mixed-quality interaction data, which interleaves autonomous rollouts, failure-prone behaviors, and manual recoveries within single trajectories. Exploiting such data requires fine-grained credit assignment, yet accurately evaluating re",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38725",
+   "title": "Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning",
+   "date": "2026-11-28",
+   "authors": [
+    "Li-Jun Zhao",
+    "Haowen Xiao",
+    "Haoqian Wang",
+    "Bairan Zhang"
+   ],
+   "abstract": "Continual learning of vision-language-action (VLA) models aims to preserve previously learned behaviors while acquiring new manipulation tasks, requiring a careful balance between stability and plasticity. However, conventional preservation strategies from continual learning, including experience re",
+   "cat": "cs.CV",
+   "comment": "17 pages",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38699",
+   "title": "DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models",
+   "date": "2026-11-28",
+   "authors": [
+    "Xinyi Chen",
+    "Bin Wang",
+    "Zhongxi Chen",
+    "Haotian Liang"
+   ],
+   "abstract": "World models for dexterous manipulation promise to support planning and policy learning by predicting the consequences of robot actions. Their utility depends on faithfully capturing fine-grained finger motions and hand-object interactions, where small control differences can change manipulation out",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38696",
+   "title": "PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation",
+   "date": "2026-11-28",
+   "authors": [
+    "Hengxing Cai",
+    "Jinhan Dong",
+    "Changhao Nai",
+    "Yijie Rao"
+   ],
+   "abstract": "Unmanned Aerial Vehicle (UAV) Vision-and-Language Navigation (VLN) requires agents to autonomously complete navigation tasks in environments following natural language instructions. Existing methods generate action sequences directly from current observations and instructions, lacking modeling of ac",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38676",
+   "title": "Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation",
+   "date": "2026-11-28",
+   "authors": [
+    "Kohsuke Ide",
+    "Hiroki Nishizawa",
+    "Ryousuke Yamada",
+    "Yue Qiu"
+   ],
+   "abstract": "Success rates on standard manipulation benchmarks are the primary evidence for comparing vision-language-action (VLA) models. But a success rate is not a model property: it is measured under conditions fixed by the benchmark or by the configuration distributed with the model. We show that three of t",
+   "cat": "cs.RO",
+   "comment": "36 pages, 9 figures, 30 tables. Code: https://github.com/KohsukeIde/success-rates-are-not-model-properties",
+   "code_in_text": [
+    "https://github.com/KohsukeIde/success-rates-are-not-model-properties"
+   ]
+  },
+  {
+   "id": "2611.38651",
+   "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+   "date": "2026-11-28",
+   "authors": [
+    " Jamie",
+    "Leo Fung",
+    "Jack Yu",
+    "Zhao Wang"
+   ],
+   "abstract": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution. Recent post-hoc fine-tuning with simulation-based tracking feedback treats recov",
+   "cat": "cs.RO",
+   "comment": "Submitted to CVPR2027",
    "code_in_text": []
   },
   {
@@ -1660,140 +1794,6 @@
    "abstract": "Effective robotic manipulation calls for multimodal memory and rapid adaptation to shifts in contact dynamics. However, many existing policies, which retain either visual or wrench history, may miss key cues from the other modality. Moreover, even with wrench memory, fixed policies can struggle when",
    "cat": "cs.RO",
    "comment": "16 pages, 11 figures, 8 tables, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34538",
-   "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
-   "date": "2026-11-25",
-   "authors": [
-    "Yanran Jiang",
-    "Cécile Paris",
-    "Dana Kulić",
-    "Leimin Tian"
-   ],
-   "abstract": "Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied. We introduce the Dynamic Task Update Benchmark (DTU-Bench), evaluating 40 task revisions across seven upda",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34519",
-   "title": "AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing",
-   "date": "2026-11-25",
-   "authors": [
-    "Shuai Yuan",
-    "Yuwei Gui",
-    "Mingshuang Luo",
-    "Zhuo Li"
-   ],
-   "abstract": "Humanoid motion generation must accommodate evolving task requirements, where localized adjustments should satisfy new geometric constraints without disrupting desired motion details. However, language-based control lacks geometric precision, while joint-level constraints require explicit spatial ta",
-   "cat": "cs.RO",
-   "comment": "Project Page: https://syuan8889.github.io/AGLR-project/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34449",
-   "title": "HoloBrain-0.5 Technical Report",
-   "date": "2026-11-25",
-   "authors": [
-    "Xuewu Lin",
-    "Jiahao Wang",
-    "Jiawei Li",
-    "Mengdi Li"
-   ],
-   "abstract": "We present HoloBrain-0.5, a family of vision-language-action (VLA) models for manipulation across robot embodiments. The policies plan in a shared action space using robot state, kinematic structure, and calibrated camera observations. We standardize joint axes, coordinate frames, and tool-center po",
-   "cat": "cs.RO",
-   "comment": "Technical report. 23 pages, 13 figures, 9 tables. Project page: https://horizonrobotics.github.io/robot_lab/holobrain_0_5/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34422",
-   "title": "Can Visual World Models See Force?",
-   "date": "2026-11-25",
-   "authors": [
-    "Felix Tristram",
-    "Benjamin D. Killeen",
-    "Nassir Navab"
-   ],
-   "abstract": "World models and vision-language-action policy models are increasingly proposed as foundations for robot manipulation. They predict how scenes evolve and which actions to take, yet successful manipulation depends not solely on following observable trajectories but also on the hidden variable of inte",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34360",
-   "title": "One Patch, Many Policies: Object-Associated Physical Patch Attacks on Robotic Manipulation",
-   "date": "2026-11-25",
-   "authors": [
-    "Yiqian Liu",
-    "Yuqi Lin",
-    "Hui Lu",
-    "Jiaming He"
-   ],
-   "abstract": "Vision-Language-Action (VLA) and World Action Models (WAMs) are vulnerable to adversarial visual interference, motivating the study of universal and transferable physical patch attacks. We propose Object-Associated Patch Attack (OAPA), a universal and transferable physical patch framework that enabl",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34352",
-   "title": "Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion",
-   "date": "2026-11-25",
-   "authors": [
-    "Zezhi Liu",
-    "Jingwen Sun",
-    "Hongjin Chen",
-    "Shaojie Ren"
-   ],
-   "abstract": "Robotic tasks combine object relations, logical dependencies, and temporal requirements, which robot planning and industrial control commonly specify in temporal logic (TL). We introduce TL-VLA, a vision--language--action framework that replaces natural-language task instructions with temporal logic",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34287",
-   "title": "DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training",
-   "date": "2026-11-25",
-   "authors": [
-    "Sergei Kurchev",
-    "Iaroslav Kolomiets",
-    "Filipp Maksimov",
-    "Elizaveta Semenyakina"
-   ],
-   "abstract": "We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training. The corpus contains 32,340 frames with synchronized RGB and actions across eight object categories, represented as LeRobot v2.1 episodes with H.264 video, ",
-   "cat": "cs.RO",
-   "comment": "5 pages, 2 figures, 1 table. Dataset available at https://huggingface.co/datasets/mws-physical-ai/dataforgevla-340",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34280",
-   "title": "Escapingthe instruction blackhole of vision-language-action policies via optimal-transport wormholes",
-   "date": "2026-11-25",
-   "authors": [
-    "Xuetao Li",
-    "Chen Liu",
-    "Jing Wu",
-    "Sheng Liu"
-   ],
-   "abstract": "Vision-language-action (VLA) policies are trained to follow a fixed instruction, yet people change their minds while the robot acts. We identify the instruction black hole: once a VLA policy commits to a task, new instructions are absorbed and the robot completes the old task or freezes. We quantify",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.34257",
-   "title": "CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion",
-   "date": "2026-11-25",
-   "authors": [
-    "Haoming Gu",
-    "Yunpeng Qing",
-    "Zhi Hou",
-    "Weinan Zhang"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models benefit from large, diverse datasets for robotic manipulation, yet collecting robot demonstrations remains costly. Recent work has explored egocentric videos as a source of supervision, primarily drawing on demonstrations of human-object interaction. We show that ",
-   "cat": "cs.RO",
-   "comment": "",
    "code_in_text": []
   }
  ]

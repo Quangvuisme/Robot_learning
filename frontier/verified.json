@@ -2378,7 +2378,7 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 2786,
+  "len": 2774,
   "evidence": [],
   "head": " FluentAct project page A static, responsive academic project page for FluentAct. - Website: https://shuobao214.github.io/FluentAct/ - Personal homepage: https://shuobao214.github.io/ Open index.html, or serve this direc",
   "tier": "X",
@@ -4929,5 +4929,12 @@
   "head": " &nbsp;Less Fusion, Same Action Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He, Jinglin Cao, Lingjun Mao, Wenpeng Xu, Fan Feng, Biwei Hu",
   "tier": "B",
   "why": "paper cited + runnable usage, no explicit 'official' claim"
+ },
+ {
+  "title": "Deep performance profiling for Vision-Language-Action (VLA) models.",
+  "arxiv": null,
+  "repo": "qinxiangrui-dev/vla-profiler",
+  "tier": "X",
+  "why": "no README or private"
  }
 ]

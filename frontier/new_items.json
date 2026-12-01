@@ -1,93 +1,93 @@
 {
  "papers": [
   {
-   "id": "2611.39251",
-   "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
-   "date": "2026-11-29",
-   "authors": [
-    "Zhi Cao",
-    "Zesen Zhao",
-    "Zixuan Lu",
-    "Yining Hong"
-   ],
-   "abstract": "Dexterous robots usually learn deformable, contact-rich tasks from teleoperated demonstrations, and the resulting policy works only where the data reached. Robot agents built on large language models need no such data, but they accumulate skills that overfit to the task they were found on. We argue ",
-   "cat": "cs.RO",
-   "comment": "25 pages, 10 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.39249",
-   "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
-   "date": "2026-11-29",
-   "authors": [
-    "Ahmet Berke Gokmen",
-    "Atakan Topcu",
-    "Fiona Ryan",
-    "Yutong Bai"
-   ],
-   "abstract": "Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy toward a desired outco",
-   "cat": "cs.RO",
-   "comment": "Project page: https://berkegokmen1.github.io/contrastive-direction-steering/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.39194",
-   "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
-   "date": "2026-11-29",
-   "authors": [
-    "Junli Ren",
-    "Kaixiang Yao",
-    "Junfeng Long",
-    "Tao Huang"
-   ],
-   "abstract": "Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from on",
-   "cat": "cs.RO",
-   "comment": "Technical report, 23 pages. Project page: https://atlas-humanoid.github.io",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.39179",
-   "title": "RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts",
-   "date": "2026-11-29",
-   "authors": [
-    "Kuancheng Wang",
-    "Seungho Yeom",
-    "Yuheng Zhi",
-    "Nikhil Shinde"
-   ],
-   "abstract": "Robots in shared workspaces must handle other agents, who may undo completed steps of a task or complete upcoming ones. Memory policies learned by imitation degrade sharply under such task-progress shifts, and demonstrating them is labor-intensive, as shifts in either direction at any timestep form ",
-   "cat": "cs.RO",
-   "comment": "Website: https://kuanchengwang.github.io/RoboRAM/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.39152",
-   "title": "Human Teleoperation for Tele-Ultrasound with Mobile Augmented Reality",
+   "id": "2611.38808",
+   "title": "Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?",
    "date": "2026-11-28",
    "authors": [
-    "Elizabeth Klosa",
-    "Inzaghi Moniaga",
-    "Victoria Lessoway",
-    "Jessica Li"
+    "Sahar Salimpour",
+    "Murtaza Hazara"
    ],
-   "abstract": "Access to diagnostic ultrasound remains limited in remote communities where geographical isolation restricts sonographer availability. Human Teleoperation enables sonographers to remotely guide novices wearing mixed-reality headsets to align a physical probe with a virtual probe. However, headset co",
-   "cat": "cs.HC",
+   "abstract": "Vision-language-action (VLA) models are emerging as robot foundation policies, yet their generalization beyond manipulation remains insufficiently understood. Mobile robot navigation provides a complementary test because policies must map visual observations, proprioceptive state, and language instr",
+   "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2611.39105",
-   "title": "ViSiR-Parkour: Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour",
+   "id": "2611.38725",
+   "title": "Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning",
    "date": "2026-11-28",
    "authors": [
-    "Haitong Wang",
-    "Souren Pashangpour",
-    "Matthew Lisondra",
-    "Yaseen Rehman"
+    "Li-Jun Zhao",
+    "Haowen Xiao",
+    "Haoqian Wang",
+    "Bairan Zhang"
    ],
-   "abstract": "Visual locomotion methods for legged robot parkour face challenges in transferring policies from simulations to real-world environments as well as generalizing to unseen terrain geometries and layouts. In this paper, we introduce Visual Sim-to-Real Parkour (ViSiR-Parkour), a novel architecture for g",
+   "abstract": "Continual learning of vision-language-action (VLA) models aims to preserve previously learned behaviors while acquiring new manipulation tasks, requiring a careful balance between stability and plasticity. However, conventional preservation strategies from continual learning, including experience re",
+   "cat": "cs.CV",
+   "comment": "17 pages",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38699",
+   "title": "DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models",
+   "date": "2026-11-28",
+   "authors": [
+    "Xinyi Chen",
+    "Bin Wang",
+    "Zhongxi Chen",
+    "Haotian Liang"
+   ],
+   "abstract": "World models for dexterous manipulation promise to support planning and policy learning by predicting the consequences of robot actions. Their utility depends on faithfully capturing fine-grained finger motions and hand-object interactions, where small control differences can change manipulation out",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38696",
+   "title": "PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation",
+   "date": "2026-11-28",
+   "authors": [
+    "Hengxing Cai",
+    "Jinhan Dong",
+    "Changhao Nai",
+    "Yijie Rao"
+   ],
+   "abstract": "Unmanned Aerial Vehicle (UAV) Vision-and-Language Navigation (VLN) requires agents to autonomously complete navigation tasks in environments following natural language instructions. Existing methods generate action sequences directly from current observations and instructions, lacking modeling of ac",
    "cat": "cs.RO",
    "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2611.38676",
+   "title": "Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation",
+   "date": "2026-11-28",
+   "authors": [
+    "Kohsuke Ide",
+    "Hiroki Nishizawa",
+    "Ryousuke Yamada",
+    "Yue Qiu"
+   ],
+   "abstract": "Success rates on standard manipulation benchmarks are the primary evidence for comparing vision-language-action (VLA) models. But a success rate is not a model property: it is measured under conditions fixed by the benchmark or by the configuration distributed with the model. We show that three of t",
+   "cat": "cs.RO",
+   "comment": "36 pages, 9 figures, 30 tables. Code: https://github.com/KohsukeIde/success-rates-are-not-model-properties",
+   "code_in_text": [
+    "https://github.com/KohsukeIde/success-rates-are-not-model-properties"
+   ]
+  },
+  {
+   "id": "2611.38651",
+   "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+   "date": "2026-11-28",
+   "authors": [
+    " Jamie",
+    "Leo Fung",
+    "Jack Yu",
+    "Zhao Wang"
+   ],
+   "abstract": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution. Recent post-hoc fine-tuning with simulation-based tracking feedback treats recov",
+   "cat": "cs.RO",
+   "comment": "Submitted to CVPR2027",
    "code_in_text": []
   }
  ],

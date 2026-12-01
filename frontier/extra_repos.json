@@ -923,5 +923,10 @@
   "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
   "arxiv": null,
   "repo": "Songyao-Jin/less-fusion-same-action"
+ },
+ {
+  "title": "Deep performance profiling for Vision-Language-Action (VLA) models.",
+  "arxiv": null,
+  "repo": "qinxiangrui-dev/vla-profiler"
  }
 ]
