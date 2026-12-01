@@ -97,7 +97,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 767,
+  "stars": 768,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -185,7 +185,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 87,
+  "stars": 88,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
