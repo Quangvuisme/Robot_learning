@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 16:03Z",
+ "generated": "2026-12-02 17:04Z",
  "papers": [
   {
    "id": "2612.02450",
@@ -1192,7 +1192,7 @@
    "hf": {
     "up": 0,
     "repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-    "stars": 269,
+    "stars": 286,
     "proj": null
    },
    "code_in_text": [
