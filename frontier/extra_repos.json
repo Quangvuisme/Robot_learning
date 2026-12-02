@@ -1128,5 +1128,10 @@
   "title": "Simulation-based Vision-Language-Action robotics system with predictive world modeling, robotic data collection and performance evaluation.",
   "arxiv": null,
   "repo": "pawarpavankumar/robotics-vla-world-model"
+ },
+ {
+  "title": "Humanoid robot pipeline: Fusion CAD, MuJoCo model, PPO locomotion training and sim-to-real on ROS2 (RDK X5, STM32H7, CAN)",
+  "arxiv": null,
+  "repo": "FlorianBreut/fbot_humanoid"
  }
 ]

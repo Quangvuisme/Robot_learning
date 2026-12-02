@@ -1,4 +1,25 @@
 {
  "papers": [],
- "repos": []
+ "repos": [
+  {
+   "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+   "arxiv": "2611.41803",
+   "repo": "AlvinYH/Art2Sim",
+   "id_in_readme": true,
+   "title_in_readme": true,
+   "name_in_readme": true,
+   "official_claim": false,
+   "unofficial_claim": false,
+   "coming_soon": true,
+   "usage": true,
+   "weights": true,
+   "len": 7101,
+   "evidence": [
+    "soon: ...separately, and the output format.  ### Physics refinement  Coming soon.  ## Citation  ```bibtex @article{ye2026art2sim,   title   ..."
+   ],
+   "head": " Art2Sim Learning Physically Executable Full-Body Humanoid Interactionwith Articulated Objects from Video Priors Hang Ye1,&42; &nbsp;\u00b7&nbsp; Yuan Xu1,&42; &nbsp;\u00b7&nbsp; Baiting Zhan2,&42; &nbsp;\u00b7&nbsp; Jinlu Zhang1 Tians",
+   "tier": "B",
+   "why": "paper cited + runnable usage, no explicit 'official' claim"
+  }
+ ]
 }
