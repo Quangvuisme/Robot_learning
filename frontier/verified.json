@@ -209,7 +209,7 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 18007,
+  "len": 28002,
   "evidence": [],
   "head": " Cybersecurity \u00d7 AI Weekly A weekly digest of what matters at the intersection of cybersecurity and artificial intelligence \u2014 news, product announcements, research papers, open-source projects, and open problems. Maintai",
   "tier": "S",
@@ -297,8 +297,21 @@
   "title": "PERA: Plug-in Experts for Robotic Actions in Continual Whole-Body Control",
   "arxiv": "2611.16188",
   "repo": "shangchaohu718/pera-project",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": true,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": true,
+  "usage": true,
+  "weights": true,
+  "len": 7227,
+  "evidence": [
+   "soon: ...idence](website/public/data/evidence.json)  This repository currently contains the editable project website, demonstration media and supporting evidenc..."
+  ],
+  "head": " PERA Incremental Skill Learning for Humanoid Robots Project Page \u00b7 Paper \u00b7 English(README.md) \u00b7 \u7b80\u4f53\u4e2d\u6587(README.zh-CN.md) PERA expands a pretrained humanoid controller with independently trained task experts. The HoloMotion",
+  "tier": "S",
+  "why": "code not released yet (README says so)"
  },
  {
   "title": "PERA: Plug-in Experts for Robotic Actions in Continual Whole-Body Control",
@@ -2489,8 +2502,19 @@
   "title": "Empirical benchmarking suite for Vision-Language-Action (VLA) models on the LeRobot SO-ARM 101 platform\u2014evaluating vision backbones (SigLIP vs. CLIP in SmolVLA), spatial patching tradeoffs, and edge inference latency.",
   "arxiv": null,
   "repo": "ETechZone/LeRobot_Bench",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 234,
+  "evidence": [],
+  "head": " LeRobot_Bench Empirical benchmarking suite for Vision-Language-Action (VLA) models on the LeRobot SO-ARM 101 platform\u2014evaluating vision backbones (SigLIP vs. CLIP in SmolVLA), spatial patching tradeoffs, and edge infere",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  },
  {
   "title": "\u57fa\u4e8e SuperMimic \u7684\u8db3\u5f0f\u673a\u5668\u4eba\u697c\u68af\u8fd0\u52a8\u4eff\u771f \u00b7 Go2 and G1 stair locomotion in MuJoCo, with a Three.js and Tauri desktop app",
@@ -4012,8 +4036,19 @@
   "title": "Inspect Robots adapters for AgiBot A2 humanoids driven by GO-1 or openpi policy servers",
   "arxiv": null,
   "repo": "robodeltas/inspect-robots-agibot-a2",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 13471,
+  "evidence": [],
+  "head": " Inspect Robots AgiBot A2 CI PyPI Python Inspect Robots adapters for real AgiBot A2 Ultra dual arms. The package registers three components: - a2_arms, an embodiment streaming absolute arm targets through documented AimD",
   "tier": "X",
-  "why": "no README or private"
+  "why": "README does not mention the paper"
  },
  {
   "title": "humanoid-RL",
