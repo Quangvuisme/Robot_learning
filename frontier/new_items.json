@@ -1,4 +1,23 @@
 {
  "papers": [],
- "repos": []
+ "repos": [
+  {
+   "title": "Not Where You Think: Which Steps Matter to Robot Policies. Code and released results of the breaking and fixing measures.",
+   "arxiv": null,
+   "repo": "FlowerNeverFade/Not-Where-You-Think",
+   "id_in_readme": false,
+   "title_in_readme": true,
+   "name_in_readme": true,
+   "official_claim": false,
+   "unofficial_claim": false,
+   "coming_soon": false,
+   "usage": true,
+   "weights": true,
+   "len": 17099,
+   "evidence": [],
+   "head": " Not Where You Think: Which Steps Matter to Robot Policies Haoyun Yang1,2&emsp; Ziheng Huang1,3&emsp; Ruixi Zhou1&emsp; Junhao Wu1,4&emsp; Xueyang Zhou1,5&emsp; Yi Ding1&emsp; Yongchao Chen1, 1Tsinghua University&emsp; 2",
+   "tier": "B",
+   "why": "paper cited + runnable usage, no explicit 'official' claim"
+  }
+ ]
 }

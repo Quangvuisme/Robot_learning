@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 23:33Z",
+ "generated": "2026-12-02 00:03Z",
  "items": [
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
@@ -154,7 +154,7 @@
     "issues": 0,
     "pushed": "2026-11-25",
     "created": "2026-11-25",
-    "spd": 2.67,
+    "spd": 2.29,
     "license": null,
     "full": "zyjOrz/FineDex"
    }
@@ -415,7 +415,7 @@
     "issues": 0,
     "pushed": "2026-11-20",
     "created": "2026-11-17",
-    "spd": 1.36,
+    "spd": 1.27,
     "license": null,
     "full": "engineai-robotics/Awaken-HI"
    }
@@ -483,7 +483,7 @@
     "issues": 0,
     "pushed": "2026-11-25",
     "created": "2026-11-18",
-    "spd": 0.77,
+    "spd": 0.71,
     "license": "MIT",
     "full": "haraduka/qddmm"
    }

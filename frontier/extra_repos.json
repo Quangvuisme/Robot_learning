@@ -1018,5 +1018,20 @@
   "title": "Humanoid-Safety",
   "arxiv": null,
   "repo": "ShrishChou/Humanoid-Safety"
+ },
+ {
+  "title": "mars-humanoid-descend",
+  "arxiv": null,
+  "repo": "jamjam-1206/mars-humanoid-descend"
+ },
+ {
+  "title": "humanoid-world-map",
+  "arxiv": null,
+  "repo": "JIH-James/humanoid-world-map"
+ },
+ {
+  "title": "Not Where You Think: Which Steps Matter to Robot Policies. Code and released results of the breaking and fixing measures.",
+  "arxiv": null,
+  "repo": "FlowerNeverFade/Not-Where-You-Think"
  }
 ]
