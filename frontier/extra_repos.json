@@ -1108,5 +1108,10 @@
   "title": "A world model is valuable because it predicts the future. A robot, and a business, are valuable only when they act in the present. Where should prediction meet action? Three studies in English and Chinese, with the desk research behind them.",
   "arxiv": null,
   "repo": "LetaoOuyang/ENGINEERING-World-Model-Series"
+ },
+ {
+  "title": "Official code implementation for \"DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation\".",
+  "arxiv": null,
+  "repo": "jiduster/DexLaWAM"
  }
 ]
