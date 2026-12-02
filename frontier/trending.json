@@ -89,7 +89,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 792,
+  "stars": 793,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -169,7 +169,7 @@
  },
  {
   "repo": "Bench2Dex/Bench2Dex",
-  "stars": 113,
+  "stars": 114,
   "pushed": "2026-11-28",
   "created": "2026-08-14",
   "desc": "A Bimanual Manipulation Benchmark across Dexterous Hands with Simulated Visuo-Tactile Support",
