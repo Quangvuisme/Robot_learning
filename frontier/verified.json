@@ -1549,9 +1549,9 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 26375,
+  "len": 29068,
   "evidence": [],
-  "head": " ResearchWorkbench \u00b7 \u6295\u7814\u7b14\u8bb0\u672c\uff08Leuchtturm1917 Edition\uff09 \u66f4\u65b0\u65e5\u671f\uff1a2026-12-02 \u00b7 8 \u4e2a\u6838\u5fc3\u8d5b\u9053\u56fe\u8c31 \u00b7 793 \u4e2a\u4e00\u624b\u4fe1\u6e90\u4e3b\u4f53 \u00b7 347 \u7bc7\u5355\u7bc7\u5bfc\u8bfb \u00b7 6 \u4efd\u4e13\u9898\u6df1\u6316 01 \u00b7 \u5f53\u524d\u7814\u7a76\u91cd\u70b9\uff08Focus\uff09 1. \u5177\u8eab\u667a\u80fd\uff1a\u5168\u8eab\u8fd0\u63a7\u8d8b\u4e8e\u6536\u655b\uff0c\u80dc\u8d1f\u624b\u79fb\u81f3\u7aef\u4fa7\u64cd\u4f5c\u4e0e\u771f\u673a\u89e6\u89c9\uff1b\u5343\u4e07\u5c0f\u65f6\u91cd\u5728\u4fe1\u606f\u5bc6\u5ea6\u4e0e I/O\uff0c\u771f\u673a\u89e6\u89c9\u8865\u9f50\u89c6\u9891\u7f3a\u53e3 2. AI\u5e94\u7528\u4e0e\u5f00\u53d1\u5de5\u5177\uff1a\u751f\u6210\u8fb9\u9645\u6210\u672c\u5f52\u96f6\uff0c\u74f6\u9888\u79fb\u81f3\u957f",
+  "head": " ResearchWorkbench \u00b7 \u6295\u7814\u7b14\u8bb0\u672c\uff08Leuchtturm1917 Edition\uff09 \u66f4\u65b0\u65e5\u671f\uff1a2026-12-02 \u00b7 8 \u4e2a\u6838\u5fc3\u8d5b\u9053\u56fe\u8c31 \u00b7 795 \u4e2a\u4e00\u624b\u4fe1\u6e90\u4e3b\u4f53 \u00b7 355 \u7bc7\u5355\u7bc7\u5bfc\u8bfb \u00b7 6 \u4efd\u4e13\u9898\u6df1\u6316 01 \u00b7 \u5f53\u524d\u7814\u7a76\u91cd\u70b9\uff08Focus\uff09 1. \u5177\u8eab\u667a\u80fd\uff1a\u5168\u8eab\u8fd0\u63a7\u8d8b\u4e8e\u6536\u655b\uff0c\u80dc\u8d1f\u624b\u79fb\u81f3\u7aef\u4fa7\u64cd\u4f5c\u4e0e\u771f\u673a\u89e6\u89c9\uff1b\u5343\u4e07\u5c0f\u65f6\u91cd\u5728\u4fe1\u606f\u5bc6\u5ea6\u4e0e I/O\uff0c\u771f\u673a\u89e6\u89c9\u8865\u9f50\u89c6\u9891\u7f3a\u53e3 2. AI\u5e94\u7528\u4e0e\u5f00\u53d1\u5de5\u5177\uff1a\u751f\u6210\u8fb9\u9645\u6210\u672c\u5f52\u96f6\uff0c\u74f6\u9888\u79fb\u81f3\u957f",
   "tier": "L",
   "why": "list/site repo"
  },
@@ -2110,8 +2110,19 @@
   "title": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation",
   "arxiv": "2611.24077",
   "repo": "starsholic/AeroRSI",
-  "tier": "X",
-  "why": "no README or private"
+  "id_in_readme": true,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 9375,
+  "evidence": [],
+  "head": " English \u7b80\u4f53\u4e2d\u6587 AeroRSI Recursive Self-Improvement for Aerial Vision-Language Navigation Shiwei Wu1 \u00b7 Yuwen Pan1 \u00b7 Zhi Li1 \u00b7 Yaowen Li2 \u00b7 Yan Zhou3 \u00b7 Xuemiao Xu4 \u00b7 Yu Liu2,&dagger; 1Shenzhen International Graduate School, ",
+  "tier": "B",
+  "why": "paper cited + runnable usage, no explicit 'official' claim"
  },
  {
   "title": "WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation",
@@ -3504,10 +3515,10 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 12215,
+  "len": 16135,
   "evidence": [
    "official: ...cem.md`). The official `final_eval/success_rate` is 0.28. - The official code also evaluates after every CEM step (`eval_every: 1`). The ...",
-   "unofficial: ...ion? 2. **Project 2: DINO-WM on the Wall task.** This is a *reproduction of evaluation and planning with the official checkpoint; train..."
+   "unofficial: ...els. 3. **Project 2: DINO-WM on the Wall task.** This is a *reproduction of evaluation and planning with the official checkpoint; train..."
   ],
   "head": " vla-two-embodiments A one-week robot-learning study on a fixed budget: free Kaggle T4 GPUs, about 30 GPU-hours, plus a laptop for code only. 1. Project 1 (main): a mini vision-language-action policy on LIBERO-Goal. It u",
   "tier": "S",
@@ -4923,7 +4934,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 22365,
+  "len": 23348,
   "evidence": [],
   "head": " &nbsp;Less Fusion, Same Action Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He, Jinglin Cao, Lingjun Mao, Wenpeng Xu, Fan Feng, Biwei Hu",
   "tier": "B",
@@ -5138,19 +5149,8 @@
   "title": "System-2 Belief-Filtered World-Action Models for Asynchronous Clinical Trajectories",
   "arxiv": null,
   "repo": "HowieHsu0126/ICUWorld",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": true,
-  "len": 9771,
-  "evidence": [],
-  "head": " ICUWorld (BeliefWAM): System-2 Belief-Filtered World-Action Models for Asynchronous Clinical Trajectories Anonymous open-source reference implementation for BeliefWAM (System-2 Belief-Filtered World-Action Models for As",
-  "tier": "B",
-  "why": "paper cited + runnable usage, no explicit 'official' claim"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "humanoid-2",
@@ -5365,5 +5365,26 @@
   "repo": "Lopezh46871/whole-body-qp-torque-control-2",
   "tier": "X",
   "why": "no README or private"
+ },
+ {
+  "title": "Humanoid whole-body control papers with code, judged for deployment: licence, motion-data licence, real robot, training time.",
+  "arxiv": null,
+  "repo": "sulemank137/awesome-deployable-humanoid-wbc",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": true,
+  "unofficial_claim": false,
+  "coming_soon": true,
+  "usage": false,
+  "weights": true,
+  "len": 69751,
+  "evidence": [
+   "official: ...ten high-level policy code; no demos or reward design) |  | official repo holds only project-page files (docs/); no code released | |...",
+   "soon: ...A100 (paper App.) | none (RL, no motion priors) |  | README TODO: sim2sim/sim2real code not released; Isaac Gym required | | [Towards Professional Tennis Style..."
+  ],
+  "head": " Awesome Deployable Humanoid WBC Humanoid whole-body control (WBC) papers that ship code, judged by what someone who has to run it on a robot needs to know: - Is there code, and does the licence allow reuse (commercially",
+  "tier": "L",
+  "why": "list/site repo"
  }
 ]

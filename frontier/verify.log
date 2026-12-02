@@ -1,4 +1,4 @@
-Counter({'X': 100, 'L': 84, 'S': 65, 'B': 51, 'R': 5, 'A': 3})
+Counter({'X': 100, 'L': 85, 'S': 65, 'B': 51, 'R': 5, 'A': 3})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -16,6 +16,7 @@ B robfiras/loco-mujoco | LocoMuJoCo: A Comprehensive Imitation Learnin | paper c
 B franciscoliu/SAFI | Teaching Vision-Language-Action Models to Sto | paper cited + runnable usage, no explicit 'official' claim | weights
 B dipper13579/urbantwin-sim2real-lidar | Fixing the Twin, Not the Detector: Sim-to-Rea | paper cited + runnable usage, no explicit 'official' claim | weights
 B LigphiDonk/ActMem | ActMem: From Latent Memory Reasoning to Groun | paper cited + runnable usage, no explicit 'official' claim | weights
+B starsholic/AeroRSI | AeroRSI: Recursive Self-Improvement for Aeria | paper cited + runnable usage, no explicit 'official' claim | weights
 B AIGeeksGroup/WAM-Policy | WAM-Policy: World Action Models with On-Polic | paper cited + runnable usage, no explicit 'official' claim | weights
 B zajirA1/humanoid | humanoid | paper cited + runnable usage, no explicit 'official' claim 
 B mrsssok2/humanoid | humanoid | paper cited + runnable usage, no explicit 'official' claim 
@@ -51,7 +52,6 @@ B ToxicVulcan/NeuroTech-Robotics-Hackathon-Team-Gold-diggers | A humanoid roboti
 B AndrejOrsula/world_model | Action-conditioned world models for Rust | paper cited + runnable usage, no explicit 'official' claim | weights
 B Songyao-Jin/less-fusion-same-action | Less Fusion, Same Action: Revisiting Redundan | paper cited + runnable usage, no explicit 'official' claim | weights
 B nishant7021/world-models-in-action | world-models-in-action | paper cited + runnable usage, no explicit 'official' claim | weights
-B HowieHsu0126/ICUWorld | System-2 Belief-Filtered World-Action Models  | paper cited + runnable usage, no explicit 'official' claim | weights
 A DhiaAlhemdani/AUTONOMOUS-HUMANOID | AUTONOMOUS-HUMANOID | paper cited + official claim + runnable usage | weights
 B shengshu-ai/Motubrain-2.0 | Motubrain 2.0: An Agentic World Action Model  | paper cited + runnable usage, no explicit 'official' claim | weights
 B Lunita44840/Robot_Humanoide | Robot_Humanoide | paper cited + runnable usage, no explicit 'official' claim 

@@ -1058,5 +1058,10 @@
   "title": "whole-body-qp-torque-control-2",
   "arxiv": null,
   "repo": "Lopezh46871/whole-body-qp-torque-control-2"
+ },
+ {
+  "title": "Humanoid whole-body control papers with code, judged for deployment: licence, motion-data licence, real robot, training time.",
+  "arxiv": null,
+  "repo": "sulemank137/awesome-deployable-humanoid-wbc"
  }
 ]
