@@ -452,9 +452,9 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 1642372,
+  "len": 1647952,
   "evidence": [],
-  "head": " Updated on 2026.12.01 Usage instructions: here(./docs/README.mdusage) Table of Contents Planning & Control End-to-end Driving Prediction Autonomous Driving Simulation Perception Planning & Control Publish DateTitleAutho",
+  "head": " Updated on 2026.12.02 Usage instructions: here(./docs/README.mdusage) Table of Contents Planning & Control End-to-end Driving Prediction Autonomous Driving Simulation Perception Planning & Control Publish DateTitleAutho",
   "tier": "L",
   "why": "list/site repo"
  },
