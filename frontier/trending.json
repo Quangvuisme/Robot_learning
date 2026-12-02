@@ -1,7 +1,7 @@
 [
  {
   "repo": "starVLA/starVLA",
-  "stars": 4001,
+  "stars": 4002,
   "pushed": "2026-11-26",
   "created": "2025-10-09",
   "desc": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
@@ -89,7 +89,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 784,
+  "stars": 785,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -113,7 +113,7 @@
  },
  {
   "repo": "Roboparty/UFO",
-  "stars": 355,
+  "stars": 356,
   "pushed": "2026-11-23",
   "created": "2026-07-13",
   "desc": "An open-source unsupervised RL framework for humanoid control with FB/TeCH training, robot-aware motion import",

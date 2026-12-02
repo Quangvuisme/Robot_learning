@@ -1113,5 +1113,10 @@
   "title": "Official code implementation for \"DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation\".",
   "arxiv": null,
   "repo": "jiduster/DexLaWAM"
+ },
+ {
+  "title": "legged-locomotion-portfolio",
+  "arxiv": null,
+  "repo": "rl180/legged-locomotion-portfolio"
  }
 ]
