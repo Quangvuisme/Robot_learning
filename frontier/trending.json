@@ -41,7 +41,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2178,
+  "stars": 2179,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -185,7 +185,7 @@
  },
  {
   "repo": "TsinghuaC3I/HandsOn",
-  "stars": 90,
+  "stars": 91,
   "pushed": "2026-12-02",
   "created": "2026-10-13",
   "desc": "HandsOn: a large-scale simulation benchmark for generalizable dexterous manipulation",
@@ -201,7 +201,7 @@
  },
  {
   "repo": "bytepioneerX/Acp_supermimic_vibed",
-  "stars": 68,
+  "stars": 69,
   "pushed": "2026-11-05",
   "created": "2026-11-05",
   "desc": "ACP reproduction + SuperMimic for Unitree G1 humanoid locomotion, contact planning, parkour, and whole-body co",
