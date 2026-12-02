@@ -1,7 +1,7 @@
 [
  {
   "repo": "starVLA/starVLA",
-  "stars": 4003,
+  "stars": 4004,
   "pushed": "2026-11-26",
   "created": "2025-10-09",
   "desc": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
@@ -194,7 +194,7 @@
  {
   "repo": "lok-i/vibe",
   "stars": 85,
-  "pushed": "2026-11-27",
+  "pushed": "2026-12-02",
   "created": "2026-09-08",
   "desc": "Post-training humanoid whole-body trackers for perceptive control tasks",
   "q": "humanoid whole-body control"

@@ -1,4 +1,4 @@
-Counter({'X': 110, 'L': 86, 'S': 71, 'B': 52, 'R': 4, 'A': 3})
+Counter({'X': 110, 'L': 86, 'S': 71, 'B': 53, 'R': 4, 'A': 3})
 B AlvinYH/Art2Sim | Art2Sim: Learning Physically Executable Full- | paper cited + runnable usage, no explicit 'official' claim | weights
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
@@ -58,3 +58,4 @@ B Lunita44840/Robot_Humanoide | Robot_Humanoide | paper cited + runnable usage, 
 B FlowerNeverFade/Not-Where-You-Think | Not Where You Think: Which Steps Matter to Ro | paper cited + runnable usage, no explicit 'official' claim | weights
 A dreamkeeperhu/Pass-Critic | Pass-Critic: A Phase-Semantic Critic with Onl | paper cited + official claim + runnable usage | weights
 B visiondrag/vla-sim | Train, evaluate and deploy Vision-Language-Ac | paper cited + runnable usage, no explicit 'official' claim | weights
+B faresZzz/least-action-wm | Least-action planning in a mechanical JEPA wo | paper cited + runnable usage, no explicit 'official' claim 

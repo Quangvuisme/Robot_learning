@@ -1138,5 +1138,10 @@
   "title": "Project page of Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models",
   "arxiv": null,
   "repo": "alien-kai/Commit2Drive-page"
+ },
+ {
+  "title": "Least-action planning in a mechanical JEPA world model (work in progress)",
+  "arxiv": null,
+  "repo": "faresZzz/least-action-wm"
  }
 ]
