@@ -1133,5 +1133,10 @@
   "title": "Humanoid robot pipeline: Fusion CAD, MuJoCo model, PPO locomotion training and sim-to-real on ROS2 (RDK X5, STM32H7, CAN)",
   "arxiv": null,
   "repo": "FlorianBreut/fbot_humanoid"
+ },
+ {
+  "title": "Project page of Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models",
+  "arxiv": null,
+  "repo": "alien-kai/Commit2Drive-page"
  }
 ]
