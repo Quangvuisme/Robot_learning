@@ -1143,5 +1143,15 @@
   "title": "Least-action planning in a mechanical JEPA world model (work in progress)",
   "arxiv": null,
   "repo": "faresZzz/least-action-wm"
+ },
+ {
+  "title": "19-DoF humanoid PPO trained with MuJoCo Warp",
+  "arxiv": null,
+  "repo": "slcz/humanoid-ppo"
+ },
+ {
+  "title": "263M-parameter action-conditioned GTA V diffusion world model, PPO dream agent, and interactive browser driving demo.",
+  "arxiv": null,
+  "repo": "w3joe/gta-world-model"
  }
 ]
