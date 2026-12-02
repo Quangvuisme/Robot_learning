@@ -1,4 +1,4 @@
-Counter({'X': 98, 'L': 84, 'S': 65, 'B': 51, 'R': 5, 'A': 3})
+Counter({'X': 100, 'L': 84, 'S': 65, 'B': 51, 'R': 5, 'A': 3})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -16,7 +16,6 @@ B robfiras/loco-mujoco | LocoMuJoCo: A Comprehensive Imitation Learnin | paper c
 B franciscoliu/SAFI | Teaching Vision-Language-Action Models to Sto | paper cited + runnable usage, no explicit 'official' claim | weights
 B dipper13579/urbantwin-sim2real-lidar | Fixing the Twin, Not the Detector: Sim-to-Rea | paper cited + runnable usage, no explicit 'official' claim | weights
 B LigphiDonk/ActMem | ActMem: From Latent Memory Reasoning to Groun | paper cited + runnable usage, no explicit 'official' claim | weights
-B starsholic/AeroRSI | AeroRSI: Recursive Self-Improvement for Aeria | paper cited + runnable usage, no explicit 'official' claim | weights
 B AIGeeksGroup/WAM-Policy | WAM-Policy: World Action Models with On-Polic | paper cited + runnable usage, no explicit 'official' claim | weights
 B zajirA1/humanoid | humanoid | paper cited + runnable usage, no explicit 'official' claim 
 B mrsssok2/humanoid | humanoid | paper cited + runnable usage, no explicit 'official' claim 
@@ -58,3 +57,4 @@ B shengshu-ai/Motubrain-2.0 | Motubrain 2.0: An Agentic World Action Model  | pa
 B Lunita44840/Robot_Humanoide | Robot_Humanoide | paper cited + runnable usage, no explicit 'official' claim 
 B FlowerNeverFade/Not-Where-You-Think | Not Where You Think: Which Steps Matter to Ro | paper cited + runnable usage, no explicit 'official' claim | weights
 A dreamkeeperhu/Pass-Critic | Pass-Critic: A Phase-Semantic Critic with Onl | paper cited + official claim + runnable usage | weights
+B visiondrag/vla-sim | Train, evaluate and deploy Vision-Language-Ac | paper cited + runnable usage, no explicit 'official' claim | weights

@@ -1048,5 +1048,15 @@
   "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies (AAAI 2027)",
   "arxiv": null,
   "repo": "dreamkeeperhu/Pass-Critic"
+ },
+ {
+  "title": "Train, evaluate and deploy Vision-Language-Action policies (SmolVLA) in MuJoCo on a laptop GPU: LIBERO eval, Franka fine-tuning, and a simulated LeKiwi mobile manipulator with pick tasks and a ROS 2 bridge.",
+  "arxiv": null,
+  "repo": "visiondrag/vla-sim"
+ },
+ {
+  "title": "whole-body-qp-torque-control-2",
+  "arxiv": null,
+  "repo": "Lopezh46871/whole-body-qp-torque-control-2"
  }
 ]
