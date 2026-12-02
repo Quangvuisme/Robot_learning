@@ -2190,7 +2190,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": false,
-  "len": 14261,
+  "len": 14993,
   "evidence": [],
   "head": " Real-Time Human-to-Humanoid Motion Retargeting with Voice Control (Unitree G1) This project extends my MediaPipe gesture-controlled prosthetic hand from one hand to the full body. The hand project used a webcam and Medi",
   "tier": "B",
@@ -3608,19 +3608,8 @@
   "title": "Project page for RetroWAM: World Action Models Self-Calibrate Their Robots by Reading, Not Imagining",
   "arxiv": null,
   "repo": "retro-wam/retro-wam.github.io",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 739,
-  "evidence": [],
-  "head": " RetroWAM project page Source for https://retro-wam.github.io, the project page for RetroWAM: World Action Models Self-Calibrate Their Robots by Reading, Not Imagining. Plain static HTML, no build step. GitHub Pages serv",
-  "tier": "L",
-  "why": "list/site repo"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "World-Value-Action-Model-for-Long-Horizon-Robotic-Manipulation-LIBERO-",
@@ -5456,15 +5445,33 @@
   "name_in_readme": false,
   "official_claim": false,
   "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 366,
+  "evidence": [],
+  "head": " ActRefiner project page The project website has moved to actrefiner.github.io. Website source and future updates: ActRefiner/actrefiner.github.io. This repository keeps the previous project URL working and redirects vis",
+  "tier": "X",
+  "why": "README does not mention the paper"
+ },
+ {
+  "title": "Official project page for ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models.",
+  "arxiv": null,
+  "repo": "ActRefiner/actrefiner.github.io",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
   "coming_soon": true,
   "usage": false,
   "weights": false,
-  "len": 961,
+  "len": 941,
   "evidence": [
    "soon: ...ub.com/MarkusJu233/ActRefiner). arXiv and ModelScope remain Coming soon until their project URLs are available. The page contains n..."
   ],
   "head": " ActRefiner project page Visit the project page Static website for ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models. Edit and preview - index.html: page content, authors, re",
-  "tier": "X",
-  "why": "README does not mention the paper"
+  "tier": "L",
+  "why": "list/site repo"
  }
 ]

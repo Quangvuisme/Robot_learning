@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 10:03Z",
+ "generated": "2026-12-02 10:33Z",
  "items": [
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
@@ -149,12 +149,12 @@
    "code": "https://github.com/zyjOrz/FineDex",
    "gh": {
     "official": true,
-    "stars": 16,
+    "stars": 17,
     "forks": 0,
     "issues": 0,
     "pushed": "2026-11-25",
     "created": "2026-11-25",
-    "spd": 2.29,
+    "spd": 2.43,
     "license": null,
     "full": "zyjOrz/FineDex"
    }

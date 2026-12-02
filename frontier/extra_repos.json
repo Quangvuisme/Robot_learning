@@ -1088,5 +1088,10 @@
   "title": "Project website for ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models.",
   "arxiv": null,
   "repo": "MarkusJu233/ActRefiner-project"
+ },
+ {
+  "title": "Official project page for ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models.",
+  "arxiv": null,
+  "repo": "ActRefiner/actrefiner.github.io"
  }
 ]
