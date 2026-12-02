@@ -1063,5 +1063,15 @@
   "title": "Humanoid whole-body control papers with code, judged for deployment: licence, motion-data licence, real robot, training time.",
   "arxiv": null,
   "repo": "sulemank137/awesome-deployable-humanoid-wbc"
+ },
+ {
+  "title": "Dual-mode wheel-legged quadruped with VLM-guided hybrid locomotion - B.Tech capstone, AI & Robotics, Dayananda Sagar University",
+  "arxiv": null,
+  "repo": "SkullsEye/OmniQuad"
+ },
+ {
+  "title": "[Preprint] LeanWAM: Lean Imagination for Efficient World Action Model Training",
+  "arxiv": null,
+  "repo": "Lexie-YU/LeanWAM"
  }
 ]

@@ -1916,7 +1916,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 18164,
+  "len": 19439,
   "evidence": [
    "unofficial: ...ense\"></a> </p>  UniSuperMimic is an independent downstream reproduction of [SuperMimic](https://supermimic.github.io) on **UniLab** fo..."
   ],
@@ -5386,5 +5386,41 @@
   "head": " Awesome Deployable Humanoid WBC Humanoid whole-body control (WBC) papers that ship code, judged by what someone who has to run it on a robot needs to know: - Is there code, and does the licence allow reuse (commercially",
   "tier": "L",
   "why": "list/site repo"
+ },
+ {
+  "title": "Dual-mode wheel-legged quadruped with VLM-guided hybrid locomotion - B.Tech capstone, AI & Robotics, Dayananda Sagar University",
+  "arxiv": null,
+  "repo": "SkullsEye/OmniQuad",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": true,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": false,
+  "len": 2806,
+  "evidence": [],
+  "head": " OmniQuad An Autonomous Dual-Mode Wheel-Legged Quadruped Integrating VLM for Language-Guided Hybrid Locomotion B.Tech Capstone Project, Department of Artificial Intelligence & Robotics Engineering, Dayananda Sagar Univer",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "[Preprint] LeanWAM: Lean Imagination for Efficient World Action Model Training",
+  "arxiv": null,
+  "repo": "Lexie-YU/LeanWAM",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": true,
+  "len": 14727,
+  "evidence": [],
+  "head": " \ud83d\ude80 LeanWAM: Lean Imagination for Efficient World Action Model Training Paper Project Page Checkpoints https://github.com/user-attachments/assets/d31363af-80e4-4af9-beac-9b4e1db8af52 LeanWAM: Lean Imagination for Efficien",
+  "tier": "X",
+  "why": "README does not mention the paper"
  }
 ]

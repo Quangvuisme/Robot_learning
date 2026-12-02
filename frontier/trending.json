@@ -97,7 +97,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 777,
+  "stars": 778,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -122,7 +122,7 @@
  {
   "repo": "Motphys/Uni-SuperMimic",
   "stars": 328,
-  "pushed": "2026-11-29",
+  "pushed": "2026-12-02",
   "created": "2026-10-22",
   "desc": "SuperMimic-UniLab: An Independent reproduction of SuperMimic on UniLab for whole-body humanoid motion tracking",
   "q": "humanoid motion tracking"
