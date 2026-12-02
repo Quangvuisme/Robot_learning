@@ -1,7 +1,7 @@
 [
  {
   "repo": "starVLA/starVLA",
-  "stars": 4000,
+  "stars": 4001,
   "pushed": "2026-11-26",
   "created": "2025-10-09",
   "desc": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
@@ -41,7 +41,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2188,
+  "stars": 2189,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -89,7 +89,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 783,
+  "stars": 784,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -153,7 +153,7 @@
  },
  {
   "repo": "Roboparty/P-BFM",
-  "stars": 139,
+  "stars": 140,
   "pushed": "2026-11-17",
   "created": "2026-10-04",
   "desc": "Perceptive behavioral foundation models for terrain-adaptive humanoid control: motion tracking, goal reaching,",
@@ -177,7 +177,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 101,
+  "stars": 102,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
