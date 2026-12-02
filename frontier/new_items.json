@@ -1,4 +1,25 @@
 {
  "papers": [],
- "repos": []
+ "repos": [
+  {
+   "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies (AAAI 2027)",
+   "arxiv": null,
+   "repo": "dreamkeeperhu/Pass-Critic",
+   "id_in_readme": false,
+   "title_in_readme": true,
+   "name_in_readme": true,
+   "official_claim": true,
+   "unofficial_claim": false,
+   "coming_soon": false,
+   "usage": true,
+   "weights": true,
+   "len": 7710,
+   "evidence": [
+    "official: ...# Pass-Critic  Official code for the AAAI 2027 paper **Pass-Critic: A Phase-Semantic Cri..."
+   ],
+   "head": " Pass-Critic Official code for the AAAI 2027 paper Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies. Pass-Critic is a test-time controller for a frozen VLA p",
+   "tier": "A",
+   "why": "paper cited + official claim + runnable usage"
+  }
+ ]
 }

@@ -1,4 +1,4 @@
-Counter({'X': 98, 'L': 84, 'S': 66, 'B': 51, 'R': 5, 'A': 2})
+Counter({'X': 98, 'L': 84, 'S': 65, 'B': 51, 'R': 5, 'A': 3})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -57,3 +57,4 @@ A DhiaAlhemdani/AUTONOMOUS-HUMANOID | AUTONOMOUS-HUMANOID | paper cited + offici
 B shengshu-ai/Motubrain-2.0 | Motubrain 2.0: An Agentic World Action Model  | paper cited + runnable usage, no explicit 'official' claim | weights
 B Lunita44840/Robot_Humanoide | Robot_Humanoide | paper cited + runnable usage, no explicit 'official' claim 
 B FlowerNeverFade/Not-Where-You-Think | Not Where You Think: Which Steps Matter to Ro | paper cited + runnable usage, no explicit 'official' claim | weights
+A dreamkeeperhu/Pass-Critic | Pass-Critic: A Phase-Semantic Critic with Onl | paper cited + official claim + runnable usage | weights
