@@ -1093,5 +1093,20 @@
   "title": "Official project page for ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models.",
   "arxiv": null,
   "repo": "ActRefiner/actrefiner.github.io"
+ },
+ {
+  "title": "mobi-humanoid",
+  "arxiv": null,
+  "repo": "ChoHyeongmin1225/mobi-humanoid"
+ },
+ {
+  "title": "An executable, provenance-first book on vision-language-action robot policies: first principles, a reproduction of the 2025 BEHAVIOR Challenge winner, and LIBERO experiments",
+  "arxiv": null,
+  "repo": "KevorkSulahian/behavior-vla-from-first-principles"
+ },
+ {
+  "title": "A world model is valuable because it predicts the future. A robot, and a business, are valuable only when they act in the present. Where should prediction meet action? Three studies in English and Chinese, with the desk research behind them.",
+  "arxiv": null,
+  "repo": "LetaoOuyang/ENGINEERING-World-Model-Series"
  }
 ]
