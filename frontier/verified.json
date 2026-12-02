@@ -3543,19 +3543,19 @@
   "repo": "codewithadityard/vla-two-embodiments",
   "id_in_readme": false,
   "title_in_readme": false,
-  "name_in_readme": true,
+  "name_in_readme": false,
   "official_claim": false,
   "unofficial_claim": true,
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 16581,
+  "len": 16979,
   "evidence": [
-   "unofficial: ...d against single-robot models.  Project 2 of the same week, a reproduction of DINO-WM's Wall planning with the official checkpoint, has i..."
+   "unofficial: ...fixed-checkpoint evaluation and Wilson 95 % CIs. Project 2, a reproduction of DINO-WM's Wall planning with the official checkpoint, has i..."
   ],
-  "head": " vla-two-embodiments A one-week robot-learning study on a fixed budget: free Kaggle T4 GPUs, about 30 GPU-hours, plus a laptop for code only. 1. Project 1 (main): a mini vision-language-action policy on LIBERO-Goal. It u",
-  "tier": "S",
-  "why": "unofficial, no usage"
+  "head": " Mini-VLA: one language-conditioned policy, two robots A frozen SmolVLM2-500M backbone plus an action expert trained from scratch, evaluated closed-loop in simulation on LIBERO-Goal (Franka, 7-D actions) and Meta-World M",
+  "tier": "X",
+  "why": "README does not mention the paper"
  },
  {
   "title": "DT-VLA \u4e2d\u6587\u7814\u7a76\u62a5\u544a\u4e0e\u4ea4\u4e92\u5f0f\u673a\u5668\u4eba\u6f14\u793a | Continual adaptation for vision-language-action models",
