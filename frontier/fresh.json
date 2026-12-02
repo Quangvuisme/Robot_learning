@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 15:33Z",
+ "generated": "2026-12-02 16:03Z",
  "papers": [
   {
    "id": "2612.02450",
@@ -923,7 +923,7 @@
    "cat": "cs.CV",
    "comment": "NeurIPS 2026 Evaluations and Datasets Track. Project Page: https://ryohachiuma.github.io/VESPER/",
    "hf": {
-    "up": 3,
+    "up": 4,
     "repo": null,
     "stars": null,
     "proj": "https://ryohachiuma.github.io/VESPER/"
