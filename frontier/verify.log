@@ -1,4 +1,4 @@
-Counter({'X': 110, 'L': 86, 'S': 69, 'B': 50, 'R': 5, 'A': 3})
+Counter({'X': 109, 'L': 86, 'S': 70, 'B': 51, 'R': 4, 'A': 3})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -7,7 +7,7 @@ A kimodo-policy/kimodo-policy | Kimodo-Policy: Learning Kinematic Action Mode | 
 B ryan-seungyong-lee/RoboTryOn | RoboTryOn: Synthesizing Dexterous Robot Demon | paper cited + runnable usage, no explicit 'official' claim | weights
 B jellyho/telescene | Telescene whole-body humanoid teleoperation | paper cited + runnable usage, no explicit 'official' claim | weights
 B HybridRobotics/supermimic | SuperMimic | paper cited + runnable usage, no explicit 'official' claim 
-R Motphys/Uni-SuperMimic | SuperMimic | reproduction/unofficial | weights
+B Motphys/Uni-SuperMimic | SuperMimic | paper cited + runnable usage, no explicit 'official' claim | weights
 B NVlabs/GR00T-WholeBodyControl | GR00T whole-body control | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
 B Jordanlllll/FORTH | FORTH: Grounding Tactile VLA Execution via Fo | paper cited + runnable usage, no explicit 'official' claim 
