@@ -9,7 +9,7 @@
  },
  {
   "repo": "NVlabs/GR00T-WholeBodyControl",
-  "stars": 3973,
+  "stars": 3974,
   "pushed": "2026-11-03",
   "created": "2025-11-05",
   "desc": "Welcome to GR00T Whole-Body Control (WBC)! This is a unified platform for developing and deploying advanced hu",
@@ -41,7 +41,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2177,
+  "stars": 2178,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -88,20 +88,20 @@
   "q": "vision-language-action"
  },
  {
+  "repo": "shengshu-ai/Motus2",
+  "stars": 781,
+  "pushed": "2026-11-22",
+  "created": "2026-09-11",
+  "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
+  "q": "dexterous manipulation"
+ },
+ {
   "repo": "HorizonRobotics/HoloMotion",
   "stars": 780,
   "pushed": "2026-12-02",
   "created": "2025-07-30",
   "desc": "A Foundation Model for Whole-Body Humanoid Control",
   "q": "humanoid whole-body control"
- },
- {
-  "repo": "shengshu-ai/Motus2",
-  "stars": 780,
-  "pushed": "2026-11-22",
-  "created": "2026-09-11",
-  "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
-  "q": "dexterous manipulation"
  },
  {
   "repo": "Sirui-Xu/InterMimic",
@@ -186,7 +186,7 @@
  {
   "repo": "TsinghuaC3I/HandsOn",
   "stars": 90,
-  "pushed": "2026-11-30",
+  "pushed": "2026-12-02",
   "created": "2026-10-13",
   "desc": "HandsOn: a large-scale simulation benchmark for generalizable dexterous manipulation",
   "q": "dexterous manipulation"
