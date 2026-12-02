@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 21:33Z",
+ "generated": "2026-12-02 22:04Z",
  "papers": [
   {
    "id": "2612.02450",
@@ -929,7 +929,7 @@
    "cat": "cs.CV",
    "comment": "NeurIPS 2026 Evaluations and Datasets Track. Project Page: https://ryohachiuma.github.io/VESPER/",
    "hf": {
-    "up": 4,
+    "up": 5,
     "repo": null,
     "stars": null,
     "proj": "https://ryohachiuma.github.io/VESPER/"
@@ -1161,12 +1161,6 @@
    "abstract": "Videos offer a scalable source of whole-body human-object interactions, yet visually coherent trajectories recovered from them do not guarantee successful physical execution. This gap is especially acute for articulated objects, where a humanoid must sustain contact with the correct moving link and ",
    "cat": "cs.CV",
    "comment": "23 pages, 14 figures. Project page: https://alvinyh.github.io/Art2Sim/",
-   "hf": {
-    "up": 6,
-    "repo": "https://github.com/AlvinYH/Art2Sim",
-    "stars": 11,
-    "proj": "https://alvinyh.github.io/Art2Sim/"
-   },
    "code_in_text": []
   },
   {
@@ -1195,12 +1189,6 @@
    "abstract": "Model-free reinforcement learning for perceptive legged locomotion queries the simulator up to billions of times to calculate state transitions at every time step. A world model is a learned, differentiable transition function that requires fewer simulator steps to learn, and model-based reinforceme",
    "cat": "cs.RO",
    "comment": "8 pages, 5 figures, 7 tables, Project page: https://github.com/leggedrobotics/terrain-grounded-imagination",
-   "hf": {
-    "up": 0,
-    "repo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-    "stars": 286,
-    "proj": null
-   },
    "code_in_text": [
     "https://github.com/leggedrobotics/terrain-grounded-imagination"
    ]
