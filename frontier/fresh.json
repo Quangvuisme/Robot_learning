@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 18:33Z",
+ "generated": "2026-12-02 19:33Z",
  "papers": [
   {
    "id": "2612.02450",
@@ -415,7 +415,7 @@
    "hf": {
     "up": 8,
     "repo": "https://github.com/Alice-in-oven/PoolBot",
-    "stars": 0,
+    "stars": 4,
     "proj": "https://alice-in-oven.github.io/PoolBot/"
    },
    "code_in_text": []
@@ -759,6 +759,12 @@
    "abstract": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch",
    "cat": "cs.RO",
    "comment": "18 pages, 7 figures, 16 tables. Project page: https://roboforce-ai.github.io/contact-wam/",
+   "hf": {
+    "up": 1,
+    "repo": null,
+    "stars": null,
+    "proj": "https://roboforce-ai.github.io/contact-wam/"
+   },
    "code_in_text": []
   },
   {
