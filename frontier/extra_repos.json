@@ -1043,5 +1043,10 @@
   "title": "Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction. Code coming soon.",
   "arxiv": null,
   "repo": "freejager/Ada-BFM"
+ },
+ {
+  "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies (AAAI 2027)",
+  "arxiv": null,
+  "repo": "dreamkeeperhu/Pass-Critic"
  }
 ]
