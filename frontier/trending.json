@@ -9,7 +9,7 @@
  },
  {
   "repo": "NVlabs/GR00T-WholeBodyControl",
-  "stars": 3975,
+  "stars": 3976,
   "pushed": "2026-11-03",
   "created": "2025-11-05",
   "desc": "Welcome to GR00T Whole-Body Control (WBC)! This is a unified platform for developing and deploying advanced hu",
@@ -97,7 +97,7 @@
  },
  {
   "repo": "HorizonRobotics/HoloMotion",
-  "stars": 780,
+  "stars": 782,
   "pushed": "2026-12-02",
   "created": "2025-07-30",
   "desc": "A Foundation Model for Whole-Body Humanoid Control",
