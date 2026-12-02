@@ -1,4 +1,4 @@
-Counter({'X': 104, 'L': 85, 'S': 66, 'B': 50, 'R': 5, 'A': 2})
+Counter({'X': 104, 'L': 85, 'S': 67, 'B': 50, 'R': 5, 'A': 3})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -51,6 +51,7 @@ B ToxicVulcan/NeuroTech-Robotics-Hackathon-Team-Gold-diggers | A humanoid roboti
 B AndrejOrsula/world_model | Action-conditioned world models for Rust | paper cited + runnable usage, no explicit 'official' claim | weights
 B Songyao-Jin/less-fusion-same-action | Less Fusion, Same Action: Revisiting Redundan | paper cited + runnable usage, no explicit 'official' claim | weights
 B nishant7021/world-models-in-action | world-models-in-action | paper cited + runnable usage, no explicit 'official' claim | weights
+A DhiaAlhemdani/AUTONOMOUS-HUMANOID | AUTONOMOUS-HUMANOID | paper cited + official claim + runnable usage | weights
 B shengshu-ai/Motubrain-2.0 | Motubrain 2.0: An Agentic World Action Model  | paper cited + runnable usage, no explicit 'official' claim | weights
 B Lunita44840/Robot_Humanoide | Robot_Humanoide | paper cited + runnable usage, no explicit 'official' claim 
 B FlowerNeverFade/Not-Where-You-Think | Not Where You Think: Which Steps Matter to Ro | paper cited + runnable usage, no explicit 'official' claim | weights

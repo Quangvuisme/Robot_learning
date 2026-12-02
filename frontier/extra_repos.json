@@ -1083,5 +1083,10 @@
   "title": "A ready-made Gazebo test ground for ground robots, humanoids, robot arms and drones. Drive the Rover Pro, Mini, Miti, Max and Mega through a mobility course, warehouse, apartment, farm and city; walk humanoids up stairs, ramps and through doors; pick fruit and blocks with an arm; land a drone on a marked pad. ROS 2 Jazzy + Gazebo Harmonic.",
   "arxiv": null,
   "repo": "RoverRobotics/rover_land"
+ },
+ {
+  "title": "Project website for ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models.",
+  "arxiv": null,
+  "repo": "MarkusJu233/ActRefiner-project"
  }
 ]
