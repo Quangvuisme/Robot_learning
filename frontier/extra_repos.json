@@ -1038,5 +1038,10 @@
   "title": "HumanoideR1",
   "arxiv": null,
   "repo": "Brunoide7/HumanoideR1"
+ },
+ {
+  "title": "Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction. Code coming soon.",
+  "arxiv": null,
+  "repo": "freejager/Ada-BFM"
  }
 ]

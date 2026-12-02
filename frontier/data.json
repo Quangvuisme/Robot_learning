@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 01:34Z",
+ "generated": "2026-12-02 02:04Z",
  "items": [
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
@@ -220,7 +220,7 @@
     "issues": 0,
     "pushed": "2026-11-23",
     "created": "2026-11-18",
-    "spd": 0.08,
+    "spd": 0.07,
     "license": null,
     "full": "YuhengNa/EgoLoAF"
    }
@@ -456,18 +456,7 @@
    "date": "2026-11-19",
    "url": "https://arxiv.org/abs/2611.26218",
    "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
-   "website": "https://binlee26.github.io/MixReact_Page/",
-   "gh": {
-    "official": false,
-    "stars": 0,
-    "forks": 0,
-    "issues": 0,
-    "pushed": "2026-11-23",
-    "created": "2026-11-19",
-    "spd": 0.0,
-    "license": null,
-    "full": "BinLee26/MixReact_Page"
-   }
+   "website": "https://binlee26.github.io/MixReact_Page/"
   },
   {
    "section": "Hardware Design",
@@ -721,7 +710,7 @@
     "issues": 0,
     "pushed": "2026-11-16",
     "created": "2026-11-16",
-    "spd": 1.87,
+    "spd": 1.75,
     "license": "MIT",
     "full": "Axellwppr/HITCH"
    }
@@ -740,7 +729,7 @@
     "issues": 1,
     "pushed": "2026-11-10",
     "created": "2026-11-06",
-    "spd": 0.28,
+    "spd": 0.27,
     "license": null,
     "full": "robbyant-research/DKWBC"
    }
