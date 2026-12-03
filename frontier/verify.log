@@ -1,4 +1,4 @@
-Counter({'X': 119, 'L': 86, 'S': 75, 'B': 54, 'R': 4, 'A': 3})
+Counter({'X': 120, 'L': 86, 'S': 75, 'B': 54, 'R': 4, 'A': 3})
 B AlvinYH/Art2Sim | Art2Sim: Learning Physically Executable Full- | paper cited + runnable usage, no explicit 'official' claim | weights
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
@@ -20,7 +20,7 @@ B LigphiDonk/ActMem | ActMem: From Latent Memory Reasoning to Groun | paper cite
 B starsholic/AeroRSI | AeroRSI: Recursive Self-Improvement for Aeria | paper cited + runnable usage, no explicit 'official' claim | weights
 B AIGeeksGroup/WAM-Policy | WAM-Policy: World Action Models with On-Polic | paper cited + runnable usage, no explicit 'official' claim | weights
 B zajirA1/humanoid | humanoid | paper cited + runnable usage, no explicit 'official' claim 
-B mrsssok2/humanoid | humanoid | paper cited + runnable usage, no explicit 'official' claim 
+B mrsssok2/humanoid | humanoid | paper cited + runnable usage, no explicit 'official' claim | weights
 B original-dk/compliant-humanoid | compliant-humanoid | paper cited + runnable usage, no explicit 'official' claim | weights
 B atanas1054/SmallDrive | SmallDrive: An Efficient Vision-Language-Acti | paper cited + runnable usage, no explicit 'official' claim | weights
 B ForeverBlue816/LoopQ | Quantizing in the Loop: Drift-Aware Ultra-Low | paper cited + runnable usage, no explicit 'official' claim | weights

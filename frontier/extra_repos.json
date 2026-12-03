@@ -1213,5 +1213,10 @@
   "title": "occupancy world action model for manipulation",
   "arxiv": null,
   "repo": "yanty123/voxwam"
+ },
+ {
+  "title": "Official project website for Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
+  "arxiv": null,
+  "repo": "theSleepyPig/Sight-RLT-web"
  }
 ]
