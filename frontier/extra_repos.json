@@ -1218,5 +1218,10 @@
   "title": "Official project website for Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models",
   "arxiv": null,
   "repo": "theSleepyPig/Sight-RLT-web"
+ },
+ {
+  "title": "Universal Manipulation Interface for General Humanoid Loco-manipulation",
+  "arxiv": null,
+  "repo": "LambdaHumanoid/Awesome-UMI"
  }
 ]
