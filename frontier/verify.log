@@ -1,10 +1,9 @@
-Counter({'X': 120, 'L': 87, 'S': 75, 'B': 54, 'R': 4, 'A': 3})
-B AlvinYH/Art2Sim | Art2Sim: Learning Physically Executable Full- | paper cited + runnable usage, no explicit 'official' claim | weights
-B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
+Counter({'X': 118, 'L': 87, 'S': 73, 'B': 54, 'R': 4, 'A': 3})
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
 R nico-bohlinger/xsoma | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
 A kimodo-policy/kimodo-policy | Kimodo-Policy: Learning Kinematic Action Mode | paper cited + official claim + runnable usage | weights
+B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B ryan-seungyong-lee/RoboTryOn | RoboTryOn: Synthesizing Dexterous Robot Demon | paper cited + runnable usage, no explicit 'official' claim | weights
 B jellyho/telescene | Telescene whole-body humanoid teleoperation | paper cited + runnable usage, no explicit 'official' claim | weights
 B HybridRobotics/supermimic | SuperMimic | paper cited + runnable usage, no explicit 'official' claim 
@@ -60,3 +59,4 @@ B visiondrag/vla-sim | Train, evaluate and deploy Vision-Language-Ac | paper cit
 B faresZzz/least-action-wm | Least-action planning in a mechanical JEPA wo | paper cited + runnable usage, no explicit 'official' claim 
 B Anda-he/PIVOT-CodeBase | PIVOT: Reference-Calibrated Progress from Vis | paper cited + runnable usage, no explicit 'official' claim | weights
 B Beat-in-our-hearts/EMR | EMR: Efficient and High-Fidelity Motion Retar | paper cited + runnable usage, no explicit 'official' claim 
+B theSleepyPig/Sight-RLT-web | Official project website for Sight-RLT: Contr | paper cited + runnable usage, no explicit 'official' claim 
