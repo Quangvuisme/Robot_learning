@@ -9,7 +9,7 @@
  },
  {
   "repo": "enactic/openarm",
-  "stars": 3748,
+  "stars": 3749,
   "pushed": "2026-11-30",
   "created": "2024-09-29",
   "desc": "A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments.",
@@ -33,11 +33,19 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2211,
+  "stars": 2212,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
   "q": "humanoid motion tracking"
+ },
+ {
+  "repo": "RainBowLuoCS/Gamer",
+  "stars": 1751,
+  "pushed": "2026-11-16",
+  "created": "2026-10-30",
+  "desc": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-T",
+  "q": "vision-language-action"
  },
  {
   "repo": "unitreerobotics/xr_teleoperate",
@@ -46,14 +54,6 @@
   "created": "2024-08-05",
   "desc": "This repository implements teleoperation of the Unitree humanoid robot using XR Devices.",
   "q": "humanoid teleoperation"
- },
- {
-  "repo": "RainBowLuoCS/Gamer",
-  "stars": 1748,
-  "pushed": "2026-11-16",
-  "created": "2026-10-30",
-  "desc": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-T",
-  "q": "vision-language-action"
  },
  {
   "repo": "DravenALG/awesome-vla-wam",
@@ -65,7 +65,7 @@
  },
  {
   "repo": "Robbyant/lingbot-touch",
-  "stars": 931,
+  "stars": 932,
   "pushed": "2026-11-11",
   "created": "2026-11-09",
   "desc": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
