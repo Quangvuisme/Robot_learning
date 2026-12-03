@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 18:03Z",
+ "generated": "2026-12-03 18:33Z",
  "papers": [
   {
    "id": "2612.04362",
@@ -15,7 +15,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 159,
+    "up": 162,
     "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
     "stars": 46,
     "proj": "https://embodiverse.github.io"
@@ -1115,7 +1115,7 @@
    "hf": {
     "up": 30,
     "repo": "https://github.com/Lexie-YU/LeanWAM",
-    "stars": 24,
+    "stars": 25,
     "proj": "https://lexie-yu.github.io/LeanWAM_project_page/"
    },
    "code_in_text": [
