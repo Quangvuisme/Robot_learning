@@ -1,9 +1,10 @@
-Counter({'X': 113, 'L': 86, 'S': 71, 'B': 53, 'R': 4, 'A': 3})
+Counter({'X': 115, 'L': 86, 'S': 74, 'B': 54, 'R': 4, 'A': 3})
+B AlvinYH/Art2Sim | Art2Sim: Learning Physically Executable Full- | paper cited + runnable usage, no explicit 'official' claim | weights
+B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
 R nico-bohlinger/xsoma | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
 A kimodo-policy/kimodo-policy | Kimodo-Policy: Learning Kinematic Action Mode | paper cited + official claim + runnable usage | weights
-B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B ryan-seungyong-lee/RoboTryOn | RoboTryOn: Synthesizing Dexterous Robot Demon | paper cited + runnable usage, no explicit 'official' claim | weights
 B jellyho/telescene | Telescene whole-body humanoid teleoperation | paper cited + runnable usage, no explicit 'official' claim | weights
 B HybridRobotics/supermimic | SuperMimic | paper cited + runnable usage, no explicit 'official' claim 
@@ -58,4 +59,4 @@ B FlowerNeverFade/Not-Where-You-Think | Not Where You Think: Which Steps Matter 
 A dreamkeeperhu/Pass-Critic | Pass-Critic: A Phase-Semantic Critic with Onl | paper cited + official claim + runnable usage | weights
 B visiondrag/vla-sim | Train, evaluate and deploy Vision-Language-Ac | paper cited + runnable usage, no explicit 'official' claim | weights
 B faresZzz/least-action-wm | Least-action planning in a mechanical JEPA wo | paper cited + runnable usage, no explicit 'official' claim 
-B Anda-he/PIVOT-Web | PIVOT: Reference-Calibrated Progress from Vis | paper cited + runnable usage, no explicit 'official' claim | weights
+B Anda-he/PIVOT-CodeBase | PIVOT: Reference-Calibrated Progress from Vis | paper cited + runnable usage, no explicit 'official' claim | weights
