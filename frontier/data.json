@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 14:35Z",
+ "generated": "2026-12-03 15:04Z",
  "items": [
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
@@ -43,7 +43,18 @@
    "venue": "arXiv",
    "date": "2026-12-02",
    "url": "https://arxiv.org/abs/2612.03074",
-   "title": "SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain"
+   "title": "SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain",
+   "gh": {
+    "official": false,
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "pushed": "2026-12-02",
+    "created": "2026-12-02",
+    "spd": 0.0,
+    "license": "MIT",
+    "full": "aneeshc12/SplatSlopes"
+   }
   },
   {
    "section": "Hardware Design",
@@ -112,6 +123,24 @@
    "date": "2026-12-01",
    "url": "https://arxiv.org/abs/2612.01678",
    "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation"
+  },
+  {
+   "section": "Physics-Based Character Animation",
+   "venue": "arXiv",
+   "date": "2026-11-30",
+   "url": "https://arxiv.org/abs/2611.41803",
+   "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+   "gh": {
+    "official": false,
+    "stars": 12,
+    "forks": 0,
+    "issues": 1,
+    "pushed": "2026-12-01",
+    "created": "2026-11-26",
+    "spd": 1.71,
+    "license": "MIT",
+    "full": "AlvinYH/Art2Sim"
+   }
   },
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
@@ -206,13 +235,6 @@
    "date": "2026-11-30",
    "url": "https://arxiv.org/abs/2612.00551",
    "title": "Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot"
-  },
-  {
-   "section": "Physics-Based Character Animation",
-   "venue": "arXiv",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41803",
-   "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors"
   },
   {
    "section": "Physics-Based Character Animation",
@@ -682,7 +704,18 @@
    "date": "2026-11-19",
    "url": "https://arxiv.org/abs/2611.26218",
    "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
-   "website": "https://binlee26.github.io/MixReact_Page/"
+   "website": "https://binlee26.github.io/MixReact_Page/",
+   "gh": {
+    "official": false,
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "pushed": "2026-11-23",
+    "created": "2026-11-19",
+    "spd": 0.0,
+    "license": null,
+    "full": "BinLee26/MixReact_Page"
+   }
   },
   {
    "section": "Hardware Design",
@@ -924,6 +957,63 @@
   },
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-01",
+   "url": "https://arxiv.org/abs/2611.08039",
+   "title": "HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness",
+   "website": "https://hitch.axell.top/",
+   "gh": {
+    "official": false,
+    "stars": 31,
+    "forks": 4,
+    "issues": 0,
+    "pushed": "2026-11-16",
+    "created": "2026-11-16",
+    "spd": 1.82,
+    "license": "MIT",
+    "full": "Axellwppr/HITCH"
+   }
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-01",
+   "url": "https://arxiv.org/abs/2611.09605",
+   "title": "DKWBC: Decoupling Motion Tracking and Balancing for Humanoid Whole-Body Control",
+   "website": "https://robbyant-research.github.io/DKWBC/",
+   "gh": {
+    "official": false,
+    "stars": 7,
+    "forks": 0,
+    "issues": 1,
+    "pushed": "2026-11-10",
+    "created": "2026-11-06",
+    "spd": 0.26,
+    "license": null,
+    "full": "robbyant-research/DKWBC"
+   }
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-11-01",
+   "url": "https://arxiv.org/abs/2611.09266",
+   "title": "SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References",
+   "website": "https://tianshuwu.github.io/sugarv2-humanoid/",
+   "gh": {
+    "official": false,
+    "stars": 1,
+    "forks": 0,
+    "issues": 0,
+    "pushed": "2026-11-26",
+    "created": "2026-11-05",
+    "spd": 0.04,
+    "license": null,
+    "full": "tianshuwu/sugarv2-humanoid"
+   }
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
    "venue": "CoRL",
    "date": "2026-11-01",
    "url": "https://openreview.net/forum?id=93leGzRaPV",
@@ -998,33 +1088,9 @@
    "section": "Loco-Manipulation and Whole-Body-Control",
    "venue": "arXiv",
    "date": "2026-11-01",
-   "url": "https://arxiv.org/abs/2611.09605",
-   "title": "DKWBC: Decoupling Motion Tracking and Balancing for Humanoid Whole-Body Control",
-   "website": "https://robbyant-research.github.io/DKWBC/"
-  },
-  {
-   "section": "Loco-Manipulation and Whole-Body-Control",
-   "venue": "arXiv",
-   "date": "2026-11-01",
-   "url": "https://arxiv.org/abs/2611.09266",
-   "title": "SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References",
-   "website": "https://tianshuwu.github.io/sugarv2-humanoid/"
-  },
-  {
-   "section": "Loco-Manipulation and Whole-Body-Control",
-   "venue": "arXiv",
-   "date": "2026-11-01",
    "url": "https://arxiv.org/abs/2611.08664",
    "title": "ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing",
    "website": "https://roboforpc.github.io/"
-  },
-  {
-   "section": "Loco-Manipulation and Whole-Body-Control",
-   "venue": "arXiv",
-   "date": "2026-11-01",
-   "url": "https://arxiv.org/abs/2611.08039",
-   "title": "HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness",
-   "website": "https://hitch.axell.top/"
   },
   {
    "section": "Loco-Manipulation and Whole-Body-Control",

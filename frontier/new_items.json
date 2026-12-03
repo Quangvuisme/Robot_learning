@@ -1,4 +1,25 @@
 {
  "papers": [],
- "repos": []
+ "repos": [
+  {
+   "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+   "arxiv": null,
+   "repo": "BofangJia/SIP",
+   "id_in_readme": false,
+   "title_in_readme": true,
+   "name_in_readme": true,
+   "official_claim": true,
+   "unofficial_claim": false,
+   "coming_soon": false,
+   "usage": true,
+   "weights": true,
+   "len": 7463,
+   "evidence": [
+    "official: ...<sup>\u2020</sup>Project Lead, <sup>\u2709</sup>Corresponding Author  Official implementation of **[Aligning Imagination to Action: Self-Imagination Post..."
+   ],
+   "head": " Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models Bofang Jia1\u2020, Xinyang Song1, Runxu He1, Wei Xiao2, Fengyin Ke1, Haichao Liu1, Qi Zhang1, Bairan Zhang1, Zhenyu Wu3, Peizhi Tang1, Mi",
+   "tier": "A",
+   "why": "paper cited + official claim + runnable usage"
+  }
+ ]
 }

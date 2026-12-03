@@ -1243,5 +1243,10 @@
   "title": "humanoid-walker",
   "arxiv": null,
   "repo": "praptisanghi/humanoid-walker"
+ },
+ {
+  "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+  "arxiv": null,
+  "repo": "BofangJia/SIP"
  }
 ]
