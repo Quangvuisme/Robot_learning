@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 06:04Z",
+ "generated": "2026-12-03 06:33Z",
  "papers": [
   {
    "id": "2612.04362",
@@ -1095,7 +1095,7 @@
    "cat": "cs.CV",
    "comment": "Work in progress, code is available at https://github.com/Lexie-YU/LeanWAM",
    "hf": {
-    "up": 28,
+    "up": 29,
     "repo": "https://github.com/Lexie-YU/LeanWAM",
     "stars": 24,
     "proj": "https://lexie-yu.github.io/LeanWAM_project_page/"

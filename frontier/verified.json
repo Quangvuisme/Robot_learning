@@ -3408,18 +3408,18 @@
   "arxiv": null,
   "repo": "lksk-bit/legged-manipulation_unilab-2PWBC",
   "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
+  "title_in_readme": false,
+  "name_in_readme": false,
   "official_claim": false,
   "unofficial_claim": false,
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 6379,
+  "len": 8993,
   "evidence": [],
-  "head": " 2PWBC \u00b7 Whole-Body Control on UniLab 2PWBC (2 Policy Whole-Body Control) coordinates locomotion and manipulation for Go2 and L1-W robots equipped with Airbot arms. In MuJoCo, the robots track end-effector targets while ",
-  "tier": "B",
-  "why": "paper cited + runnable usage, no explicit 'official' claim"
+  "head": " Whole-Body Control for Loco-Manipulation on UniLab The Go2 quadruped and the L1-W wheeled quadruped coordinate base motion with their Airbot arms to track end-effector targets while moving in any planar direction. The l",
+  "tier": "X",
+  "why": "README does not mention the paper"
  },
  {
   "title": "Agentic World Action Model for Embodied Intelligence",
@@ -4057,19 +4057,8 @@
   "title": "MOZI is an open-source repository focused on reinforcement and imitation learning for desktop bipedal humanoid robots. It supports offline simulation and motion retargeting, bridging simulation-to-reality deployment for humanoid robot algorithm development.",
   "arxiv": null,
   "repo": "Soarfy/mozi_rl",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": true,
-  "len": 9437,
-  "evidence": [],
-  "head": " MOZI \u00b7 Reinforcement Learning English(README.md) \u4e2d\u6587(docs/zh/\u7d22\u5f15.md) Local training in this fork See the Windows / WSL2 setup and 3D viewer guide(LOCAL_RUN_zh.md), batch training results(training_results/2026-12-01/README",
   "tier": "X",
-  "why": "README does not mention the paper"
+  "why": "no README or private"
  },
  {
   "title": "Inspect Robots adapters for AgiBot A2 humanoids driven by GO-1 or openpi policy servers",
@@ -5843,7 +5832,7 @@
   "coming_soon": true,
   "usage": true,
   "weights": false,
-  "len": 6537,
+  "len": 6538,
   "evidence": [
    "soon: ...ve is kept current on the project page.</sub>  ## Citation  Coming soon.  ## Acknowledgements  Every optimization runs on [frax](ht..."
   ],
@@ -5888,5 +5877,12 @@
   "head": " Fast TD3-Based Dynamic Stair Locomotion and Whole-Body Stability Control for the Unitree G1 Humanoid Robot by Salar Mokhtari Laleh Demo video Video: https://youtu.be/ex4oP5zhIZI A simulated Unitree G1 humanoid learns, w",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "occupancy world action model for manipulation",
+  "arxiv": null,
+  "repo": "yanty123/voxwam",
+  "tier": "X",
+  "why": "no README or private"
  }
 ]
