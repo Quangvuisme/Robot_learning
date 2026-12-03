@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 05:03Z",
+ "generated": "2026-12-03 05:33Z",
  "papers": [
   {
    "id": "2612.04362",
@@ -1097,7 +1097,7 @@
    "hf": {
     "up": 28,
     "repo": "https://github.com/Lexie-YU/LeanWAM",
-    "stars": 23,
+    "stars": 24,
     "proj": "https://lexie-yu.github.io/LeanWAM_project_page/"
    },
    "code_in_text": [

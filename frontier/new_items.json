@@ -1,20 +1,4 @@
 {
- "papers": [
-  {
-   "id": "2612.04352",
-   "title": "Praxis-1: From Video Pretraining to Robot Control",
-   "date": "2026-12-02",
-   "authors": [
-    "Aarush Gupta",
-    "Anastasis Germanidis",
-    "Andy Chen",
-    "Anton Pankratov"
-   ],
-   "abstract": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future the model imagines. To locate the remaining error, w",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  }
- ],
+ "papers": [],
  "repos": []
 }
