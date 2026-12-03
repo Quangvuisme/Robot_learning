@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 03:05Z",
+ "generated": "2026-12-03 03:33Z",
  "papers": [
   {
    "id": "2612.03631",
@@ -101,6 +101,12 @@
    "abstract": "World action models (WAMs) have demonstrated promising capabilities in robotic manipulation, yet their limited access to historical observations hinders performance on memory-dependent tasks. Retaining extensive history incurs substantial computational costs, while aggressive compression risks disca",
    "cat": "cs.RO",
    "comment": "Project website: https://thu-wangmx.github.io/MemE-WAM/",
+   "hf": {
+    "up": 1,
+    "repo": null,
+    "stars": null,
+    "proj": "https://thu-wangmx.github.io/MemE-WAM/"
+   },
    "code_in_text": []
   },
   {
@@ -296,6 +302,61 @@
    "abstract": "Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require task-specific enginee",
    "cat": "cs.RO",
    "comment": "Project page: https://dexunison.github.io/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03156",
+   "title": "EventBridgeVLM: Always-On Events, On-Demand RGB for Efficient Video-Language Understanding",
+   "date": "2026-12-02",
+   "authors": [
+    "Hongbo Lan",
+    "Junbo Li",
+    "Jiaying Du",
+    "Zhenlin An"
+   ],
+   "abstract": "Future personal agents will rely on battery-powered edge devices to capture visual input and on vision-language models (VLMs) to interpret these visual signals. Most methods for improving video-VLM efficiency reduce the visual tokens the VLM processes after RGB capture. However, the edge device stil",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03153",
+   "title": "BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments",
+   "date": "2026-12-02",
+   "authors": [
+    "Vignesh Rajagopal",
+    "Rohan Chandra"
+   ],
+   "abstract": "A typical approach to robot locomotion in highly unstructured environments is to retrain (or finetune) them for every scenario. Retraining, however, is not always possible or even successful. This is because even though retraining manages to bridge the sim2real gap which helps address robustness and",
+   "cat": "cs.RO",
+   "comment": "16 pages, 7 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03110",
+   "title": "InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems",
+   "date": "2026-12-02",
+   "authors": [
+    "Haotian Zhou"
+   ],
+   "abstract": "Vision-language-action (VLA) models are moving from single-robot control to teams of embodied agents that share a workspace, observe one another, and coordinate over long horizons. This shift creates a new attack surface: a victim observes teammates whose articulated activities may serve as visual t",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03099",
+   "title": "Wander-VAG: Unified Video-Action-Geometry World Modeling for Causal Panoramic Exploration",
+   "date": "2026-12-02",
+   "authors": [
+    "Dongli Wu",
+    "Yinrui Ren",
+    "Jing OU",
+    "Hongye Hou"
+   ],
+   "abstract": "Panoramic exploration predicts future 360-degree observations as the camera moves through a scene. It requires appearance, motion, and structure to remain coherent over the equirectangular projection (ERP) sphere. Existing panoramic generators treat camera trajectories as external controls, predicti",
+   "cat": "cs.CV",
+   "comment": "",
    "code_in_text": []
   },
   {
@@ -578,8 +639,10 @@
    ],
    "abstract": "MeanFlow learns the average velocity of a flow over a time interval, which lets a generative model cross the interval in one network evaluation. The average is only the zeroth temporal moment of the velocity: two intervals can share it while the velocity inside behaves very differently, and that beh",
    "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
+   "comment": "11 pages, 1 figure, 3 tables. v2: added CIFAR-10 results. Code: https://github.com/Venky14062001/AdaptiveMeanFlow",
+   "code_in_text": [
+    "https://github.com/Venky14062001/AdaptiveMeanFlow"
+   ]
   },
   {
    "id": "2612.02556",
@@ -1193,7 +1256,7 @@
    ],
    "abstract": "World action models (WAMs) provide a promising learning paradigm for robotic manipulation by jointly modeling future observations and robot actions. However, most existing methods operate in 2D image spaces, making it difficult to explicitly capture spatial scene dynamics, maintain cross-view geomet",
    "cat": "cs.RO",
-   "comment": "CoRL 2026, Project website: \\url{https://xyz1206.github.io/GSWAM/",
+   "comment": "CoRL 2026, Project page: https://xyz1206.github.io/GSWAM/",
    "code_in_text": []
   },
   {
@@ -1755,63 +1818,6 @@
    "abstract": "Changing a robot's gripper can reduce manipulation success even when the task stays the same. We tested public checkpoints from five vision-language-action (VLA) policies in LIBERO simulation. Swapping the gripper's appearance and its physics separately revealed which change caused the larger loss f",
    "cat": "cs.RO",
    "comment": "9 pages. Supplementary material and correction-experiment data and code are included as ancillary files",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41707",
-   "title": "Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity",
-   "date": "2026-11-30",
-   "authors": [
-    "Akash Kumar",
-    "Jagadeesh Kadiyam"
-   ],
-   "abstract": "Legged robots that walk on the seabed and cross the shoreline must work with joint actuators sized for both media, yet the loads a leg meets in water and on land are rarely compared under identical conditions. This paper presents a simulation framework in which the same three-joint quadruped leg, wi",
-   "cat": "cs.RO",
-   "comment": "7 pages, 4 figures, Conference paper",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41697",
-   "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
-   "date": "2026-11-30",
-   "authors": [
-    "Yutian Zhang",
-    "Siyuan Ma",
-    "Runhan Huang",
-    "Hanyu Zhu"
-   ],
-   "abstract": "Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across deployments, anticipating the physical cons",
-   "cat": "cs.RO",
-   "comment": "21 pages, 5 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41679",
-   "title": "Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals",
-   "date": "2026-11-30",
-   "authors": [
-    "Aditya Parameshwaran",
-    "Nianyi Li",
-    "Yue Wang"
-   ],
-   "abstract": "Vision-language-action (VLA) policies are developed mostly in quasi-static scenes and degrade sharply once the target object moves. The action chunks that realize the same grasp differ for every object velocity, and standard fine-tuning leaves the policy to learn this dependence from limited motion ",
-   "cat": "cs.RO",
-   "comment": "18 pages, 6 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41672",
-   "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
-   "date": "2026-11-30",
-   "authors": [
-    "Jiaqi Li",
-    "Guangming Wang",
-    "Shuntian Zheng",
-    "Zitong Zhang"
-   ],
-   "abstract": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost.",
-   "cat": "cs.RO",
-   "comment": "",
    "code_in_text": []
   }
  ]

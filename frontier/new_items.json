@@ -1,215 +1,51 @@
 {
  "papers": [
   {
-   "id": "2612.03534",
-   "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+   "id": "2612.03153",
+   "title": "BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments",
    "date": "2026-12-02",
    "authors": [
-    "Ji Woong Kim",
-    "Ke Wang",
-    "Ajay Sridhar",
-    "Aneesh Muppidi"
+    "Vignesh Rajagopal",
+    "Rohan Chandra"
    ],
-   "abstract": "Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames. We present LongContextVLA, a VLA model that reasons over hundreds of past images while maintaining real-time inference speed. Built on Qwen",
+   "abstract": "A typical approach to robot locomotion in highly unstructured environments is to retrain (or finetune) them for every scenario. Retraining, however, is not always possible or even successful. This is because even though retraining manages to bridge the sim2real gap which helps address robustness and",
+   "cat": "cs.RO",
+   "comment": "16 pages, 7 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03110",
+   "title": "InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems",
+   "date": "2026-12-02",
+   "authors": [
+    "Haotian Zhou"
+   ],
+   "abstract": "Vision-language-action (VLA) models are moving from single-robot control to teams of embodied agents that share a workspace, observe one another, and coordinate over long horizons. This shift creates a new attack surface: a victim observes teammates whose articulated activities may serve as visual t",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03522",
-   "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Lufang Chiang",
-    "Yu-Cheng Lin",
-    "Kang-Shuo Li",
-    "Chi-Pin Huang"
-   ],
-   "abstract": "Long-horizon memory-dependent manipulation requires Vision-Language-Action (VLA) models to remember past observations and executed actions. While existing methods attach a memory module to maintain visual history, adding more frames to their memory state increases computation and storage overhead wi",
-   "cat": "cs.CV",
-   "comment": "Project page: https://lexvvcy.github.io/SnapAct/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03472",
-   "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
-   "date": "2026-12-02",
-   "authors": [
-    "Jianjie Fang",
-    "Ziyou Wang",
-    "Yichun Zheng",
-    "Zhaolu Wang"
-   ],
-   "abstract": "Vision-language-action (VLA) and world-action model (WAM) policies can fail at familiar tasks when lighting, sensor noise, object color, or workspace texture changes. Collecting action-labeled trajectories and retraining policies across visual conditions is time-consuming. Even a policy trained on i",
-   "cat": "cs.AI",
-   "comment": "21 pages, 8 figures, 13 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03426",
-   "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
-   "date": "2026-12-02",
-   "authors": [
-    "Mingxin Wang",
-    "Enyi Wang",
-    "Yikun Wang",
-    "Haoning Wu"
-   ],
-   "abstract": "World action models (WAMs) have demonstrated promising capabilities in robotic manipulation, yet their limited access to historical observations hinders performance on memory-dependent tasks. Retaining extensive history incurs substantial computational costs, while aggressive compression risks disca",
-   "cat": "cs.RO",
-   "comment": "Project website: https://thu-wangmx.github.io/MemE-WAM/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03374",
-   "title": "UA-WAM: Unified Action Representation For World Action Model",
-   "date": "2026-12-02",
-   "authors": [
-    "Dong Fang",
-    "Youjun Wu",
-    "Feixuan Huang",
-    "Yuxiang Gao"
-   ],
-   "abstract": "Learning dexterous manipulation with world action models (WAMs) is limited by the scarcity of dexterous-hand data and their fragmentation across hardware designs, which hinder joint training across embodiments. We present UA-WAM, a WAM framework with an explicit, unified action representation for he",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03337",
-   "title": "AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight",
-   "date": "2026-12-02",
-   "authors": [
-    "Kaibo Yang",
-    "Enze Zhu",
-    "Xuyang Li",
-    "Wenxiang Huo"
-   ],
-   "abstract": "Language-guided fine-grained UAV flight requires translating short instructions and egocentric observations into continuous, precise low-level flight actions. Vision-language-action (VLA) models offer an end-to-end framework by jointly modeling visual observations, language instructions, and control",
-   "cat": "cs.RO",
-   "comment": "9 pages, 6 figures, 3 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03325",
-   "title": "Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Xiwen Chen",
-    "Zelin Li",
-    "Zhiruo Zhou",
-    "Chenwei Wang"
-   ],
-   "abstract": "Physical AI needs models that turn language into precise physical action. Yet embodied vision-language models and vision-language-action (VLA) models often express spatial grounding as autoregressive text coordinates, which must be generated number by number and parsed back into pixels, or as opaque",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03293",
-   "title": "RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Shijie Zhou",
-    "Zhuoxin Liu",
-    "Bin Zhu",
-    "Jingjing Chen"
-   ],
-   "abstract": "Vision-language-action (VLA) models have achieved strong performance in robotic manipulation, yet adapting them to new tasks remains constrained by costly real-world demonstrations. We introduce trajectory-compatible instruction generalization, leveraging knowledge-rich image editing foundation mode",
-   "cat": "cs.RO",
-   "comment": "15 pages, 7 figures, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03218",
-   "title": "Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation",
-   "date": "2026-12-02",
-   "authors": [
-    "Mengfan Liu",
-    "Dianyu Yin",
-    "Bi-Ke Zhu",
-    "Sichen Wu"
-   ],
-   "abstract": "Effective use of force feedback is essential for reliable humanoid manipulation under uncertain interaction conditions. However, existing methods often use raw force inputs or focus on force constraints, but rarely extract task-agnostic, explicitly supervised force semantics. To address this limitat",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03212",
-   "title": "Not Where You Think: Which Steps Matter to Robot Policies",
-   "date": "2026-12-02",
-   "authors": [
-    "Haoyun Yang",
-    "Ziheng Huang",
-    "Ruixi Zhou",
-    "Junhao Wu"
-   ],
-   "abstract": "A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object and releasing it. We test it for closed-loop vision-language-action models and world action models with two measures at each phase of an episode. Breaking measures what an error cos",
-   "cat": "cs.RO",
-   "comment": "79 pages, 10 figures, 46 tables; supplementary material included. Project page: https://not-where-you-think.github.io/ Code: https://github.com/FlowerNeverFade/Not-Where-You-Think",
-   "code_in_text": [
-    "https://github.com/FlowerNeverFade/Not-Where-You-Think"
-   ]
-  },
-  {
-   "id": "2612.03209",
-   "title": "AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Sehee Kweon",
-    "Wooyul Jung",
-    "Geunhee Kim",
-    "Donghwa Kang"
-   ],
-   "abstract": "Recent work has explored augmenting Vision-Language-Action (VLA) models with Chain-of-Thought (CoT) reasoning to improve robotic manipulation by generating intermediate deliberative representations prior to action prediction. While CoT can improve task performance, it also introduces significant inf",
-   "cat": "cs.RO",
-   "comment": "Accepted at the CoRL 2026 Workshop on Modeling Uncertainty in Robotic World Models. 9 pages, 3 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03186",
-   "title": "Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Takumi Majima",
-    "Takayuki Nishio"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models are too large to run continuously on a mobile robot, which makes split inference attractive: the robot keeps the vision encoder and offloads the large language model (LLM) and action head to an edge server. In this split, the vision tokens produced on the robot mu",
-   "cat": "cs.RO",
-   "comment": "6 pages, 5 figures. Submitted to IEEE ICC 2027",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03166",
-   "title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots",
-   "date": "2026-12-02",
-   "authors": [
-    "Kenya Mori",
-    "Shoichi Matsuda",
-    "Taiki Ishigaki",
-    "Mehdi Benallegue"
-   ],
-   "abstract": "Linkage mechanisms are commonly incorporated into humanoid robots to improve their motion capabilities. Although these mechanisms contribute to reducing distal inertia, they also make torque transmission from the actuators to the joints state-dependent. These state-dependent variations may introduce",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03165",
-   "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
-   "date": "2026-12-02",
-   "authors": [
-    "Zhongjin Luo",
-    "Haiyang Sun",
-    "Naiyu Fang",
-    "Zhenwei Wu"
-   ],
-   "abstract": "Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require task-specific enginee",
-   "cat": "cs.RO",
-   "comment": "Project page: https://dexunison.github.io/",
    "code_in_text": []
   }
  ],
- "repos": []
+ "repos": [
+  {
+   "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+   "arxiv": null,
+   "repo": "Beat-in-our-hearts/EMR",
+   "id_in_readme": false,
+   "title_in_readme": true,
+   "name_in_readme": false,
+   "official_claim": false,
+   "unofficial_claim": false,
+   "coming_soon": true,
+   "usage": true,
+   "weights": false,
+   "len": 6537,
+   "evidence": [
+    "soon: ...ve is kept current on the project page.</sub>  ## Citation  Coming soon.  ## Acknowledgements  Every optimization runs on [frax](ht..."
+   ],
+   "head": " EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands arXiv() Project Page GitHub stars License(LICENSE) EMR retargets human motion to robots, kinematically, for three tasks: - Locomotion",
+   "tier": "B",
+   "why": "paper cited + runnable usage, no explicit 'official' claim"
+  }
+ ]
 }

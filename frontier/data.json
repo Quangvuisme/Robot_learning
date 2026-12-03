@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 03:06Z",
+ "generated": "2026-12-03 03:33Z",
  "items": [
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
@@ -61,6 +61,24 @@
    "date": "2026-12-01",
    "url": "https://arxiv.org/abs/2612.01678",
    "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation"
+  },
+  {
+   "section": "Physics-Based Character Animation",
+   "venue": "arXiv",
+   "date": "2026-11-30",
+   "url": "https://arxiv.org/abs/2611.41803",
+   "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+   "gh": {
+    "official": false,
+    "stars": 12,
+    "forks": 0,
+    "issues": 1,
+    "pushed": "2026-12-01",
+    "created": "2026-11-26",
+    "spd": 1.71,
+    "license": "MIT",
+    "full": "AlvinYH/Art2Sim"
+   }
   },
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
@@ -155,13 +173,6 @@
    "date": "2026-11-30",
    "url": "https://arxiv.org/abs/2612.00551",
    "title": "Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot"
-  },
-  {
-   "section": "Physics-Based Character Animation",
-   "venue": "arXiv",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41803",
-   "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors"
   },
   {
    "section": "Physics-Based Character Animation",
@@ -631,7 +642,18 @@
    "date": "2026-11-19",
    "url": "https://arxiv.org/abs/2611.26218",
    "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
-   "website": "https://binlee26.github.io/MixReact_Page/"
+   "website": "https://binlee26.github.io/MixReact_Page/",
+   "gh": {
+    "official": false,
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "pushed": "2026-11-23",
+    "created": "2026-11-19",
+    "spd": 0.0,
+    "license": null,
+    "full": "BinLee26/MixReact_Page"
+   }
   },
   {
    "section": "Hardware Design",

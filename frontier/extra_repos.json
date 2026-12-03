@@ -1193,5 +1193,10 @@
   "title": "Paper: When the Camera Fails, Dream What It Should See: World-Model Camera Repair for Vision-Language-Action Policies (DreamRepair)",
   "arxiv": null,
   "repo": "kkt94/DreamRepair"
+ },
+ {
+  "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+  "arxiv": null,
+  "repo": "Beat-in-our-hearts/EMR"
  }
 ]
