@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 04:04Z",
+ "generated": "2026-12-03 04:34Z",
  "papers": [
   {
    "id": "2612.04174",
@@ -107,6 +107,21 @@
    "code_in_text": []
   },
   {
+   "id": "2612.03897",
+   "title": "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models",
+   "date": "2026-12-02",
+   "authors": [
+    "Xuan Dong",
+    "Zhe Han",
+    "Tianhao Niu",
+    "Qingfu Zhu"
+   ],
+   "abstract": "Vision-Language-Action (VLA) models map visual observations and language instructions into executable robot actions. Recent progress has mainly strengthened the underlying policy through larger models, broader data, stronger pretraining, and more expressive action representations. However, reliable ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
    "id": "2612.03855",
    "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
    "date": "2026-12-02",
@@ -117,6 +132,21 @@
    "abstract": "Flow-based Vision-Language-Action (VLA) policies generate actions with flow matching, yet their vanilla sampling remains sensitive to variations in instructions, robot states, and observations, often yielding suboptimal actions. Image generators faced the same limitation, which inference-time guidan",
    "cat": "cs.LG",
    "comment": "24 pages, 6 figures, 5 tables in the main text",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03827",
+   "title": "Action from a Reference Image",
+   "date": "2026-12-02",
+   "authors": [
+    "Yuhan Qi",
+    "Chiacheng Chang",
+    "Shijie Zhang",
+    "Ruoxi Du"
+   ],
+   "abstract": "Natural language alone is often insufficient to precisely specify embodied tasks, especially operations such as excavation that lack well-defined target objects. To address this limitation, we employ reference images as a versatile prompting modality for specifying spatial regions, objects, and sema",
+   "cat": "cs.RO",
+   "comment": "Yuhan Qi, Chiacheng Chang, Shijie Zhang, and Ruoxi Du contributed equally and share first authorship. Shijie Zhang and Lanjun Wang are the corresponding authors",
    "code_in_text": []
   },
   {
@@ -150,6 +180,21 @@
    "code_in_text": []
   },
   {
+   "id": "2612.03768",
+   "title": "Action-aware visual steering for world-action models",
+   "date": "2026-12-02",
+   "authors": [
+    "Guofeng Mei",
+    "Zanxi Ruan",
+    "Qinfeng Xiao",
+    "Jaime Corsetti"
+   ],
+   "abstract": "World-action models (WAMs) couple future visual prediction with robot control, but often encode the current observation with a frozen, instruction-independent visual encoder. Action instruction conditioning interprets the resulting tokens but does not adapt the encoder's intermediate representations",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
    "id": "2612.03747",
    "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
    "date": "2026-12-02",
@@ -162,6 +207,49 @@
    "abstract": "Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domain randomization and actuator modeling. Most such deployments use commercial humanoids that ship with firmware and reference traini",
    "cat": "cs.RO",
    "comment": "8 pages, 7 figures, 3 tables. Submitted to IEEE Robotics and Automation Letters (RA-L)",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03677",
+   "title": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
+   "date": "2026-12-02",
+   "authors": [
+    "Shubham Bhardwaj",
+    "Chandrajit Bajaj"
+   ],
+   "abstract": "Predicting how a physical system behaves after a structural change, such as wiring a new generator into a power grid or reusing a leg model on another robot, is hard because the proposed configuration has no training data and testing it directly risks failure. We introduce C-PHAST, a compositional p",
+   "cat": "cs.LG",
+   "comment": "116 pages (33 pages main text + references, 83 pages appendices), 18 figures. Project page with 3D rollout videos and interactive demos: https://shubham-bhardwaj.com/cphast/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03667",
+   "title": "WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning",
+   "date": "2026-12-02",
+   "authors": [
+    "Liyou Zhou",
+    "Omar Faris",
+    "Sebastian Pattinson",
+    "Fulvio Forni"
+   ],
+   "abstract": "Teleoperation of robot arms is the backbone of dataset collection for imitation learning methods. Existing human-to-robot teleoperation solutions typically rely on mapping the human hand pose to the robot end-effector, rendering them ineffective for whole-arm teleoperation of redundant robot arms wh",
+   "cat": "cs.RO",
+   "comment": "8 pages, 10 figures, 3 tables. Submitted to IEEE RA-L. Project website and open-source code: https://cam-cambridge.github.io/warm-t-website",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03665",
+   "title": "Noise-Space Safety Corrector for Vision-Language-Action Models",
+   "date": "2026-12-02",
+   "authors": [
+    "Dohyun Kim",
+    "Kyungyoon Jung",
+    "Hyeongyu Kang",
+    "Taeyoung Yun"
+   ],
+   "abstract": "Vision-Language-Action (VLA) models have demonstrated strong generalization capabilities across diverse robotic manipulation tasks. However, physical deployment of these models requires satisfying safety constraints while retaining task performance. Existing approaches enforce safety by correcting a",
+   "cat": "cs.RO",
+   "comment": "33 pages",
    "code_in_text": []
   },
   {
@@ -878,10 +966,10 @@
    "title": "Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain",
    "date": "2026-12-01",
    "authors": [
-    "Lee Seokju",
-    "Lim Jeonghyeok",
-    "Lee Jeongtae",
-    "Lee Byungwook"
+    "Seokju Lee",
+    "Jeonghyeok Lim",
+    "Jeongtae Lee",
+    "Byungwook Lee"
    ],
    "abstract": "This letter proposes Persistent Belief Filtering (PBF) for humanoid locomotion over structured terrains, such as regular staircases and continuous slopes, without relying on exteroceptive sensors. Existing proprioceptive locomotion methods leverage observation histories to infer terrain information ",
    "cat": "cs.RO",
@@ -1734,93 +1822,6 @@
    "abstract": "Humans coordinate multiple fingers during manip- ulation while distinguishing self-generated touch from object contact. Robots often avoid self-contact, limiting dexterity. Inspired by sensory attenuation, we propose M-TaSA, which separates self-touch learning from task learning to support multi-fin",
    "cat": "cs.RO",
    "comment": "12 pages, 18 figures, submitted to T-RO",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00757",
-   "title": "FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization",
-   "date": "2026-12-01",
-   "authors": [
-    "Ram Vasudevan",
-    "Ryan Tsai",
-    "Seth Isaacson",
-    "Cesar E. Ramos Chuquiure"
-   ],
-   "abstract": "Trajectory optimization can synthesize highly dynamic robot behaviors, but computing these trajectories under collision, contact, and input constraints can take seconds to minutes. Reducing solve times to milliseconds could enable robots to replan as their environment changes and would allow traject",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00711",
-   "title": "ReKAP: Residual Koopman Adaptation of Pretrained World Models",
-   "date": "2026-12-01",
-   "authors": [
-    "Yinhong Qin",
-    "Sriram S. K. S. Narayanan",
-    "Umesh Vaidya",
-    "Luyang Zhao"
-   ],
-   "abstract": "A pretrained world model can become inaccurate when a robot changes policy, encounters new terrain, or carries an unknown load. Retraining the world model can be costly, raising two research questions: when is lightweight online correction sufficient to adapt a pretrained world model, and when does ",
-   "cat": "cs.RO",
-   "comment": "21 pages, 7 figures. Submitted to L4DC 2027",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00673",
-   "title": "RONDO: Segment-Level Continuous Batching for Multi-Tenant Flow-VLA Serving",
-   "date": "2026-12-01",
-   "authors": [
-    "Jiahua Huang",
-    "Weiwei Lin",
-    "Wentai Wu",
-    "Fang Shi"
-   ],
-   "abstract": "Flow-based vision-language-action (VLA) models generate actions via iterative denoising. In multi-tenant serving, diverse robot tasks naturally require varying numbers of denoising steps. However, executing complete trajectories as indivisible units restricts batching efficiency across differing ste",
-   "cat": "cs.DC",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00657",
-   "title": "Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments",
-   "date": "2026-12-01",
-   "authors": [
-    "Lixuan He",
-    "Howard Ji",
-    "Howard Xiao",
-    "Chenyuan Zhou"
-   ],
-   "abstract": "World Action Models (WAMs), which jointly predict future observations and robot actions, have emerged as a promising paradigm for generalist robot control. Their effectiveness is closely tied to how world and action predictions are coupled during pretraining. Existing WAMs condition one modality on ",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00636",
-   "title": "Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Mohsen Kaboli"
-   ],
-   "abstract": "Robotic manipulation requires the acquisition and regulation of physical interactions under uncertainty. This review develops an interaction-centric perspective on Physical AI in which tactile observations are generated by embodied actions, rather than treated as independent measurements of object i",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00607",
-   "title": "Perceptive whole-body loco-manipulation in the wild",
-   "date": "2026-12-01",
-   "authors": [
-    "Aravind Elanjimattathil Vijayan",
-    "Emilio Palma",
-    "Andrei Cramariuc",
-    "Christian Gehring"
-   ],
-   "abstract": "Legged manipulators have the promise to excel in unstructured environments, yet existing systems remain confined to flat ground, stationary tasks, or suffer from low precision. We present a perceptive whole-body policy that unifies the capabilities of the best existing rough-terrain locomotion polic",
-   "cat": "cs.RO",
-   "comment": "17 pages, 7 figures, Science Robotics",
    "code_in_text": []
   }
  ]

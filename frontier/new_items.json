@@ -1,106 +1,63 @@
 {
  "papers": [
   {
-   "id": "2612.04141",
-   "title": "Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action",
+   "id": "2612.03897",
+   "title": "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models",
    "date": "2026-12-02",
    "authors": [
-    "Zuoxu Wang",
-    "Davood Soleymanzadeh",
-    "Minghui Zheng",
-    "Xiao Liang"
+    "Xuan Dong",
+    "Zhe Han",
+    "Tianhao Niu",
+    "Qingfu Zhu"
    ],
-   "abstract": "Recent vision-language-action (VLA) models leverage pre-trained vision-language models (VLMs) for robotic manipulation, while emerging world-action models (WAMs) extend this paradigm by anticipating future world states to guide action prediction. However, existing WAMs often rely on computationally ",
+   "abstract": "Vision-Language-Action (VLA) models map visual observations and language instructions into executable robot actions. Recent progress has mainly strengthened the underlying policy through larger models, broader data, stronger pretraining, and more expressive action representations. However, reliable ",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2612.03961",
-   "title": "Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation",
+   "id": "2612.03768",
+   "title": "Action-aware visual steering for world-action models",
    "date": "2026-12-02",
    "authors": [
-    "Baolong Gao",
-    "Yuhan Dong",
-    "Xudong Zhang",
-    "Yikai Wang"
+    "Guofeng Mei",
+    "Zanxi Ruan",
+    "Qinfeng Xiao",
+    "Jaime Corsetti"
    ],
-   "abstract": "Denoising-based Vision-Language-Action (VLA) policies are often parameterized by a single denoiser shared across denoising time. This paper provides controlled evidence that denoising-time assignment can be consequential in VLA action generation. We mix two full action experts at the velocity-field ",
-   "cat": "cs.RO",
-   "comment": "Accepted to NeurIPS 2026. 29 pages, 4 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03948",
-   "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
-   "date": "2026-12-02",
-   "authors": [
-    "Zuxing Lu",
-    "Jinyi Sun",
-    "Han Zhou",
-    "Changyin Sun"
-   ],
-   "abstract": "Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most existing methods addre",
-   "cat": "cs.RO",
+   "abstract": "World-action models (WAMs) couple future visual prediction with robot control, but often encode the current observation with a frozen, instruction-independent visual encoder. Action instruction conditioning interprets the resulting tokens but does not adapt the encoder's intermediate representations",
+   "cat": "cs.CV",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2612.03855",
-   "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
+   "id": "2612.03667",
+   "title": "WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning",
    "date": "2026-12-02",
    "authors": [
-    "Kwanjoon Park",
-    "Kwanyoung Kim"
+    "Liyou Zhou",
+    "Omar Faris",
+    "Sebastian Pattinson",
+    "Fulvio Forni"
    ],
-   "abstract": "Flow-based Vision-Language-Action (VLA) policies generate actions with flow matching, yet their vanilla sampling remains sensitive to variations in instructions, robot states, and observations, often yielding suboptimal actions. Image generators faced the same limitation, which inference-time guidan",
-   "cat": "cs.LG",
-   "comment": "24 pages, 6 figures, 5 tables in the main text",
+   "abstract": "Teleoperation of robot arms is the backbone of dataset collection for imitation learning methods. Existing human-to-robot teleoperation solutions typically rely on mapping the human hand pose to the robot end-effector, rendering them ineffective for whole-arm teleoperation of redundant robot arms wh",
+   "cat": "cs.RO",
+   "comment": "8 pages, 10 figures, 3 tables. Submitted to IEEE RA-L. Project website and open-source code: https://cam-cambridge.github.io/warm-t-website",
    "code_in_text": []
   },
   {
-   "id": "2612.03794",
-   "title": "Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control",
+   "id": "2612.03665",
+   "title": "Noise-Space Safety Corrector for Vision-Language-Action Models",
    "date": "2026-12-02",
    "authors": [
-    "Chenhao Liu",
-    "Ningyuan Tian",
-    "Leyun Jiang",
-    "Kairan Yao"
+    "Dohyun Kim",
+    "Kyungyoon Jung",
+    "Hyeongyu Kang",
+    "Taeyoung Yun"
    ],
-   "abstract": "Humanoid badminton requires more than accurate interception of an incoming shuttle: the humanoid must execute diverse stroke skills from varying interception areas, reposition over a large workspace, and control where the return lands. To address these challenges, we present Beyond Hitting, a learni",
+   "abstract": "Vision-Language-Action (VLA) models have demonstrated strong generalization capabilities across diverse robotic manipulation tasks. However, physical deployment of these models requires satisfying safety constraints while retaining task performance. Existing approaches enforce safety by correcting a",
    "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03777",
-   "title": "Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection",
-   "date": "2026-12-02",
-   "authors": [
-    "Xu Han",
-    "Ziyi Liu",
-    "Xin Liu",
-    "Tao Li"
-   ],
-   "abstract": "A motion controller may reach several poses near an object, but a frozen Vision-Language-Action (VLA) policy can grasp reliably from some and fail from others. We study how to select a handoff pose suited to the downstream policy's grasp capability. Controlled rollouts support task-conditioned capab",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03747",
-   "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
-   "date": "2026-12-02",
-   "authors": [
-    "Ariel Bowen Hu",
-    "Ishneet Sukhvinder Singh",
-    "Jasshan Kumeresh",
-    "Zhi Yoong Lim"
-   ],
-   "abstract": "Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domain randomization and actuator modeling. Most such deployments use commercial humanoids that ship with firmware and reference traini",
-   "cat": "cs.RO",
-   "comment": "8 pages, 7 figures, 3 tables. Submitted to IEEE Robotics and Automation Letters (RA-L)",
+   "comment": "33 pages",
    "code_in_text": []
   }
  ],
