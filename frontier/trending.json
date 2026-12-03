@@ -33,7 +33,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2220,
+  "stars": 2221,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -81,7 +81,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 809,
+  "stars": 810,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
