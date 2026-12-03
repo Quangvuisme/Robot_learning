@@ -1263,5 +1263,10 @@
   "title": "AWARE: Think Less, Act Better - Adaptive Reasoning for Vision-Language-Action Models",
   "arxiv": null,
   "repo": "adaptive-vla-reasoning/adaptive-vla-reasoning"
+ },
+ {
+  "title": "End-to-end MuJoCo + LeRobot Vision-Language-Action (SmolVLA) benchmark for language-conditioned earthmoving and sorting.",
+  "arxiv": null,
+  "repo": "guohere/vla-quarry-benchmark"
  }
 ]
