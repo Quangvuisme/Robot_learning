@@ -1223,5 +1223,10 @@
   "title": "Universal Manipulation Interface for General Humanoid Loco-manipulation",
   "arxiv": null,
   "repo": "LambdaHumanoid/Awesome-UMI"
+ },
+ {
+  "title": "Exploring scalable memory mechanisms for Vision-Language-Action models to enable long-horizon robotic manipulation and generalization.",
+  "arxiv": null,
+  "repo": "minminzi-creator/RoboMem-VLA"
  }
 ]

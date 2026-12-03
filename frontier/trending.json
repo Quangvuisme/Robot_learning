@@ -113,7 +113,7 @@
  },
  {
   "repo": "Motphys/Uni-SuperMimic",
-  "stars": 328,
+  "stars": 329,
   "pushed": "2026-12-03",
   "created": "2026-10-22",
   "desc": "SuperMimic-UniLab: An Independent reproduction of SuperMimic on UniLab for whole-body humanoid motion tracking",
@@ -145,7 +145,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 124,
+  "stars": 125,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
