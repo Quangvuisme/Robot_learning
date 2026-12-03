@@ -1153,5 +1153,20 @@
   "title": "263M-parameter action-conditioned GTA V diffusion world model, PPO dream agent, and interactive browser driving demo.",
   "arxiv": null,
   "repo": "w3joe/gta-world-model"
+ },
+ {
+  "title": "trace-humanoid",
+  "arxiv": null,
+  "repo": "AlexandruR17/trace-humanoid"
+ },
+ {
+  "title": "Lightweight 4-bit SmolVLM Vision-Language-Action Digital Twin and Kinematic Safety Shield for semantic rule-override driving in CARLA (< 4 GB VRAM).",
+  "arxiv": null,
+  "repo": "Apratim7104/nanovla-twin"
+ },
+ {
+  "title": "Accelerating World Action Models at Test Time via Parallel Sampling",
+  "arxiv": null,
+  "repo": "liu-yuanzhe/DASH"
  }
 ]

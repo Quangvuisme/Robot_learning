@@ -8,14 +8,6 @@
   "q": "vision-language-action"
  },
  {
-  "repo": "NVlabs/GR00T-WholeBodyControl",
-  "stars": 3979,
-  "pushed": "2026-11-03",
-  "created": "2025-11-05",
-  "desc": "Welcome to GR00T Whole-Body Control (WBC)! This is a unified platform for developing and deploying advanced hu",
-  "q": "humanoid whole-body control"
- },
- {
   "repo": "enactic/openarm",
   "stars": 3746,
   "pushed": "2026-11-30",
@@ -33,7 +25,7 @@
  },
  {
   "repo": "dexmal/opendm",
-  "stars": 2747,
+  "stars": 2746,
   "pushed": "2026-11-06",
   "created": "2026-07-06",
   "desc": "An Open-World Foundation Model for General-Purpose Embodied Intelligence.",
@@ -73,7 +65,7 @@
  },
  {
   "repo": "Robbyant/lingbot-touch",
-  "stars": 923,
+  "stars": 922,
   "pushed": "2026-11-11",
   "created": "2026-11-09",
   "desc": "Learning Heterogeneous Tactile Representation for General Dexterous Manipulation",
@@ -144,14 +136,6 @@
   "q": "humanoid motion tracking"
  },
  {
-  "repo": "CumulusAlpha/Dex-Supermimic",
-  "stars": 179,
-  "pushed": "2026-11-03",
-  "created": "2026-10-26",
-  "desc": "This is a reproduction of SuperMimic for dexterous hand manipulation tasks.",
-  "q": "dexterous manipulation"
- },
- {
   "repo": "Roboparty/P-BFM",
   "stars": 141,
   "pushed": "2026-11-17",
@@ -198,6 +182,14 @@
   "created": "2026-09-08",
   "desc": "Post-training humanoid whole-body trackers for perceptive control tasks",
   "q": "humanoid whole-body control"
+ },
+ {
+  "repo": "Holiday-Robot/FlashDexRetarget",
+  "stars": 79,
+  "pushed": "2026-11-23",
+  "created": "2026-10-04",
+  "desc": "FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting",
+  "q": "dexterous manipulation"
  },
  {
   "repo": "bytepioneerX/Acp_supermimic_vibed",
