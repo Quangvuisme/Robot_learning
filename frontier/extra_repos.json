@@ -1238,5 +1238,10 @@
   "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion\u2013Force Priors. Paper and experiment videos.",
   "arxiv": null,
   "repo": "BAAI-AETHER/Thor2"
+ },
+ {
+  "title": "humanoid-walker",
+  "arxiv": null,
+  "repo": "praptisanghi/humanoid-walker"
  }
 ]
