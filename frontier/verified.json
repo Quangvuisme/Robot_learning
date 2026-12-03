@@ -5180,7 +5180,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 110250,
+  "len": 112369,
   "evidence": [],
   "head": " Vision-Language-Action Robotics This project aims to let a simulated Franka Panda execute natural-language tabletop manipulation commands. The PyBullet scene includes a fixed-base Panda, a ground plane, a solid tabletop",
   "tier": "X",
