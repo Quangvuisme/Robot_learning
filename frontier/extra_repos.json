@@ -1198,5 +1198,15 @@
   "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
   "arxiv": null,
   "repo": "Beat-in-our-hearts/EMR"
+ },
+ {
+  "title": "humanoid-guide",
+  "arxiv": null,
+  "repo": "plpowerbug/humanoid-guide"
+ },
+ {
+  "title": "A reinforcement learning framework for dynamic humanoid stair locomotion, investigating stable ascent and descent of the Unitree G1 using Fast TD3 and MuJoCo, with emphasis on dynamic balance, adaptive foot placement, robust control, and whole-body stability.",
+  "arxiv": null,
+  "repo": "salarobot/fast-td3-based-humanoid-stair-locomotion"
  }
 ]

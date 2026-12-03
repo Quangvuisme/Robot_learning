@@ -1,5 +1,4 @@
-Counter({'X': 115, 'L': 86, 'S': 75, 'B': 55, 'R': 4, 'A': 3})
-B AlvinYH/Art2Sim | Art2Sim: Learning Physically Executable Full- | paper cited + runnable usage, no explicit 'official' claim | weights
+Counter({'X': 117, 'L': 86, 'S': 74, 'B': 54, 'R': 4, 'A': 3})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights

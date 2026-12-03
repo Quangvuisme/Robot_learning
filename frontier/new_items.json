@@ -1,51 +1,108 @@
 {
  "papers": [
   {
-   "id": "2612.03153",
-   "title": "BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments",
+   "id": "2612.04141",
+   "title": "Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action",
    "date": "2026-12-02",
    "authors": [
-    "Vignesh Rajagopal",
-    "Rohan Chandra"
+    "Zuoxu Wang",
+    "Davood Soleymanzadeh",
+    "Minghui Zheng",
+    "Xiao Liang"
    ],
-   "abstract": "A typical approach to robot locomotion in highly unstructured environments is to retrain (or finetune) them for every scenario. Retraining, however, is not always possible or even successful. This is because even though retraining manages to bridge the sim2real gap which helps address robustness and",
-   "cat": "cs.RO",
-   "comment": "16 pages, 7 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03110",
-   "title": "InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems",
-   "date": "2026-12-02",
-   "authors": [
-    "Haotian Zhou"
-   ],
-   "abstract": "Vision-language-action (VLA) models are moving from single-robot control to teams of embodied agents that share a workspace, observe one another, and coordinate over long horizons. This shift creates a new attack surface: a victim observes teammates whose articulated activities may serve as visual t",
+   "abstract": "Recent vision-language-action (VLA) models leverage pre-trained vision-language models (VLMs) for robotic manipulation, while emerging world-action models (WAMs) extend this paradigm by anticipating future world states to guide action prediction. However, existing WAMs often rely on computationally ",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
+  },
+  {
+   "id": "2612.03961",
+   "title": "Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation",
+   "date": "2026-12-02",
+   "authors": [
+    "Baolong Gao",
+    "Yuhan Dong",
+    "Xudong Zhang",
+    "Yikai Wang"
+   ],
+   "abstract": "Denoising-based Vision-Language-Action (VLA) policies are often parameterized by a single denoiser shared across denoising time. This paper provides controlled evidence that denoising-time assignment can be consequential in VLA action generation. We mix two full action experts at the velocity-field ",
+   "cat": "cs.RO",
+   "comment": "Accepted to NeurIPS 2026. 29 pages, 4 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03948",
+   "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+   "date": "2026-12-02",
+   "authors": [
+    "Zuxing Lu",
+    "Jinyi Sun",
+    "Han Zhou",
+    "Changyin Sun"
+   ],
+   "abstract": "Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most existing methods addre",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03855",
+   "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
+   "date": "2026-12-02",
+   "authors": [
+    "Kwanjoon Park",
+    "Kwanyoung Kim"
+   ],
+   "abstract": "Flow-based Vision-Language-Action (VLA) policies generate actions with flow matching, yet their vanilla sampling remains sensitive to variations in instructions, robot states, and observations, often yielding suboptimal actions. Image generators faced the same limitation, which inference-time guidan",
+   "cat": "cs.LG",
+   "comment": "24 pages, 6 figures, 5 tables in the main text",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03794",
+   "title": "Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control",
+   "date": "2026-12-02",
+   "authors": [
+    "Chenhao Liu",
+    "Ningyuan Tian",
+    "Leyun Jiang",
+    "Kairan Yao"
+   ],
+   "abstract": "Humanoid badminton requires more than accurate interception of an incoming shuttle: the humanoid must execute diverse stroke skills from varying interception areas, reposition over a large workspace, and control where the return lands. To address these challenges, we present Beyond Hitting, a learni",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03777",
+   "title": "Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection",
+   "date": "2026-12-02",
+   "authors": [
+    "Xu Han",
+    "Ziyi Liu",
+    "Xin Liu",
+    "Tao Li"
+   ],
+   "abstract": "A motion controller may reach several poses near an object, but a frozen Vision-Language-Action (VLA) policy can grasp reliably from some and fail from others. We study how to select a handoff pose suited to the downstream policy's grasp capability. Controlled rollouts support task-conditioned capab",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.03747",
+   "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
+   "date": "2026-12-02",
+   "authors": [
+    "Ariel Bowen Hu",
+    "Ishneet Sukhvinder Singh",
+    "Jasshan Kumeresh",
+    "Zhi Yoong Lim"
+   ],
+   "abstract": "Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domain randomization and actuator modeling. Most such deployments use commercial humanoids that ship with firmware and reference traini",
+   "cat": "cs.RO",
+   "comment": "8 pages, 7 figures, 3 tables. Submitted to IEEE Robotics and Automation Letters (RA-L)",
+   "code_in_text": []
   }
  ],
- "repos": [
-  {
-   "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
-   "arxiv": null,
-   "repo": "Beat-in-our-hearts/EMR",
-   "id_in_readme": false,
-   "title_in_readme": true,
-   "name_in_readme": false,
-   "official_claim": false,
-   "unofficial_claim": false,
-   "coming_soon": true,
-   "usage": true,
-   "weights": false,
-   "len": 6537,
-   "evidence": [
-    "soon: ...ve is kept current on the project page.</sub>  ## Citation  Coming soon.  ## Acknowledgements  Every optimization runs on [frax](ht..."
-   ],
-   "head": " EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands arXiv() Project Page GitHub stars License(LICENSE) EMR retargets human motion to robots, kinematically, for three tasks: - Locomotion",
-   "tier": "B",
-   "why": "paper cited + runnable usage, no explicit 'official' claim"
-  }
- ]
+ "repos": []
 }
