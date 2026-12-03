@@ -3415,7 +3415,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 9412,
+  "len": 8864,
   "evidence": [],
   "head": " Learning Whole-Body Loco-Manipulation with a Shared Differentiable World Model on UniLab SharedWM coordinates locomotion and arm motion on the Go2 quadruped and the L1-W wheeled quadruped. Both robots use an Airbot arm ",
   "tier": "X",
