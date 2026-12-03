@@ -1233,5 +1233,10 @@
   "title": "STAR: Motion-Centric Action-Less Diffusion World Model (Improving TinyWorlds)",
   "arxiv": null,
   "repo": "peter010905/star-world-model"
+ },
+ {
+  "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion\u2013Force Priors. Paper and experiment videos.",
+  "arxiv": null,
+  "repo": "BAAI-AETHER/Thor2"
  }
 ]

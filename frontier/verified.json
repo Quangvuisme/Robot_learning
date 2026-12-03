@@ -1608,9 +1608,9 @@
   "coming_soon": false,
   "usage": false,
   "weights": true,
-  "len": 36636,
+  "len": 38411,
   "evidence": [],
-  "head": " ResearchWorkbench \u00b7 \u6295\u7814\u7b14\u8bb0\u672c\uff08Leuchtturm1917 Edition\uff09 \u66f4\u65b0\u65e5\u671f\uff1a2026-12-03 \u00b7 8 \u4e2a\u6838\u5fc3\u8d5b\u9053\u56fe\u8c31 \u00b7 902 \u4e2a\u4e00\u624b\u4fe1\u6e90\u4e3b\u4f53 \u00b7 374 \u7bc7\u5355\u7bc7\u5bfc\u8bfb \u00b7 6 \u4efd\u4e13\u9898\u6df1\u6316 01 \u00b7 \u5f53\u524d\u7814\u7a76\u91cd\u70b9\uff08Focus\uff09 1. \u5177\u8eab\u667a\u80fd\uff1a\u5168\u8eab\u8fd0\u63a7\u8d8b\u4e8e\u6536\u655b\uff0c\u80dc\u8d1f\u624b\u79fb\u81f3\u7aef\u4fa7\u64cd\u4f5c\u4e0e\u771f\u673a\u89e6\u89c9\uff1b\u5343\u4e07\u5c0f\u65f6\u91cd\u5728\u4fe1\u606f\u5bc6\u5ea6\u4e0e I/O\uff0c\u771f\u673a\u89e6\u89c9\u8865\u9f50\u89c6\u9891\u7f3a\u53e3 2. AI\u5e94\u7528\u4e0e\u5f00\u53d1\u5de5\u5177\uff1a\u751f\u6210\u8fb9\u9645\u6210\u672c\u5f52\u96f6\uff0c\u74f6\u9888\u79fb\u81f3\u957f",
+  "head": " ResearchWorkbench \u00b7 \u6295\u7814\u7b14\u8bb0\u672c\uff08Leuchtturm1917 Edition\uff09 \u66f4\u65b0\u65e5\u671f\uff1a2026-12-03 \u00b7 8 \u4e2a\u6838\u5fc3\u8d5b\u9053\u56fe\u8c31 \u00b7 908 \u4e2a\u4e00\u624b\u4fe1\u6e90\u4e3b\u4f53 \u00b7 378 \u7bc7\u5355\u7bc7\u5bfc\u8bfb \u00b7 6 \u4efd\u4e13\u9898\u6df1\u6316 01 \u00b7 \u5f53\u524d\u7814\u7a76\u91cd\u70b9\uff08Focus\uff09 1. \u5177\u8eab\u667a\u80fd\uff1a\u5168\u8eab\u8fd0\u63a7\u8d8b\u4e8e\u6536\u655b\uff0c\u80dc\u8d1f\u624b\u79fb\u81f3\u7aef\u4fa7\u64cd\u4f5c\u4e0e\u771f\u673a\u89e6\u89c9\uff1b\u5343\u4e07\u5c0f\u65f6\u91cd\u5728\u4fe1\u606f\u5bc6\u5ea6\u4e0e I/O\uff0c\u771f\u673a\u89e6\u89c9\u8865\u9f50\u89c6\u9891\u7f3a\u53e3 2. AI\u5e94\u7528\u4e0e\u5f00\u53d1\u5de5\u5177\uff1a\u751f\u6210\u8fb9\u9645\u6210\u672c\u5f52\u96f6\uff0c\u74f6\u9888\u79fb\u81f3\u957f",
   "tier": "L",
   "why": "list/site repo"
  },
@@ -2221,19 +2221,8 @@
   "title": "humanoid",
   "arxiv": null,
   "repo": "Hermelloy/humanoid",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 503,
-  "evidence": [],
-  "head": "KAYNAKLAR: https://www.nvidia.com/en-us/glossary/humanoid-robot/ https://tr.wikipedia.org/wiki/%C4%B0nsans%C4%B1_robot https://technology.nasa.gov/patent/MSC-TOPS-102 https://ifr.org/ifr-press-releases/news/humanoid-robo",
-  "tier": "S",
-  "why": "mentions paper but no usage instructions"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "humanoid",
@@ -4024,7 +4013,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 9159,
+  "len": 9144,
   "evidence": [],
   "head": " PAGE: Test-Time Visual Feature Repair from Clean Demonstrations for Frozen VLA Policies License: MIT(LICENSE) Python = 3.10(pyproject.toml) PyTorch = 2.1(pyproject.toml) Paper(citation) Paper(citation) \u00b7 Method(method-o",
   "tier": "S",
@@ -5180,7 +5169,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 71699,
+  "len": 81483,
   "evidence": [],
   "head": " Vision-Language-Action Robotics This project aims to let a simulated Franka Panda execute natural-language tabletop manipulation commands. The PyBullet scene includes a fixed-base Panda, a ground plane, a solid tabletop",
   "tier": "X",
@@ -5974,5 +5963,12 @@
   "head": " STAR: Motion-Centric Action-Less Diffusion World Model \uc6c0\uc9c1\uc784\uc774 \uace7 \ud589\ub3d9\uc774\ub2e4: \ub77c\ubca8 \uc5c6\ub294 \uac8c\uc784 \uc601\uc0c1\uc73c\ub85c \ubc30\uc6b0\ub294 \ud655\uc0b0 \uc6d4\ub4dc \ubaa8\ub378 STAR \uad6d\ubbfc\ub300\ud559\uad50 \uc18c\ud504\ud2b8\uc6e8\uc5b4\uc735\ud569\ub300\ud559 \uba54\ud0c0\ubc84\uc2a4\ucef4\ud4e8\ud305 \uae30\ub9d0\uace0\uc0ac \ub300\uccb4 \ud504\ub85c\uc81d\ud2b8 (\ud669\uaddc\ud0dc) Based on AlmondGod/tinyworlds \ud83c\udfac Demo Video - Full HD Demo Video (MP4, 1m 17s",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion\u2013Force Priors. Paper and experiment videos.",
+  "arxiv": null,
+  "repo": "BAAI-AETHER/Thor2",
+  "tier": "X",
+  "why": "no README or private"
  }
 ]
