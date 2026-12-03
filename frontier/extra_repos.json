@@ -1188,5 +1188,10 @@
   "title": "ReLimb: Recovering Locomotion After Limb Loss with One Policy on a Wheel-Legged Robot",
   "arxiv": null,
   "repo": "Drgon-li/ReLimb"
+ },
+ {
+  "title": "Paper: When the Camera Fails, Dream What It Should See: World-Model Camera Repair for Vision-Language-Action Policies (DreamRepair)",
+  "arxiv": null,
+  "repo": "kkt94/DreamRepair"
  }
 ]

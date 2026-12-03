@@ -1,175 +1,35 @@
 {
  "papers": [
   {
-   "id": "2612.03092",
-   "title": "When Vision Falters: Vision-Language-Action Control for Indoor UAVs",
-   "date": "2026-12-02",
-   "authors": [
-    "Zhouyi Zheng",
-    "Yaoyang Xu",
-    "Hongde Shen",
-    "Xin Ge"
-   ],
-   "abstract": "In indoor applications such as inspection and search, unmanned aerial vehicles (UAVs) need to execute precise flight maneuvers following language instructions. However, visual degradation can weaken spatial and motion cues in observations, affecting the instruction-following accuracy and trajectory ",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03087",
-   "title": "Safety-Conditioned Motion Tracking for Humanoid Robots",
-   "date": "2026-12-02",
-   "authors": [
-    "Daniel Morton",
-    "Marco Pavone",
-    "Carmelo Sferrazza",
-    "Koushil Sreenath"
-   ],
-   "abstract": "Reinforcement learning has recently enabled humanoid robots to track agile reference motions, but blindly tracking these motions (with no knowledge of the external environment) can quickly lead to damage or injury to the robot, its surroundings, and any people in close proximity. Purely model-based ",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03080",
-   "title": "SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Zikun Guo",
-    "Chongchong Song",
-    "Minglan Chen",
-    "Jinyou Zhai"
-   ],
-   "abstract": "Driving vision-language-action (VLA) models increasingly adopt Mixture-of-Experts (MoE) routing to balance representation capacity and computational cost across diverse driving maneuvers. However, real-world driving safety depends on rare sudden hazards near physical braking deadlines, where routine",
-   "cat": "cs.CV",
-   "comment": "23 pages, 7 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03074",
-   "title": "SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain",
-   "date": "2026-12-02",
-   "authors": [
-    "Aneesh Chavan",
-    "Claudia Castagna",
-    "Rohan Chandra"
-   ],
-   "abstract": "We aim to enable humanoid robot locomotion policies trained in simulation to generalize to unseen, real-world environments by overcoming domain shift, also known as closing the sim2real gap. A growing area of research focuses on doing so through test-time training via Real2Sim2Real environment gener",
-   "cat": "cs.RO",
-   "comment": "22 pages, 18 figures, project page: https://aneeshc12.github.io/SplatSlopes/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03019",
-   "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
-   "date": "2026-12-02",
-   "authors": [
-    "Jiayi Wu",
-    "Hadi Alzayer",
-    "Botao He",
-    "Zihao He"
-   ],
-   "abstract": "Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments. Human egocentric videos often capture more diverse, flexible, and natural interactions than robot manipulation videos collected in controlled environments, a",
-   "cat": "cs.RO",
-   "comment": "Project Page: https://jiayi-wu-leo.github.io/robotzero/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03011",
-   "title": "To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment",
-   "date": "2026-12-02",
-   "authors": [
-    "Shengyuan Wang",
-    "Honglin Zhang",
-    "Fengli Xu",
-    "Wei Wu"
-   ],
-   "abstract": "World-action models (WAMs) place a generative model of the future inside the policy: before acting, they imagine what will happen and then act under that imagination. This turns the world model from a predictor into a decision maker, and post-training has not yet followed this shift. We argue that t",
-   "cat": "cs.RO",
-   "comment": "18 pages",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03001",
-   "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
-   "date": "2026-12-02",
-   "authors": [
-    "Peng Xu",
-    "Chengcheng Wang",
-    "Linbo Wang",
-    "Xiaoheng Deng"
-   ],
-   "abstract": "Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments. Existing hierarchical approaches often rely on dense oracle guidance or auxiliary object detectors, limiting navigation autonomy and potentially creating s",
-   "cat": "cs.RO",
-   "comment": "Extended journal version of our ECCV 2026 paper (AeroVLA). 12 pages, 8 figures, 8 tables. Code and models available at https://github.com/XuPeng23/AeroVLA",
-   "code_in_text": [
-    "https://github.com/XuPeng23/AeroVLA"
-   ]
-  },
-  {
-   "id": "2612.02952",
-   "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
-   "date": "2026-12-02",
-   "authors": [
-    "Jan Stiefel",
-    "Arthur Alleaume",
-    "Jonathan Allen",
-    "Qi Wu"
-   ],
-   "abstract": "Agentic robot systems, in which multimodal large language models (MLLMs) plan and act through tools, can follow open-ended instructions. When controlling a physical robot that works alongside people, however, they are slow to react and hard to extend: a capable model needs seconds per decision, so a",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02941",
-   "title": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Yangchenchen Jin",
-    "Yuning Han",
-    "Yudong Liu",
-    "Yunze Man"
-   ],
-   "abstract": "Test-time scaling (TTS) improves the performance of vision-language-action (VLA) models by sampling multiple candidate actions and selecting the best one at each action step. However, applying TTS at every step introduces substantial computational overhead from both candidate generation and selectio",
-   "cat": "cs.RO",
-   "comment": "Project page: https://yangchenchen-jin.github.io/SGE-page/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02910",
-   "title": "EXOperation: Teaching a Dexterous Robot Hand from Within",
+   "id": "2612.02720",
+   "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
    "date": "2026-12-01",
    "authors": [
-    "Hughson Wong",
-    "Hongyi Fan",
-    "Yue Yang",
-    "Thomas Chang"
+    "Milan Ganai",
+    "Brett Barkley",
+    "Katie Luo",
+    "Dragomir Anguelov"
    ],
-   "abstract": "Teleoperation collects demonstrations on the deployment robot but remains slow and prone to failure, while many UMI-style interfaces simplify collection at the cost of an embodiment gap. We present Exoperation, which closes this gap by making the demonstration interface and the execution hardware th",
+   "abstract": "Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a",
+   "cat": "cs.AI",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.02556",
+   "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+   "date": "2026-12-01",
+   "authors": [
+    "Yangkun Zhu",
+    "Yifan Zhu",
+    "Chengyu Lin",
+    "Jiaqi Quan"
+   ],
+   "abstract": "Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first V",
    "cat": "cs.RO",
-   "comment": "9 pages, 7 figures, 3 tables. Hughson Wong and Hongyi Fan contributed equally. Luyang Hu and Quanting Xie jointly advised this work",
+   "comment": "",
    "code_in_text": []
   }
  ],
- "repos": [
-  {
-   "title": "PIVOT: Reference-Calibrated Progress from Vision\u2013Language\u2013Action Representations",
-   "arxiv": null,
-   "repo": "Anda-he/PIVOT-CodeBase",
-   "id_in_readme": false,
-   "title_in_readme": true,
-   "name_in_readme": true,
-   "official_claim": false,
-   "unofficial_claim": false,
-   "coming_soon": false,
-   "usage": true,
-   "weights": true,
-   "len": 9506,
-   "evidence": [],
-   "head": " PIVOT Reference-Calibrated Progress from Vision\u2013Language\u2013Action Representations PIVOT estimates fine-grained task progress from a frozen VLA and one successful demonstration. It calibrates phase and matching-density fee",
-   "tier": "B",
-   "why": "paper cited + runnable usage, no explicit 'official' claim"
-  }
- ]
+ "repos": []
 }

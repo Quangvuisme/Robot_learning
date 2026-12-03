@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 02:03Z",
+ "generated": "2026-12-03 02:34Z",
  "papers": [
   {
    "id": "2612.03092",
@@ -183,6 +183,51 @@
    "code_in_text": []
   },
   {
+   "id": "2612.02821",
+   "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+   "date": "2026-12-01",
+   "authors": [
+    "Zijian Chen",
+    "Gonçalo Faria",
+    "Jingming Zhuo",
+    "Rulin Shao"
+   ],
+   "abstract": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for",
+   "cat": "cs.CL",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.02746",
+   "title": "CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning",
+   "date": "2026-12-01",
+   "authors": [
+    "Kuanyen Liu",
+    "Ren-jyun Huang",
+    "Chong-Yan Chen",
+    "Ning-Han Liu"
+   ],
+   "abstract": "Diffusion Policy Policy Optimization (DPPO) treats the denoising chain as an inner MDP, but its on-policy updates discard every chain after one iteration. This is costly when environment interaction is scarce: on robomimic TRANSPORT with 10 parallel environments, DPPO collapses to 0.05 success. We i",
+   "cat": "cs.LG",
+   "comment": "Accepted at AAAI 2027. 27 pages",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.02720",
+   "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+   "date": "2026-12-01",
+   "authors": [
+    "Milan Ganai",
+    "Brett Barkley",
+    "Katie Luo",
+    "Dragomir Anguelov"
+   ],
+   "abstract": "Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a",
+   "cat": "cs.AI",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
    "id": "2612.02450",
    "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
    "date": "2026-12-01",
@@ -235,6 +280,21 @@
     "Venkataraman Natarajan Iyer"
    ],
    "abstract": "MeanFlow learns the average velocity of a flow over a time interval, which lets a generative model cross the interval in one network evaluation. The average is only the zeroth temporal moment of the velocity: two intervals can share it while the velocity inside behaves very differently, and that beh",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.02556",
+   "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+   "date": "2026-12-01",
+   "authors": [
+    "Yangkun Zhu",
+    "Yifan Zhu",
+    "Chengyu Lin",
+    "Jiaqi Quan"
+   ],
+   "abstract": "Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first V",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
@@ -1746,66 +1806,6 @@
    "abstract": "A robot may work in the same environment for years and will meet tasks that its pretraining never covered. Online reinforcement learning (RL) can teach such tasks from the robot's own experience. The usual way to explore injects noise into the sampling of the actions. This noise only varies what the",
    "cat": "cs.RO",
    "comment": "6 pages, 1 figure",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41225",
-   "title": "SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs",
-   "date": "2026-11-30",
-   "authors": [
-    "Farida Mohsen",
-    "Thowayba Elkaffash",
-    "Hasan Kurban",
-    "Mohamed Mabrok"
-   ],
-   "abstract": "Action-chunked vision-language-action (VLA) policies amortise high inference costs by executing predicted trajectory chunks open-loop. On resource-constrained, low-cost manipulators, this open-loop execution renders the robot highly vulnerable to joint friction, tracking lag, and actuator command at",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41170",
-   "title": "Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks",
-   "date": "2026-11-30",
-   "authors": [
-    "Ziming Wang",
-    "Jingmin Zhu",
-    "Chutian Wang",
-    "Wenhao Zhang"
-   ],
-   "abstract": "Vision-language-action (VLA) policies control a robot by predicting short sequences of future actions, called action chunks. When the policy runs on a remote server, every chunk travels to the robot as a message. Existing ways to shorten this message compress the chunk so that it can be reconstructe",
-   "cat": "cs.RO",
-   "comment": "34 pages, 12 figures, 15 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41056",
-   "title": "Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model",
-   "date": "2026-11-30",
-   "authors": [
-    "Tenghui Wang",
-    "Kaiwen Song",
-    "Kerui Ren",
-    "Xijie Yang"
-   ],
-   "abstract": "Data for dexterous robot hands is scarce. Human hand-object interactions are a promising source: they are easy to collect at scale from egocentric video. But existing methods for converting them into robot data either ignore physics or are inefficient, requiring per-clip optimization or costly model",
-   "cat": "cs.RO",
-   "comment": "project page: https://sanbens.github.io/dexify/",
-   "code_in_text": []
-  },
-  {
-   "id": "2611.41022",
-   "title": "A Multimodal Data-Collection Framework Linking Avatar-Centric Observations and Operator-Centric Signals Through a Whole-Body Android Avatar",
-   "date": "2026-11-30",
-   "authors": [
-    "Kaoruko Shinkawa",
-    "Yuma Kabe",
-    "Chenfei Xu",
-    "Yuya Okadome"
-   ],
-   "abstract": "Robots interacting with humans must adapt their behavior not only to the surrounding environment but also to the actions and responses of humans. Because human behavioral responses depend on the social context and can influence subsequent interactions, data for developing socially interactive robots",
-   "cat": "cs.RO",
-   "comment": "Accepted for publication at the 2026 IEEE-RAS International Conference on Humanoid Robots (Humanoids 2026). 8 pages, 8 figures",
    "code_in_text": []
   }
  ]
