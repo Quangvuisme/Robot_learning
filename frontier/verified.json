@@ -5180,7 +5180,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 101435,
+  "len": 110250,
   "evidence": [],
   "head": " Vision-Language-Action Robotics This project aims to let a simulated Franka Panda execute natural-language tabletop manipulation commands. The PyBullet scene includes a fixed-base Panda, a ground plane, a solid tabletop",
   "tier": "X",
@@ -6035,5 +6035,23 @@
   "head": " COMET \u2014 Coupled Operation and Mobility with Embodied Tail DOF-1f6feb) Simulation Control Hardware License COMET (Coupled Operation and Mobility with Embodied Tail) is a 13-DOF wheeled-legged mobile manipulation robot de",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "\"What Matters in Humanoid General Motion Tracking? An Empirical Study\" \u2013 Humanois 2026 presentation",
+  "arxiv": null,
+  "repo": "fabio-amadio/Humanoids2026-YAHMP-presentation",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": true,
+  "weights": false,
+  "len": 2642,
+  "evidence": [],
+  "head": " Humanoids 2026 \u00b7 YAHMP presentation What Matters in Humanoid General Motion Tracking? An Empirical Study Fabio Amadio and Enrico Mingo Hoffman Open presentation.html(presentation.html) in Chrome and enter fullscreen for",
+  "tier": "B",
+  "why": "paper cited + runnable usage, no explicit 'official' claim"
  }
 ]

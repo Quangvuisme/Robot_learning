@@ -1253,5 +1253,10 @@
   "title": "COMET: 13-DOF Coupled Wheel-Legged Mobile Manipulator with Dual-Purpose Arm-Tail Whole-Body LQR Control (MuJoCo + 3D-Printed Hardware).",
   "arxiv": null,
   "repo": "Donaldisme/COMET-Wheel-Legged-Robot"
+ },
+ {
+  "title": "\"What Matters in Humanoid General Motion Tracking? An Empirical Study\" \u2013 Humanois 2026 presentation",
+  "arxiv": null,
+  "repo": "fabio-amadio/Humanoids2026-YAHMP-presentation"
  }
 ]
