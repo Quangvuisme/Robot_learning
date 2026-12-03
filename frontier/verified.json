@@ -5144,9 +5144,9 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 23681,
+  "len": 23834,
   "evidence": [],
-  "head": " Awesome Latent Action World Models \u6d4f\u89c8\u8bba\u6587\u7f51\u7ad9 \u00b7 GitHub Stars \u699c\u5355 \u00b7 \u63a8\u8350\u8bba\u6587 \u4ece\u4e00\u6bb5\u89c6\u9891\u4e2d\u5b66\u5230\u7684\u52a8\u4f5c\uff0c\u80fd\u5426\u8ba9\u53e6\u4e00\u5e55\u573a\u666f\u91cd\u73b0\u540c\u6837\u7684\u8fd0\u52a8\uff1f\u8fd9\u91cc\u6309\u8bba\u6587\u4e3b\u8981\u56de\u7b54\u7684\u95ee\u9898\u5206\u4e09\u4e2a\u4e13\u9898\uff0c\u6bcf\u7bc7\u53ea\u5217\u4e00\u6b21\u3002\u6f5c\u52a8\u4f5c\u4e16\u754c\u6a21\u578b \u5173\u6ce8\u7528\u52a8\u4f5c\u9884\u6d4b\u672a\u6765\u753b\u9762\u6216\u72b6\u6001\u3002\u6f5c\u52a8\u4f5c\u8868\u793a\u5b66\u4e60 \u5173\u6ce8\u52a8\u4f5c\u5982\u4f55\u5b66\u51fa\u6765\u3001\u4fdd\u7559\u4e86\u54ea\u4e9b\u8fd0\u52a8\u4fe1\u606f\u3002\u6f5c\u52a8\u4f5c\u7b56\u7565\u4e0e\u63a7\u5236 \u5173\u6ce8\u673a\u5668\u4eba\u5982\u4f55\u5229\u7528\u8fd9\u4e9b\u8868\u793a\u505a\u89c4\u5212\u6216\u9009\u52a8\u4f5c\u3002 \u4ece\u7814\u7a76\u63a7\u5236\u53f0\u9009\u8bba\u6587 \u516c\u5f00\u9996\u9875 \u6c47\u603b",
+  "head": " Awesome Latent Action World Models \u6d4f\u89c8\u8bba\u6587\u7f51\u7ad9 \u00b7 GitHub Stars \u699c\u5355 \u00b7 \u63a8\u8350\u8bba\u6587 \u4ece\u4e00\u6bb5\u89c6\u9891\u4e2d\u5b66\u5230\u7684\u52a8\u4f5c\uff0c\u80fd\u5426\u8ba9\u53e6\u4e00\u5e55\u573a\u666f\u91cd\u73b0\u540c\u6837\u7684\u8fd0\u52a8\uff1f\u8fd9\u91cc\u6309\u8bba\u6587\u4e3b\u8981\u56de\u7b54\u7684\u95ee\u9898\u5206\u4e09\u4e2a\u4e13\u9898\uff0c\u6bcf\u7bc7\u53ea\u5217\u4e00\u6b21\u3002\u6f5c\u52a8\u4f5c\u4e16\u754c\u6a21\u578b \u5173\u6ce8\u7528\u52a8\u4f5c\u9884\u6d4b\u672a\u6765\u753b\u9762\u6216\u72b6\u6001\u3002\u6f5c\u52a8\u4f5c\u8868\u793a\u5b66\u4e60 \u5173\u6ce8\u52a8\u4f5c\u5982\u4f55\u5b66\u51fa\u6765\u3001\u4fdd\u7559\u4e86\u54ea\u4e9b\u8fd0\u52a8\u4fe1\u606f\u3002\u6f5c\u52a8\u4f5c\u7b56\u7565\u4e0e\u63a7\u5236 \u5173\u6ce8\u673a\u5668\u4eba\u5982\u4f55\u5229\u7528\u8fd9\u4e9b\u8868\u793a\u505a\u89c4\u5212\u6216\u9009\u52a8\u4f5c\u3002 \u5728\u8bba\u6587\u5e93\u91cc\u9009\u8bfb \u516c\u5f00\u9996\u9875 \u6253\u5f00\u53cc\u680f",
   "tier": "L",
   "why": "list/site repo"
  },
@@ -5180,7 +5180,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 59238,
+  "len": 71699,
   "evidence": [],
   "head": " Vision-Language-Action Robotics This project aims to let a simulated Franka Panda execute natural-language tabletop manipulation commands. The PyBullet scene includes a fixed-base Panda, a ground plane, a solid tabletop",
   "tier": "X",
@@ -5222,21 +5222,8 @@
   "title": "AUTONOMOUS-HUMANOID",
   "arxiv": null,
   "repo": "DhiaAlhemdani/AUTONOMOUS-HUMANOID",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": true,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": true,
-  "weights": true,
-  "len": 19838,
-  "evidence": [
-   "official: ... perceptive control\">   </a> </p>  This repository provides the official implementation of our paper, **[NEXUS: Perceptive Whole-Body Control for T..."
-  ],
-  "head": " AUTONOMOUS-HUMANOID \u2014 this repository is a mirror of NEXUS (perceptive whole-body control for terrain-adaptive humanoid teleoperation), used as the starting point for our autonomous humanoid. All code, assets and docume",
-  "tier": "A",
-  "why": "paper cited + official claim + runnable usage"
+  "tier": "X",
+  "why": "no README or private"
  },
  {
   "title": "Motubrain 2.0: An Agentic World Action Model with Aligned and Scaled Data",
