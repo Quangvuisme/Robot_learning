@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 05:33Z",
+ "generated": "2026-12-03 06:04Z",
  "papers": [
   {
    "id": "2612.04362",
@@ -629,7 +629,7 @@
    "cat": "cs.RO",
    "comment": "Project page: https://dexunison.github.io/",
    "hf": {
-    "up": 1,
+    "up": 2,
     "repo": null,
     "stars": null,
     "proj": "https://dexunison.github.io/"
@@ -1346,7 +1346,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 8,
+    "up": 9,
     "repo": "https://github.com/Alice-in-oven/PoolBot",
     "stars": 4,
     "proj": "https://alice-in-oven.github.io/PoolBot/"
