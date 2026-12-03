@@ -1248,5 +1248,10 @@
   "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
   "arxiv": null,
   "repo": "BofangJia/SIP"
+ },
+ {
+  "title": "COMET: 13-DOF Coupled Wheel-Legged Mobile Manipulator with Dual-Purpose Arm-Tail Whole-Body LQR Control (MuJoCo + 3D-Printed Hardware).",
+  "arxiv": null,
+  "repo": "Donaldisme/COMET-Wheel-Legged-Robot"
  }
 ]
