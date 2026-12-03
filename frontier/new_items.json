@@ -1,63 +1,18 @@
 {
  "papers": [
   {
-   "id": "2612.03897",
-   "title": "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models",
+   "id": "2612.04352",
+   "title": "Praxis-1: From Video Pretraining to Robot Control",
    "date": "2026-12-02",
    "authors": [
-    "Xuan Dong",
-    "Zhe Han",
-    "Tianhao Niu",
-    "Qingfu Zhu"
+    "Aarush Gupta",
+    "Anastasis Germanidis",
+    "Andy Chen",
+    "Anton Pankratov"
    ],
-   "abstract": "Vision-Language-Action (VLA) models map visual observations and language instructions into executable robot actions. Recent progress has mainly strengthened the underlying policy through larger models, broader data, stronger pretraining, and more expressive action representations. However, reliable ",
+   "abstract": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future the model imagines. To locate the remaining error, w",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03768",
-   "title": "Action-aware visual steering for world-action models",
-   "date": "2026-12-02",
-   "authors": [
-    "Guofeng Mei",
-    "Zanxi Ruan",
-    "Qinfeng Xiao",
-    "Jaime Corsetti"
-   ],
-   "abstract": "World-action models (WAMs) couple future visual prediction with robot control, but often encode the current observation with a frozen, instruction-independent visual encoder. Action instruction conditioning interprets the resulting tokens but does not adapt the encoder's intermediate representations",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03667",
-   "title": "WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning",
-   "date": "2026-12-02",
-   "authors": [
-    "Liyou Zhou",
-    "Omar Faris",
-    "Sebastian Pattinson",
-    "Fulvio Forni"
-   ],
-   "abstract": "Teleoperation of robot arms is the backbone of dataset collection for imitation learning methods. Existing human-to-robot teleoperation solutions typically rely on mapping the human hand pose to the robot end-effector, rendering them ineffective for whole-arm teleoperation of redundant robot arms wh",
-   "cat": "cs.RO",
-   "comment": "8 pages, 10 figures, 3 tables. Submitted to IEEE RA-L. Project website and open-source code: https://cam-cambridge.github.io/warm-t-website",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.03665",
-   "title": "Noise-Space Safety Corrector for Vision-Language-Action Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Dohyun Kim",
-    "Kyungyoon Jung",
-    "Hyeongyu Kang",
-    "Taeyoung Yun"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models have demonstrated strong generalization capabilities across diverse robotic manipulation tasks. However, physical deployment of these models requires satisfying safety constraints while retaining task performance. Existing approaches enforce safety by correcting a",
-   "cat": "cs.RO",
-   "comment": "33 pages",
    "code_in_text": []
   }
  ],

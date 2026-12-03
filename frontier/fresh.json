@@ -1,6 +1,81 @@
 {
- "generated": "2026-12-03 04:34Z",
+ "generated": "2026-12-03 05:03Z",
  "papers": [
+  {
+   "id": "2612.04362",
+   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "date": "2026-12-02",
+   "authors": [
+    "Chengyang Li",
+    "Bai Xu",
+    "Chi Su",
+    "Anqi Li"
+   ],
+   "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task sce",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04361",
+   "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+   "date": "2026-12-02",
+   "authors": [
+    "Qixin Xiao",
+    "Zhengjie Xu",
+    "Ye Li",
+    "Haochen Liu"
+   ],
+   "abstract": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation",
+   "cat": "cs.RO",
+   "comment": "Preprint; 17 pages, 11 figures, 9 tables (including supplementary material). Project page: https://chloeqxq.github.io/egoco/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04358",
+   "title": "SomaWAM: Learning How the Body Meets the World",
+   "date": "2026-12-02",
+   "authors": [
+    "Yinxi Wang",
+    "Yiming Zhang",
+    "Jiaming Liu",
+    "Hao Chen"
+   ],
+   "abstract": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-bod",
+   "cat": "cs.RO",
+   "comment": "33 pages including supplementary material. Project page: https://wang-yinxi.github.io/SomaWAM/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04352",
+   "title": "Praxis-1: From Video Pretraining to Robot Control",
+   "date": "2026-12-02",
+   "authors": [
+    "Aarush Gupta",
+    "Anastasis Germanidis",
+    "Andy Chen",
+    "Anton Pankratov"
+   ],
+   "abstract": "Praxis-1 is a visuomotor policy built on a 27B-parameter mixture-of-experts video foundation model. A small action expert reads the video backbone while both denoise the next chunk of video and actions, so the actions are conditioned on the future the model imagines. To locate the remaining error, w",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04245",
+   "title": "Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility",
+   "date": "2026-12-02",
+   "authors": [
+    "Uwe Zeltmann",
+    "Bastian Leferink",
+    "Reinhard Herzog",
+    "Tanja Plöger"
+   ],
+   "abstract": "This paper presents an approach to scalable machine learning (ML)-based data fusion and prediction of shared mobility, and its use in intermodal trip planning, to achieve highly reliable routing for sustainable, intermodal mobility options. The developed ML model is able to predict the availability ",
+   "cat": "cs.LG",
+   "comment": "8 pages, 8 figures, 2 tables",
+   "code_in_text": []
+  },
   {
    "id": "2612.04174",
    "title": "Fast and Adaptive Visual Memory for Video and World Models",
@@ -1739,89 +1814,6 @@
    "abstract": "General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requi",
    "cat": "cs.AI",
    "comment": "Kairos3.2 Technical Report",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00968",
-   "title": "MoK: A Mixture of Koopman Operators for Learning Visuomotor Policies",
-   "date": "2026-12-01",
-   "authors": [
-    "Sujosh Nag",
-    "Kaito Namatame",
-    "Riad Ahmed",
-    "Moniruzzaman Akash"
-   ],
-   "abstract": "A Koopman policy replaces a nonlinear visuomotor map with a linear operator on the latent, a vector of learned coordinates larger than the observation. A step then costs one matrix-vector product. Existing policies fit a single operator that must describe every regime of a long-horizon manipulation ",
-   "cat": "cs.RO",
-   "comment": "9 pages, 8 figures, 4 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00919",
-   "title": "Residual Ordered Action Tokenization",
-   "date": "2026-12-01",
-   "authors": [
-    "Kai Zhao",
-    "Zhixing Yang",
-    "Qihua Wu",
-    "Yaying Lei"
-   ],
-   "abstract": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning. Existing action tokenizers typically require generating the full sequence before decodin",
-   "cat": "cs.CV",
-   "comment": "https://github.com/intcomp/roat",
-   "code_in_text": [
-    "https://github.com/intcomp/roat"
-   ]
-  },
-  {
-   "id": "2612.00917",
-   "title": "Can VLMs Reason When to Stop for Human Safety?",
-   "date": "2026-12-01",
-   "authors": [
-    "Ryo Hachiuma",
-    "Arun George Zachariah",
-    "Barnaby Simkin",
-    "Jibin Rajan Varghese"
-   ],
-   "abstract": "Since Vision-Language Models (VLMs) are the core of the perceptual and reasoning capabilities in Vision-Language-Action models, which are deployed in environments shared with humans, evaluating VLMs' safety reasoning from video is critical for preventing human harm. Current video-based benchmarks, h",
-   "cat": "cs.CV",
-   "comment": "NeurIPS 2026 Evaluations and Datasets Track. Project Page: https://ryohachiuma.github.io/VESPER/",
-   "hf": {
-    "up": 5,
-    "repo": null,
-    "stars": null,
-    "proj": "https://ryohachiuma.github.io/VESPER/"
-   },
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00916",
-   "title": "DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Yuheng Zhao",
-    "Jianshu Hu",
-    "Zhiyuan Guan",
-    "Shujia Li"
-   ],
-   "abstract": "Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric data, but extending their success to dexterous manipulation tasks remains challeng",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00827",
-   "title": "M-TaSA: Two-Phased Deep Predictive Learning of Multi-Fingertip Tactile Sensory Attenuation for In-Hand Grasp and Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Pranav Ponnivalavan",
-    "Satoshi Funabashi",
-    "Alexander Schmitz",
-    "Tetsuya Ogata"
-   ],
-   "abstract": "Humans coordinate multiple fingers during manip- ulation while distinguishing self-generated touch from object contact. Robots often avoid self-contact, limiting dexterity. Inspired by sensory attenuation, we propose M-TaSA, which separates self-touch learning from task learning to support multi-fin",
-   "cat": "cs.RO",
-   "comment": "12 pages, 18 figures, submitted to T-RO",
    "code_in_text": []
   }
  ]
