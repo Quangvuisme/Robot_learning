@@ -199,15 +199,16 @@
   "id_in_readme": false,
   "title_in_readme": false,
   "name_in_readme": false,
-  "official_claim": false,
+  "official_claim": true,
   "unofficial_claim": true,
   "coming_soon": true,
-  "usage": true,
+  "usage": false,
   "weights": true,
-  "len": 2765155,
+  "len": 1828530,
   "evidence": [
-   "unofficial: ...fts the design objective of a communication system from the faithful reproduction of bits to the faithful delivery of meaning, task-relevant inf...",
-   "soon: ...ing stable sparsification and lower computational overhead. Code will be made publicly available.   </details>  - **[General-purpose Medi..."
+   "official: ...speedups. We re-measured seven published methods from their official code releases on up to six hardware platforms, from a rented dat...",
+   "unofficial: ...lignment through univariate feature divergence, testing the reproduction of domain-distinguishing linguistic features, and multivariate...",
+   "soon: ...o-visual methods under both frozen probing and fine-tuning. Code will be released.   </details>  - **[DropKV: Decoupling Residual-Output Pert..."
   ],
   "head": " \ud83d\ude80 Daily AI arXiv Digest Total Papers() Last Updated arXiv API License(LICENSE) \ud83d\udccc \u200bTracking Breakthroughs in: AI \u2022 NLP \u2022 CV \u2022 ML \u2022 Robotics \u23f0 \u200bUpdate Schedule: UTC 02:00 GMT+8 10:00 \ud83c\udf1f Today's Highlights - \ud83d\udd25 Hot Topic - B",
   "tier": "L",
@@ -5759,5 +5760,23 @@
   "head": " DASH DASH refines multiple denoising positions in parallel and advances a sliding window using a cumulative estimate of their contribution to action-output error. This release provides Efficient-WAM full prediction on R",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "Sem-Cap: Capability-Aware Arbitration for Semantic Intent-Based Shared Control. Robotics research project with paper, results and demonstration video.",
+  "arxiv": null,
+  "repo": "zhaodadu111/sem-cap",
+  "id_in_readme": false,
+  "title_in_readme": true,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 415,
+  "evidence": [],
+  "head": " Sem-Cap Capability-Aware Arbitration for Semantic Intent-Based Shared Control. Sem-Cap uses intent confidence and execution capability to share control between a human operator and a robot. This project page includes th",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  }
 ]

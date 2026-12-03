@@ -1168,5 +1168,10 @@
   "title": "Accelerating World Action Models at Test Time via Parallel Sampling",
   "arxiv": null,
   "repo": "liu-yuanzhe/DASH"
+ },
+ {
+  "title": "Sem-Cap: Capability-Aware Arbitration for Semantic Intent-Based Shared Control. Robotics research project with paper, results and demonstration video.",
+  "arxiv": null,
+  "repo": "zhaodadu111/sem-cap"
  }
 ]
