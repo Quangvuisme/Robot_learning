@@ -1228,5 +1228,10 @@
   "title": "Exploring scalable memory mechanisms for Vision-Language-Action models to enable long-horizon robotic manipulation and generalization.",
   "arxiv": null,
   "repo": "minminzi-creator/RoboMem-VLA"
+ },
+ {
+  "title": "STAR: Motion-Centric Action-Less Diffusion World Model (Improving TinyWorlds)",
+  "arxiv": null,
+  "repo": "peter010905/star-world-model"
  }
 ]
