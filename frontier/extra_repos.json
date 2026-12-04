@@ -1363,5 +1363,10 @@
   "title": "Toy action-conditioned world model on a 2D physics sim, NewtonRewards at toy scale",
   "arxiv": null,
   "repo": "yolaatar/tiny-newton-world-model"
+ },
+ {
+  "title": "Improving Causal Reasoning\u2013Action Faithfulness in Vision\u2013Language\u2013Action Models for Robotic Manipulation.",
+  "arxiv": null,
+  "repo": "yahyarimi/Causal-VLA-Research"
  }
 ]
