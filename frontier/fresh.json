@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 08:33Z",
+ "generated": "2026-12-04 09:03Z",
  "papers": [
   {
    "id": "2612.06308",
@@ -251,7 +251,7 @@
    "cat": "cs.RO",
    "comment": "Project Page: https://sage-physicalai.github.io/sagevla-a2",
    "hf": {
-    "up": 0,
+    "up": 2,
     "repo": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
     "stars": null,
     "proj": "https://sage-physicalai.github.io/sagevla-a2"

@@ -33,7 +33,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2231,
+  "stars": 2232,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -89,7 +89,7 @@
  },
  {
   "repo": "HorizonRobotics/HoloMotion",
-  "stars": 787,
+  "stars": 788,
   "pushed": "2026-12-02",
   "created": "2025-07-30",
   "desc": "A Foundation Model for Whole-Body Humanoid Control",
@@ -137,7 +137,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 153,
+  "stars": 154,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
