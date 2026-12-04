@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 17:33Z",
+ "generated": "2026-12-04 18:03Z",
  "papers": [
   {
    "id": "2612.06308",
@@ -651,7 +651,7 @@
    "cat": "cs.LG",
    "comment": "",
    "hf": {
-    "up": 11,
+    "up": 12,
     "repo": null,
     "stars": null,
     "proj": null
