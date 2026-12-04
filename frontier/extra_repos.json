@@ -1333,5 +1333,10 @@
   "title": "Latent world model and BFS planner on a 2D gridworld",
   "arxiv": null,
   "repo": "Devnash-Github/Action-Conditioned-World-Model"
+ },
+ {
+  "title": "Official Website & Leaderboard for HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark",
+  "arxiv": null,
+  "repo": "HumanoidDojo/HumanoidDojo.github.io"
  }
 ]
