@@ -1,155 +1,141 @@
 {
  "papers": [
   {
-   "id": "2612.06159",
-   "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+   "id": "2612.05833",
+   "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
    "date": "2026-12-03",
    "authors": [
-    "Chenhui Dong",
-    "Zhipeng Wang",
-    "Haozhe Xu",
-    "Wenhao Feng"
+    "Wontaek Kim",
+    "Daesol Cho",
+    "Jeongeun Park",
+    "Minjung Kim"
    ],
-   "abstract": "Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challeng",
+   "abstract": "A humanoid working among people must adjust its motion as the scene changes and reconsider what to do only when adjustment fails. Language models reason slowly, so agentic robot policies either follow a program written in advance or consult the model at every step. Neither decides when to reason: wh",
+   "cat": "cs.RO",
+   "comment": "19pages, 14figurs, project pages: https://dnjsxor999.github.io/Agentic-Motion-Adaptation/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05789",
+   "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+   "date": "2026-12-03",
+   "authors": [
+    "Binjie Zhang",
+    "Mike Zheng Shou"
+   ],
+   "abstract": "Vision-language-action (VLA) policies and streaming egocentric video models must track task progress when recurring visual scenes correspond to different stages of completion. Under this visual-progress aliasing, robotic policies often grasp again after finishing every subgoal (over-acting) or halt ",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05756",
+   "title": "DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning",
+   "date": "2026-12-03",
+   "authors": [
+    "Ruiqiang Wang",
+    "Fucai Zhu",
+    "Yanhou Lai",
+    "Koichi Hashimoto"
+   ],
+   "abstract": "Human-in-the-loop (HIL) reinforcement learning is promising for robotic manipulation, but applying it to dexterous hands remains difficult due to high-dimensional hand control and limited contact-state observability. We propose DexTacHIL-RL, a real-world visuo-tactile HIL-RL framework that represent",
+   "cat": "cs.RO",
+   "comment": "8 pages, 6 figures, 3 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05733",
+   "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+   "date": "2026-12-03",
+   "authors": [
+    "Simon Sukup",
+    "Albert Wilcox",
+    "Giuliano Albanese",
+    "Carl Brander"
+   ],
+   "abstract": "Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions. However, embodied CoT policies typically produce long, structured reasoning traces at every control step, sub",
+   "cat": "cs.RO",
+   "comment": "Project page: https://adaptive-vla-reasoning.github.io/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05699",
+   "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+   "date": "2026-12-03",
+   "authors": [
+    "Pengyu Yan",
+    "Yichen Zhu",
+    "Kaixuan Wang",
+    "Zecong Tang"
+   ],
+   "abstract": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2612.06153",
-   "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+   "id": "2612.05666",
+   "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
    "date": "2026-12-03",
    "authors": [
-    "Bofang Jia",
-    "Xinyang Song",
-    "Runxu He",
-    "Wei Xiao"
+    "Gangyang Li",
+    "Weitao Zhang",
+    "Hongwu Wang",
+    "Hongzhe Shi"
    ],
-   "abstract": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action ex",
+   "abstract": "Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads. However, conventional imitation learning relies on kinematic-only demonstrations lacking synchronized forces, whereas heuristic synthetic forces in simulation fail to cap",
    "cat": "cs.RO",
-   "comment": "21 pages, 8 figures, 8 tables. Project page: https://bofangjia.github.io/SIP/ Code: https://github.com/BofangJia/SIP",
+   "comment": "8 pages, 6 figures, 3 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05650",
+   "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+   "date": "2026-12-03",
+   "authors": [
+    "Aniello Raffaele Patrone"
+   ],
+   "abstract": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA ",
+   "cat": "cs.CV",
+   "comment": "11 pages, 5 figures, 5 tables. Code, configurations and per-episode results: https://github.com/nellopai/pusht-vla",
    "code_in_text": [
-    "https://github.com/BofangJia/SIP"
+    "https://github.com/nellopai/pusht-vla"
    ]
   },
   {
-   "id": "2612.06133",
-   "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+   "id": "2612.05625",
+   "title": "Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval",
    "date": "2026-12-03",
    "authors": [
-    "Jiahang Bai",
-    "Leyang Wang",
-    "Zixuan Huang",
-    "Wenxuan Guo"
+    "Takuma Tsukakoshi",
+    "Yang-Sen Lin",
+    "Toshihiko Fukushima",
+    "Masashi Hamaya"
    ],
-   "abstract": "Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1) decisive visual cues are fleeting during execution, and (2) most demonstrated actions are predictable from the current view al",
-   "cat": "cs.AI",
-   "comment": "Project page: https://jiahangbai.github.io/S2Mem/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.06111",
-   "title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
-   "date": "2026-12-03",
-   "authors": [
-    "David M\u00fcller",
-    "Sammy Christen",
-    "Dario Mylonopoulos",
-    "Moritz B\u00e4cher"
-   ],
-   "abstract": "Robotic characters require believable, stylized locomotion under precise velocity control. Their style is usually defined by animators, who can typically author only a few gait cycles per character, and these often differ in period, phase, and contact timing. Existing approaches struggle in this spa",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.06090",
-   "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
-   "date": "2026-12-03",
-   "authors": [
-    "Haoxiang Ma",
-    "Jiahao Jiang",
-    "Liqun He",
-    "Xiaoxu Xu"
-   ],
-   "abstract": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete",
-   "cat": "cs.RO",
-   "comment": "Project Page: https://sage-physicalai.github.io/sagevla-a2",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.06043",
-   "title": "DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
-   "date": "2026-12-03",
-   "authors": [
-    "Minghao Liu",
-    "Xueyi Zhang",
-    "Hrishika Bista",
-    "Kai Wang"
-   ],
-   "abstract": "We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video. Existing approaches either learn adaptation mechanisms whose generalization remains tied to the tasks and variations cov",
-   "cat": "cs.RO",
-   "comment": "Project page: https://demoprior2026.github.io/ Video: https://youtu.be/xkARWWog6E4",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.06032",
-   "title": "Autonomous Archery with a Humanoid Robot",
-   "date": "2026-12-03",
-   "authors": [
-    "Brooke Zita Vrbanic",
-    "MengCheng Lau"
-   ],
-   "abstract": "This paper presents the development and evaluation of an autonomous archery system for humanoid robots. The purpose of the project was to evaluate how effectively a humanoid robot can perform a precision sports task that requires coordinated biomechanics, reliable perception, and consistent autonomo",
-   "cat": "cs.RO",
-   "comment": "This paper has been accepted at the FIRA World Summit 2026, Markham, ON, Canada. https://events.avisengine.com/conferences/summit26",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.06007",
-   "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
-   "date": "2026-12-03",
-   "authors": [
-    "Lin Sha",
-    "Qinghai Miao",
-    "Min Huang",
-    "Wei Ji"
-   ],
-   "abstract": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable ",
-   "cat": "cs.CV",
-   "comment": "14 pages, 8 figures, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.05977",
-   "title": "Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation",
-   "date": "2026-12-03",
-   "authors": [
-    "Yingnan Guo",
-    "Jintao Kong",
-    "Zedong Chu",
-    "Minghua Luo"
-   ],
-   "abstract": "World action models (WAMs) jointly generate future observations and actions, yet individually plausible outputs may not describe the same physical transition. Existing consistency objectives mainly compare predicted transitions with externally specified or executed actions, leaving mismatches within",
-   "cat": "cs.CV",
-   "comment": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27)",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.05971",
-   "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
-   "date": "2026-12-03",
-   "authors": [
-    "Dongming Wu",
-    "Xilin He",
-    "Yijia Fan",
-    "Hangjian Ye"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. Nevertheless, both paradigms struggle to jointly reason over task intent, forecast visual outcomes, and output precise act",
+   "abstract": "Vision-language-action (VLA) models remain brittle on contact-rich manipulation. Object insertion requires force and tactile feedback, which is absent from the image-action corpora that pretrain VLA models. We ask how to supply force and tactile modality to a pretrained VLA from tens of demonstratio",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
   }
  ],
- "repos": []
+ "repos": [
+  {
+   "title": "HumanoidFR3",
+   "arxiv": null,
+   "repo": "Akshayr2003-alt/HumanoidFR3",
+   "id_in_readme": false,
+   "title_in_readme": true,
+   "name_in_readme": true,
+   "official_claim": false,
+   "unofficial_claim": false,
+   "coming_soon": false,
+   "usage": true,
+   "weights": false,
+   "len": 10615,
+   "evidence": [],
+   "head": " HumanoidFR3 A visitor booth built around the Franka FR3 robot arm. 1. A visitor fills in a short form on the booth website (laptop, or a paired iPad / phone) and gives consent. 2. They choose Just me or Group, then one ",
+   "tier": "B",
+   "why": "paper cited + runnable usage, no explicit 'official' claim"
+  }
+ ]
 }

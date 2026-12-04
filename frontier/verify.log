@@ -1,5 +1,4 @@
-Counter({'X': 123, 'L': 87, 'S': 85, 'B': 57, 'R': 4, 'A': 3})
-B AlvinYH/Art2Sim | Art2Sim: Learning Physically Executable Full- | paper cited + runnable usage, no explicit 'official' claim | weights
+Counter({'X': 124, 'L': 87, 'S': 83, 'B': 57, 'R': 4, 'A': 3})
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
 R nico-bohlinger/xmimic | XMimic and XSoma: Learning Humanoid Motion Tr | reproduction/unofficial | weights
@@ -63,3 +62,4 @@ B theSleepyPig/Sight-RLT-web | Official project website for Sight-RLT: Contr | p
 A BofangJia/SIP | Aligning Imagination to Action: Self-Imaginat | paper cited + official claim + runnable usage | weights
 B fabio-amadio/Humanoids2026-YAHMP-presentation | "What Matters in Humanoid General Motion Trac | paper cited + runnable usage, no explicit 'official' claim 
 B illimit3/stage-robotics | Stage by Stage: Coordinating Vision-Language- | paper cited + runnable usage, no explicit 'official' claim | weights
+B Akshayr2003-alt/HumanoidFR3 | HumanoidFR3 | paper cited + runnable usage, no explicit 'official' claim 

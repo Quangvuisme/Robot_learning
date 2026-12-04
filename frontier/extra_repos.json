@@ -1298,5 +1298,15 @@
   "title": "CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models",
   "arxiv": null,
   "repo": "ffengc/CLoSe-WAM"
+ },
+ {
+  "title": "HumanoidFR3",
+  "arxiv": null,
+  "repo": "Akshayr2003-alt/HumanoidFR3"
+ },
+ {
+  "title": "Diagnosing-and-Repairing-Vision-Language-Action-Models-through-Direct-Weight-Editing",
+  "arxiv": null,
+  "repo": "AnukritiSinghh/Diagnosing-and-Repairing-Vision-Language-Action-Models-through-Direct-Weight-Editing"
  }
 ]

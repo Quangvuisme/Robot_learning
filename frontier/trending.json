@@ -1,7 +1,7 @@
 [
  {
   "repo": "starVLA/starVLA",
-  "stars": 4008,
+  "stars": 4009,
   "pushed": "2026-11-26",
   "created": "2025-10-09",
   "desc": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
@@ -33,7 +33,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2225,
+  "stars": 2227,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -72,20 +72,20 @@
   "q": "dexterous manipulation"
  },
  {
+  "repo": "shengshu-ai/Motus2",
+  "stars": 812,
+  "pushed": "2026-11-22",
+  "created": "2026-09-11",
+  "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
+  "q": "dexterous manipulation"
+ },
+ {
   "repo": "sou350121/VLA-Handbook",
   "stars": 811,
   "pushed": "2026-12-04",
   "created": "2025-11-23",
   "desc": "本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。  不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战",
   "q": "vision-language-action"
- },
- {
-  "repo": "shengshu-ai/Motus2",
-  "stars": 811,
-  "pushed": "2026-11-22",
-  "created": "2026-09-11",
-  "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
-  "q": "dexterous manipulation"
  },
  {
   "repo": "HorizonRobotics/HoloMotion",
@@ -137,7 +137,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 143,
+  "stars": 145,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
