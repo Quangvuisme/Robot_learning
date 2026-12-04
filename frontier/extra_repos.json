@@ -1308,5 +1308,20 @@
   "title": "Diagnosing-and-Repairing-Vision-Language-Action-Models-through-Direct-Weight-Editing",
   "arxiv": null,
   "repo": "AnukritiSinghh/Diagnosing-and-Repairing-Vision-Language-Action-Models-through-Direct-Weight-Editing"
+ },
+ {
+  "title": "Traceable Adaptation and Deployment of Vision-Language-Action Policies",
+  "arxiv": null,
+  "repo": "jidaivita/traceable-vla-adaptation"
+ },
+ {
+  "title": "Unitree R1-version of SONIC v1.1",
+  "arxiv": null,
+  "repo": "Jay-Ye/GR00T-WholeBodyControl-R1"
+ },
+ {
+  "title": "Robust Action-Specialist Adaptation under Visual Corruptions",
+  "arxiv": null,
+  "repo": "jidaivita/robust-world-action-models"
  }
 ]
