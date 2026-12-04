@@ -137,7 +137,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 149,
+  "stars": 151,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
@@ -162,7 +162,7 @@
  {
   "repo": "Bench2Dex/Bench2Dex",
   "stars": 114,
-  "pushed": "2026-11-28",
+  "pushed": "2026-12-04",
   "created": "2026-08-14",
   "desc": "A Bimanual Manipulation Benchmark across Dexterous Hands with Simulated Visuo-Tactile Support",
   "q": "dexterous manipulation"
