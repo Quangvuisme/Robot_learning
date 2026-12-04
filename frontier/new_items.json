@@ -1,141 +1,135 @@
 {
  "papers": [
   {
-   "id": "2612.05833",
-   "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+   "id": "2612.06308",
+   "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
    "date": "2026-12-03",
    "authors": [
-    "Wontaek Kim",
-    "Daesol Cho",
-    "Jeongeun Park",
-    "Minjung Kim"
+    "Ziyao Shangguan",
+    "Ann Song",
+    "Tesca Fitzgerald"
    ],
-   "abstract": "A humanoid working among people must adjust its motion as the scene changes and reconsider what to do only when adjustment fails. Language models reason slowly, so agentic robot policies either follow a program written in advance or consult the model at every step. Neither decides when to reason: wh",
-   "cat": "cs.RO",
-   "comment": "19pages, 14figurs, project pages: https://dnjsxor999.github.io/Agentic-Motion-Adaptation/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.05789",
-   "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
-   "date": "2026-12-03",
-   "authors": [
-    "Binjie Zhang",
-    "Mike Zheng Shou"
-   ],
-   "abstract": "Vision-language-action (VLA) policies and streaming egocentric video models must track task progress when recurring visual scenes correspond to different stages of completion. Under this visual-progress aliasing, robotic policies often grasp again after finishing every subgoal (over-acting) or halt ",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.05756",
-   "title": "DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning",
-   "date": "2026-12-03",
-   "authors": [
-    "Ruiqiang Wang",
-    "Fucai Zhu",
-    "Yanhou Lai",
-    "Koichi Hashimoto"
-   ],
-   "abstract": "Human-in-the-loop (HIL) reinforcement learning is promising for robotic manipulation, but applying it to dexterous hands remains difficult due to high-dimensional hand control and limited contact-state observability. We propose DexTacHIL-RL, a real-world visuo-tactile HIL-RL framework that represent",
-   "cat": "cs.RO",
-   "comment": "8 pages, 6 figures, 3 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.05733",
-   "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
-   "date": "2026-12-03",
-   "authors": [
-    "Simon Sukup",
-    "Albert Wilcox",
-    "Giuliano Albanese",
-    "Carl Brander"
-   ],
-   "abstract": "Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions. However, embodied CoT policies typically produce long, structured reasoning traces at every control step, sub",
-   "cat": "cs.RO",
-   "comment": "Project page: https://adaptive-vla-reasoning.github.io/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.05699",
-   "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
-   "date": "2026-12-03",
-   "authors": [
-    "Pengyu Yan",
-    "Yichen Zhu",
-    "Kaixuan Wang",
-    "Zecong Tang"
-   ],
-   "abstract": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (",
+   "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, ",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2612.05666",
-   "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+   "id": "2612.06306",
+   "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
    "date": "2026-12-03",
    "authors": [
-    "Gangyang Li",
-    "Weitao Zhang",
-    "Hongwu Wang",
-    "Hongzhe Shi"
+    "Zuhao Liu",
+    "Tolga Birdal"
    ],
-   "abstract": "Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads. However, conventional imitation learning relies on kinematic-only demonstrations lacking synchronized forces, whereas heuristic synthetic forces in simulation fail to cap",
+   "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through",
    "cat": "cs.RO",
-   "comment": "8 pages, 6 figures, 3 tables",
+   "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2612.05650",
-   "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+   "id": "2612.06289",
+   "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
    "date": "2026-12-03",
    "authors": [
-    "Aniello Raffaele Patrone"
+    "Aditya Dutt",
+    "Rong Xue",
+    "Benjamin J Kolligs",
+    "Junjie Ye"
    ],
-   "abstract": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA ",
-   "cat": "cs.CV",
-   "comment": "11 pages, 5 figures, 5 tables. Code, configurations and per-episode results: https://github.com/nellopai/pusht-vla",
-   "code_in_text": [
-    "https://github.com/nellopai/pusht-vla"
-   ]
+   "abstract": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during p",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
   },
   {
-   "id": "2612.05625",
-   "title": "Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval",
+   "id": "2612.06274",
+   "title": "Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay",
    "date": "2026-12-03",
    "authors": [
-    "Takuma Tsukakoshi",
-    "Yang-Sen Lin",
-    "Toshihiko Fukushima",
-    "Masashi Hamaya"
+    "Zhewen Zheng",
+    "Simon Minami",
+    "Jyun-Ting Song",
+    "Nicol\u00e1s Ugrinovic"
    ],
-   "abstract": "Vision-language-action (VLA) models remain brittle on contact-rich manipulation. Object insertion requires force and tactile feedback, which is absent from the image-action corpora that pretrain VLA models. We ask how to supply force and tactile modality to a pretrained VLA from tens of demonstratio",
+   "abstract": "Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay. This is challenging because the hands occlude the very regions of clay being deformed, while the clay's continuous deformation makes it difficult to attach markers tha",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06272",
+   "title": "Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion",
+   "date": "2026-12-03",
+   "authors": [
+    "Vaughn Gzenda",
+    "Robin Chhabra"
+   ],
+   "abstract": "Soft slender mobile robots locomote through distributed body deformation and interaction with environment, yet conventional rod formulations do not explicitly relate these deformations to the resulting whole-body rigid motion. We develop a planar Lagrange--Poincare--Cosserat (LPC) formulation that s",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06259",
+   "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+   "date": "2026-12-03",
+   "authors": [
+    "Kehlani Fay",
+    "Michael Tolley",
+    "Sha Yi",
+    "Xiaolong Wang"
+   ],
+   "abstract": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We pre",
+   "cat": "cs.RO",
+   "comment": "Project website: https://an-axolotl.github.io/Language-Co-Design/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06236",
+   "title": "Compensating for Time Delay in Risk-Sensitive Teleoperation",
+   "date": "2026-12-03",
+   "authors": [
+    "Mason O. Smith",
+    "Ash Srivastava",
+    "Chinmay Amrutkar",
+    "Wenlong Zhang"
+   ],
+   "abstract": "Teleoperated robots are subject to bidirectional network delay: the operator's downlink observations and uplink commands reach their destinations late. This work posits that operators compensate for the downlink delay by forming an uncertain belief about the undelayed state and choosing a risk-sensi",
+   "cat": "cs.RO",
+   "comment": "33 pages, 9 figures. Submitted to ACM Transactions on Human-Robot Interaction",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06199",
+   "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+   "date": "2026-12-03",
+   "authors": [
+    "Tianhao Zang",
+    "Pengfei Zhou",
+    "Hanyu Zhou",
+    "Haidong Huang"
+   ],
+   "abstract": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We int",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06185",
+   "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
+   "date": "2026-12-03",
+   "authors": [
+    "Zhihao Sun",
+    "Xinjiang Wang",
+    "Yujian Hu",
+    "Liu Liu"
+   ],
+   "abstract": "Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn shared representations across embodiments. Grounding shared world-action re",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
   }
  ],
- "repos": [
-  {
-   "title": "HumanoidFR3",
-   "arxiv": null,
-   "repo": "Akshayr2003-alt/HumanoidFR3",
-   "id_in_readme": false,
-   "title_in_readme": true,
-   "name_in_readme": true,
-   "official_claim": false,
-   "unofficial_claim": false,
-   "coming_soon": false,
-   "usage": true,
-   "weights": false,
-   "len": 10615,
-   "evidence": [],
-   "head": " HumanoidFR3 A visitor booth built around the Franka FR3 robot arm. 1. A visitor fills in a short form on the booth website (laptop, or a paired iPad / phone) and gives consent. 2. They choose Just me or Group, then one ",
-   "tier": "B",
-   "why": "paper cited + runnable usage, no explicit 'official' claim"
-  }
- ]
+ "repos": []
 }

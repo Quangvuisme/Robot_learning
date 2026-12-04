@@ -1,6 +1,180 @@
 {
- "generated": "2026-12-04 04:33Z",
+ "generated": "2026-12-04 05:03Z",
  "papers": [
+  {
+   "id": "2612.06308",
+   "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+   "date": "2026-12-03",
+   "authors": [
+    "Ziyao Shangguan",
+    "Ann Song",
+    "Tesca Fitzgerald"
+   ],
+   "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06306",
+   "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+   "date": "2026-12-03",
+   "authors": [
+    "Zuhao Liu",
+    "Tolga Birdal"
+   ],
+   "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06301",
+   "title": "Agentic Policies: A Tutorial",
+   "date": "2026-12-03",
+   "authors": [
+    "Benjamin A. Christie",
+    "Simon Stepputtis",
+    "Dylan P. Losey"
+   ],
+   "abstract": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. Agentic policies take a dif",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06297",
+   "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+   "date": "2026-12-03",
+   "authors": [
+    "Mingfei Chen",
+    "Amrita Mazumdar",
+    "Elie Aljalbout",
+    "Alperen Degirmenci"
+   ],
+   "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational",
+   "cat": "cs.RO",
+   "comment": "Project website: https://research.nvidia.com/labs/amri/projects/RoboLINE",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06289",
+   "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+   "date": "2026-12-03",
+   "authors": [
+    "Aditya Dutt",
+    "Rong Xue",
+    "Benjamin J Kolligs",
+    "Junjie Ye"
+   ],
+   "abstract": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during p",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06274",
+   "title": "Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay",
+   "date": "2026-12-03",
+   "authors": [
+    "Zhewen Zheng",
+    "Simon Minami",
+    "Jyun-Ting Song",
+    "Nicolás Ugrinovic"
+   ],
+   "abstract": "Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay. This is challenging because the hands occlude the very regions of clay being deformed, while the clay's continuous deformation makes it difficult to attach markers tha",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06272",
+   "title": "Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion",
+   "date": "2026-12-03",
+   "authors": [
+    "Vaughn Gzenda",
+    "Robin Chhabra"
+   ],
+   "abstract": "Soft slender mobile robots locomote through distributed body deformation and interaction with environment, yet conventional rod formulations do not explicitly relate these deformations to the resulting whole-body rigid motion. We develop a planar Lagrange--Poincare--Cosserat (LPC) formulation that s",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06259",
+   "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+   "date": "2026-12-03",
+   "authors": [
+    "Kehlani Fay",
+    "Michael Tolley",
+    "Sha Yi",
+    "Xiaolong Wang"
+   ],
+   "abstract": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We pre",
+   "cat": "cs.RO",
+   "comment": "Project website: https://an-axolotl.github.io/Language-Co-Design/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06252",
+   "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+   "date": "2026-12-03",
+   "authors": [
+    "Xinyue Zhu",
+    "Shuangyu Xie",
+    "Kaiyuan Chen",
+    "Uksang Yoo"
+   ],
+   "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06236",
+   "title": "Compensating for Time Delay in Risk-Sensitive Teleoperation",
+   "date": "2026-12-03",
+   "authors": [
+    "Mason O. Smith",
+    "Ash Srivastava",
+    "Chinmay Amrutkar",
+    "Wenlong Zhang"
+   ],
+   "abstract": "Teleoperated robots are subject to bidirectional network delay: the operator's downlink observations and uplink commands reach their destinations late. This work posits that operators compensate for the downlink delay by forming an uncertain belief about the undelayed state and choosing a risk-sensi",
+   "cat": "cs.RO",
+   "comment": "33 pages, 9 figures. Submitted to ACM Transactions on Human-Robot Interaction",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06199",
+   "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+   "date": "2026-12-03",
+   "authors": [
+    "Tianhao Zang",
+    "Pengfei Zhou",
+    "Hanyu Zhou",
+    "Haidong Huang"
+   ],
+   "abstract": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We int",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.06185",
+   "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
+   "date": "2026-12-03",
+   "authors": [
+    "Zhihao Sun",
+    "Xinjiang Wang",
+    "Yujian Hu",
+    "Liu Liu"
+   ],
+   "abstract": "Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn shared representations across embodiments. Grounding shared world-action re",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
   {
    "id": "2612.06159",
    "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
@@ -813,7 +987,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 208,
+    "up": 214,
     "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
     "stars": 63,
     "proj": "https://embodiverse.github.io"
@@ -894,7 +1068,7 @@
    "cat": "cs.CV",
    "comment": "Project Page: https://research.nvidia.com/labs/amri/projects/codecmem/",
    "hf": {
-    "up": 2,
+    "up": 3,
     "repo": null,
     "stars": null,
     "proj": "https://research.nvidia.com/labs/amri/projects/codecmem/"
@@ -1626,197 +1800,6 @@
    "abstract": "End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene layout or robot morphology shifts. Modular tool-calling agents decouple low-level control, yet still rely on foundation mode",
    "cat": "cs.RO",
    "comment": "9 pages, 4 figures, 5 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02952",
-   "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
-   "date": "2026-12-02",
-   "authors": [
-    "Jan Stiefel",
-    "Arthur Alleaume",
-    "Jonathan Allen",
-    "Qi Wu"
-   ],
-   "abstract": "Agentic robot systems, in which multimodal large language models (MLLMs) plan and act through tools, can follow open-ended instructions. When controlling a physical robot that works alongside people, however, they are slow to react and hard to extend: a capable model needs seconds per decision, so a",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02941",
-   "title": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
-   "date": "2026-12-02",
-   "authors": [
-    "Yangchenchen Jin",
-    "Yuning Han",
-    "Yudong Liu",
-    "Yunze Man"
-   ],
-   "abstract": "Test-time scaling (TTS) improves the performance of vision-language-action (VLA) models by sampling multiple candidate actions and selecting the best one at each action step. However, applying TTS at every step introduces substantial computational overhead from both candidate generation and selectio",
-   "cat": "cs.RO",
-   "comment": "Project page: https://yangchenchen-jin.github.io/SGE-page/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02910",
-   "title": "EXOperation: Teaching a Dexterous Robot Hand from Within",
-   "date": "2026-12-01",
-   "authors": [
-    "Hughson Wong",
-    "Hongyi Fan",
-    "Yue Yang",
-    "Thomas Chang"
-   ],
-   "abstract": "Teleoperation collects demonstrations on the deployment robot but remains slow and prone to failure, while many UMI-style interfaces simplify collection at the cost of an embodiment gap. We present Exoperation, which closes this gap by making the demonstration interface and the execution hardware th",
-   "cat": "cs.RO",
-   "comment": "9 pages, 7 figures, 3 tables. Hughson Wong and Hongyi Fan contributed equally. Luyang Hu and Quanting Xie jointly advised this work",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02878",
-   "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
-   "date": "2026-12-01",
-   "authors": [
-    "Yuan Gao",
-    "Chen Li",
-    "Lim Yung Loon",
-    "Finn Rasmus Schäfer"
-   ],
-   "abstract": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language",
-   "cat": "cs.CV",
-   "comment": "35 pages, 16 figures, 29 tables (including appendix). Project page: https://tum-avs.github.io/Loop2Scenic/",
-   "hf": {
-    "up": 4,
-    "repo": null,
-    "stars": null,
-    "proj": "https://tum-avs.github.io/Loop2Scenic/"
-   },
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02821",
-   "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-   "date": "2026-12-01",
-   "authors": [
-    "Zijian Chen",
-    "Gonçalo Faria",
-    "Jingming Zhuo",
-    "Rulin Shao"
-   ],
-   "abstract": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for",
-   "cat": "cs.CL",
-   "comment": "",
-   "hf": {
-    "up": 13,
-    "repo": "https://github.com/allenai/dr-tulu2",
-    "stars": 68,
-    "proj": "https://allenai.org/blog/dr-tulu2"
-   },
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02746",
-   "title": "CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning",
-   "date": "2026-12-01",
-   "authors": [
-    "Kuanyen Liu",
-    "Ren-jyun Huang",
-    "Chong-Yan Chen",
-    "Ning-Han Liu"
-   ],
-   "abstract": "Diffusion Policy Policy Optimization (DPPO) treats the denoising chain as an inner MDP, but its on-policy updates discard every chain after one iteration. This is costly when environment interaction is scarce: on robomimic TRANSPORT with 10 parallel environments, DPPO collapses to 0.05 success. We i",
-   "cat": "cs.LG",
-   "comment": "Accepted at AAAI 2027. 27 pages",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02720",
-   "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-   "date": "2026-12-01",
-   "authors": [
-    "Milan Ganai",
-    "Brett Barkley",
-    "Katie Luo",
-    "Dragomir Anguelov"
-   ],
-   "abstract": "Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a",
-   "cat": "cs.AI",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02450",
-   "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
-   "date": "2026-12-01",
-   "authors": [
-    "Maksat Kengeskanov",
-    "Nina Konovalova",
-    "Ramazan Fazylov",
-    "Fabio Pizzati"
-   ],
-   "abstract": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and physical plausibility. While recent work has made great progress in human motion generation, generat",
-   "cat": "cs.CV",
-   "comment": "Project page: https://kmaksatk.github.io/rococo",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02446",
-   "title": "WASD: Writing Agents Steer Dreams",
-   "date": "2026-12-01",
-   "authors": [
-    "Xi Lin",
-    "Zhixu Li",
-    "Wenqian Zhang",
-    "Zhenghao Ni"
-   ],
-   "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02385",
-   "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
-   "date": "2026-12-01",
-   "authors": [
-    "Weiwei Gu",
-    "Prabin Kumar Rath",
-    "Prabhath Adireddi",
-    "Kartikay Milind Pangaonkar"
-   ],
-   "abstract": "Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, little is studied about how effectively the general population can control and teach novel skills to r",
-   "cat": "cs.RO",
-   "comment": "In Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI 2027). 15 pages, 3 figures, 6 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.02347",
-   "title": "Beyond the Average Velocity: Temporal Moments and a Legendre View of MeanFlow",
-   "date": "2026-12-01",
-   "authors": [
-    "Venkataraman Natarajan Iyer"
-   ],
-   "abstract": "MeanFlow learns the average velocity of a flow over a time interval, which lets a generative model cross the interval in one network evaluation. The average is only the zeroth temporal moment of the velocity: two intervals can share it while the velocity inside behaves very differently, and that beh",
-   "cat": "cs.RO",
-   "comment": "11 pages, 1 figure, 3 tables. v2: added CIFAR-10 results. Code: https://github.com/Venky14062001/AdaptiveMeanFlow",
-   "code_in_text": [
-    "https://github.com/Venky14062001/AdaptiveMeanFlow"
-   ]
-  },
-  {
-   "id": "2612.02556",
-   "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Yangkun Zhu",
-    "Yifan Zhu",
-    "Chengyu Lin",
-    "Jiaqi Quan"
-   ],
-   "abstract": "Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first V",
-   "cat": "cs.RO",
-   "comment": "",
    "code_in_text": []
   }
  ]
