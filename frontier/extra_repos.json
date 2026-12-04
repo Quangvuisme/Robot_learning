@@ -1268,5 +1268,20 @@
   "title": "End-to-end MuJoCo + LeRobot Vision-Language-Action (SmolVLA) benchmark for language-conditioned earthmoving and sorting.",
   "arxiv": null,
   "repo": "guohere/vla-quarry-benchmark"
+ },
+ {
+  "title": "Official project page for S\u00b2Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models.",
+  "arxiv": null,
+  "repo": "JiahangBai/s2mem-project-page"
+ },
+ {
+  "title": "A research project investigating short-horizon robotic action ranking using pretrained JEPA world models. We evaluate model-based planning in Meta-World by comparing single-candidate selection, random selection, JEPA-based ranking, and CEM-based optimization across different candidate budgets and prediction horizons.",
+  "arxiv": null,
+  "repo": "NickolasSaliem006/jepa-wm-action-ranking"
+ },
+ {
+  "title": "Research question: Does a World Action Model's imagined future carry failure information that its actions and internal features don't already carry?",
+  "arxiv": null,
+  "repo": "syedwajiulhassan715-rgb/WAM-foresight"
  }
 ]

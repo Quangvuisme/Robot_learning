@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 23:33Z",
+ "generated": "2026-12-04 00:03Z",
  "papers": [
   {
    "id": "2612.04362",
@@ -15,7 +15,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 178,
+    "up": 180,
     "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
     "stars": 63,
     "proj": "https://embodiverse.github.io"
