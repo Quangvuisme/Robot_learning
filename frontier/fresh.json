@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-04 02:33Z",
+ "generated": "2026-12-04 03:03Z",
  "papers": [
+  {
+   "id": "2612.05412",
+   "title": "When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents",
+   "date": "2026-12-03",
+   "authors": [
+    "Zhecheng Hu",
+    "Yuanyi Xu",
+    "Siyu Li",
+    "Zhixu Li"
+   ],
+   "abstract": "Vision-language-action (VLA) agents in 3D games condition each step on recent video frames and their own past actions to sustain motion across occlusions. When the scene changes abruptly, however, those past actions can override current vision: in Minecraft, an agent can note that a target vanished ",
+   "cat": "cs.CV",
+   "comment": "15 pages, 5 figures, 13 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05381",
+   "title": "CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models",
+   "date": "2026-12-03",
+   "authors": [
+    "Fengcheng Yu",
+    "Dhruv Parikh",
+    "Thang Vu",
+    "Maulik Bhatt"
+   ],
+   "abstract": "Driving world-action models (WAMs) jointly generate future video and vehicle trajectories. A WAM trained on human driving logs sees the outcomes of the driver's actions but receives no feedback on its own plans. We introduce CLoSe-WAM, which uses closed-loop self-correction to improve both the plans",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05318",
+   "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
+   "date": "2026-12-03",
+   "authors": [
+    "Han Yu",
+    "Yubiao Ma"
+   ],
+   "abstract": "Unlike model-free reinforcement learning, which relies on scalar returns, differentiable world-model control learns exclusively via first-order pathwise gradients through imagined dynamics. While systems such as SuperMimic enable fast whole-body humanoid tracking, scaling to agile skills exposes thr",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05317",
+   "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+   "date": "2026-12-03",
+   "authors": [
+    "Jianheng Hu",
+    "Yunpeng Zhang",
+    "Dongfang Xu",
+    "Dalong Du"
+   ],
+   "abstract": "Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode. Test-time selection over sampled candidate chunks offers a promising way to address this issue. However, most existing selectors compress every j",
+   "cat": "cs.CV",
+   "comment": "Accepted at AAAI 2027. Extended version with technical appendix. 29 pages",
+   "code_in_text": []
+  },
   {
    "id": "2612.04953",
    "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
@@ -191,7 +249,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 189,
+    "up": 196,
     "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
     "stars": 63,
     "proj": "https://embodiverse.github.io"
@@ -823,7 +881,7 @@
    "cat": "cs.RO",
    "comment": "Project page: https://dexunison.github.io/",
    "hf": {
-    "up": 2,
+    "up": 3,
     "repo": null,
     "stars": null,
     "proj": "https://dexunison.github.io/"
@@ -1065,7 +1123,7 @@
    "cat": "cs.CV",
    "comment": "35 pages, 16 figures, 29 tables (including appendix). Project page: https://tum-avs.github.io/Loop2Scenic/",
    "hf": {
-    "up": 3,
+    "up": 4,
     "repo": null,
     "stars": null,
     "proj": "https://tum-avs.github.io/Loop2Scenic/"
@@ -1086,7 +1144,7 @@
    "cat": "cs.CL",
    "comment": "",
    "hf": {
-    "up": 1,
+    "up": 7,
     "repo": "https://github.com/allenai/dr-tulu2",
     "stars": null,
     "proj": "https://allenai.org/blog/dr-tulu2"
@@ -1780,66 +1838,6 @@
    "abstract": "Driving vision-language-action (VLA) models generate language descriptions to guide trajectory prediction, yet detailed reasoning does not necessarily lead to better performance. We present CoMeT-VLA, an offline trajectory-feedback post-training framework that optimizes the upstream language policy ",
    "cat": "cs.RO",
    "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01342",
-   "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Chengzhi Zhao",
-    "Hongbo Duan",
-    "Yueyang Weng",
-    "Xiaopeng Zhang"
-   ],
-   "abstract": "World action models (WAMs) provide a promising learning paradigm for robotic manipulation by jointly modeling future observations and robot actions. However, most existing methods operate in 2D image spaces, making it difficult to explicitly capture spatial scene dynamics, maintain cross-view geomet",
-   "cat": "cs.RO",
-   "comment": "CoRL 2026, Project page: https://xyz1206.github.io/GSWAM/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01298",
-   "title": "Consecutive Action Chunks Generation for Vision-Language-Action Models",
-   "date": "2026-12-01",
-   "authors": [
-    "Xiaojie Zhang",
-    "Qichen Tan",
-    "Jinghao Zhou",
-    "Pengfei Zhang"
-   ],
-   "abstract": "Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences. However, continuity within individual action chunks does not guarantee continuity between successive chunks. Conditioned on the same multimodal context, the action expert can genera",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01225",
-   "title": "SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Zhifeng Rao",
-    "Xiaoyu Guo",
-    "Bo Ren",
-    "Zhen Tian"
-   ],
-   "abstract": "Executable code policies offer a transparent representation for robot manipulation, yet multi-stage tasks often fail when an action completes locally while leaving the physical workspace unready for the next step. We introduce SCAR, a framework that combines stage contracts with feedback-driven poli",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01192",
-   "title": "When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models",
-   "date": "2026-12-01",
-   "authors": [
-    "Yafei Ou",
-    "Songxiao Yang",
-    "Pengyu Dai",
-    "Haolin Wang"
-   ],
-   "abstract": "Vision-language-action (VLA) models operating around protected objects must respect object-specific manipulation prohibitions. This study examines whether such prohibitions can nevertheless be bypassed by requests that name a permitted target but describe it with the restricted object's visible attr",
-   "cat": "cs.CV",
-   "comment": "29 pages, 9 figures, 19 tables",
    "code_in_text": []
   }
  ]
