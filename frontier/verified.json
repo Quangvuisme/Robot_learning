@@ -2246,9 +2246,9 @@
   "coming_soon": false,
   "usage": true,
   "weights": true,
-  "len": 11337,
+  "len": 11188,
   "evidence": [],
-  "head": " Real-Time Human-to-Humanoid Motion Retargeting with Voice Control (Unitree G1) This project extends my MediaPipe gesture-controlled prosthetic hand from one hand to the full body. The same webcam \u2192 MediaPipe \u2192 UDP patte",
+  "head": " Real-Time Human-to-Humanoid Motion Retargeting with Voice Control (Unitree G1) A webcam watches a person, and a simulated Unitree G1 humanoid copies them. This extends my MediaPipe prosthetic hand from one hand to the w",
   "tier": "B",
   "why": "paper cited + runnable usage, no explicit 'official' claim"
  },
@@ -6277,5 +6277,12 @@
   "head": " Robust Action-Specialist Adaptation under Visual Corruptions \u89c6\u89c9\u6270\u52a8\u4e0b\u4e16\u754c\u52a8\u4f5c\u6a21\u578b\u7684\u52a8\u4f5c\u4e13\u5bb6\u9c81\u68d2\u9002\u914d This project studies whether an existing world-action model can improve closed-loop manipulation under visual corruption by adapting its ",
   "tier": "B",
   "why": "paper cited + runnable usage, no explicit 'official' claim"
+ },
+ {
+  "title": "humanoid_dashboard",
+  "arxiv": null,
+  "repo": "TingLOUg/humanoid_dashboard",
+  "tier": "X",
+  "why": "no README or private"
  }
 ]

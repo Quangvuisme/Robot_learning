@@ -1323,5 +1323,10 @@
   "title": "Robust Action-Specialist Adaptation under Visual Corruptions",
   "arxiv": null,
   "repo": "jidaivita/robust-world-action-models"
+ },
+ {
+  "title": "humanoid_dashboard",
+  "arxiv": null,
+  "repo": "TingLOUg/humanoid_dashboard"
  }
 ]
