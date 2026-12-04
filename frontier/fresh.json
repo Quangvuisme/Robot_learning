@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 08:03Z",
+ "generated": "2026-12-04 08:33Z",
  "papers": [
   {
    "id": "2612.06308",
@@ -250,6 +250,12 @@
    "abstract": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete",
    "cat": "cs.RO",
    "comment": "Project Page: https://sage-physicalai.github.io/sagevla-a2",
+   "hf": {
+    "up": 0,
+    "repo": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+    "stars": null,
+    "proj": "https://sage-physicalai.github.io/sagevla-a2"
+   },
    "code_in_text": []
   },
   {
@@ -993,9 +999,9 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 232,
+    "up": 237,
     "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
-    "stars": 63,
+    "stars": 81,
     "proj": "https://embodiverse.github.io"
    },
    "code_in_text": []
