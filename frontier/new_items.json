@@ -1,4 +1,141 @@
 {
- "papers": [],
- "repos": []
+ "papers": [
+  {
+   "id": "2612.04953",
+   "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
+   "date": "2026-12-03",
+   "authors": [
+    "Kin Chit Chao",
+    "Shu Jui Chang",
+    "Di Wu"
+   ],
+   "abstract": "Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, but running these models at every control step repeats work whose results are often still valid. This survey examines system-level approaches to reducing this redundancy through thr",
+   "cat": "cs.RO",
+   "comment": "13 pages, 3 tables. Survey paper",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04922",
+   "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+   "date": "2026-12-03",
+   "authors": [
+    "Canyu Chen",
+    "Yuguang Yang",
+    "Jianing Pang",
+    "Zhewen Tan"
+   ],
+   "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving trajectory planning. While explicit test-time thinking has driven mainstream progress in Large Language Models (LLMs), how to effectively utilize reasoning in driving VLA remains unsettled. We revisit thi",
+   "cat": "cs.CV",
+   "comment": "Accepted at NeurIPS 2026 as Poster",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04896",
+   "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+   "date": "2026-12-03",
+   "authors": [
+    "Juyi Lin",
+    "Siyuan Ma",
+    "Yu Qi",
+    "Jingwu Luo"
+   ],
+   "abstract": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery. A vision-language orchestrator that hands a VLA one subgoal at a time can follow such instructions, but the VLA is trained with",
+   "cat": "cs.RO",
+   "comment": "29 pages, 19 figures, 23 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04886",
+   "title": "Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules",
+   "date": "2026-12-03",
+   "authors": [
+    "Tianqi Wang",
+    "Yang Chen",
+    "Jie Zhang",
+    "Li Shen"
+   ],
+   "abstract": "Continual Imitation Learning (CIL) studies how a policy can learn successive tasks while retaining previous skills, yet World Action Models (WAMs) remain susceptible to catastrophic forgetting during sequential adaptation. Replay-free CIL for WAMs remains underexplored. Many WAMs use interconnected ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04860",
+   "title": "QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains",
+   "date": "2026-12-03",
+   "authors": [
+    "Quancheng Qian",
+    "Peng Zhai",
+    "Zonghao Zhang",
+    "Long Yang"
+   ],
+   "abstract": "Equipping quadruped robots with manipulators significantly expands their operational workspace. However, for small-scale systems constrained by limited joint torques, achieving robust whole-body control on unstructured terrains remains a substantial challenge. Existing learning-based methods often f",
+   "cat": "cs.RO",
+   "comment": "Accepted for IEEE Robotics and Automation Letters (RA-L)",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04822",
+   "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains",
+   "date": "2026-12-03",
+   "authors": [
+    "Jimin Song",
+    "Yongsik Jin",
+    "Sang Jun Lee"
+   ],
+   "abstract": "Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent representations. However,",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04796",
+   "title": "Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair",
+   "date": "2026-12-03",
+   "authors": [
+    "Mukesh Mani Tripathi",
+    "Huang Xin",
+    "Qingqing Li"
+   ],
+   "abstract": "Repair tasks differ fundamentally from robotic assembly, requiring fault localization, reverse dependency reasoning, and safe interaction with structurally degraded objects. While recent vision-language models have shown promise for high-level task reasoning, applying them to repair scenarios demand",
+   "cat": "cs.RO",
+   "comment": "9 pages, 8 figures, 5 tables. Published in the AAAI Spring Symposium Series (SSS 2026)",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04672",
+   "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
+   "date": "2026-12-02",
+   "authors": [
+    "Cigdem Kokenoz",
+    "Alkim Domeke",
+    "Christopher Salas",
+    "Long Cheng"
+   ],
+   "abstract": "Driving vision-language-action (VLA) models commit to a trajectory from whatever sensors they are given, with no native signal that the stream is not enough. We ask whether that signal is already in the model: can its own sampling disagreement (dispersion, measured before acting) tell it when its se",
+   "cat": "cs.CV",
+   "comment": "13 pages, 9 figures",
+   "code_in_text": []
+  }
+ ],
+ "repos": [
+  {
+   "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+   "arxiv": null,
+   "repo": "illimit3/stage-robotics",
+   "id_in_readme": false,
+   "title_in_readme": true,
+   "name_in_readme": true,
+   "official_claim": false,
+   "unofficial_claim": false,
+   "coming_soon": false,
+   "usage": true,
+   "weights": true,
+   "len": 17766,
+   "evidence": [],
+   "head": " Stage by Stage Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation arXiv Project Showcase Public Rollouts(data/rollouts/README.md) Benchmarks(benchmark-results) STAGE is an infere",
+   "tier": "B",
+   "why": "paper cited + runnable usage, no explicit 'official' claim"
+  }
+ ]
 }

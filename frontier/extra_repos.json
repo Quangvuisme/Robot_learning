@@ -1283,5 +1283,10 @@
   "title": "Research question: Does a World Action Model's imagined future carry failure information that its actions and internal features don't already carry?",
   "arxiv": null,
   "repo": "syedwajiulhassan715-rgb/WAM-foresight"
+ },
+ {
+  "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+  "arxiv": null,
+  "repo": "illimit3/stage-robotics"
  }
 ]

@@ -1,6 +1,182 @@
 {
- "generated": "2026-12-04 01:33Z",
+ "generated": "2026-12-04 02:33Z",
  "papers": [
+  {
+   "id": "2612.04953",
+   "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
+   "date": "2026-12-03",
+   "authors": [
+    "Kin Chit Chao",
+    "Shu Jui Chang",
+    "Di Wu"
+   ],
+   "abstract": "Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, but running these models at every control step repeats work whose results are often still valid. This survey examines system-level approaches to reducing this redundancy through thr",
+   "cat": "cs.RO",
+   "comment": "13 pages, 3 tables. Survey paper",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04922",
+   "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+   "date": "2026-12-03",
+   "authors": [
+    "Canyu Chen",
+    "Yuguang Yang",
+    "Jianing Pang",
+    "Zhewen Tan"
+   ],
+   "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving trajectory planning. While explicit test-time thinking has driven mainstream progress in Large Language Models (LLMs), how to effectively utilize reasoning in driving VLA remains unsettled. We revisit thi",
+   "cat": "cs.CV",
+   "comment": "Accepted at NeurIPS 2026 as Poster",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04906",
+   "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+   "date": "2026-12-03",
+   "authors": [
+    "Baojun Guo",
+    "Yingtian Xu",
+    "Yi Liu",
+    "Liangsong Lu"
+   ],
+   "abstract": "Egocentric (EGO) data play a critical role in training robot foundation models. High-quality egocentric data for embodied foundation models can be substantially more useful when paired with accurate hand pose and contact information; such information is currently acquired primarily using sensing glo",
+   "cat": "cs.CV",
+   "comment": "10 pages, 6 figures",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04896",
+   "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+   "date": "2026-12-03",
+   "authors": [
+    "Juyi Lin",
+    "Siyuan Ma",
+    "Yu Qi",
+    "Jingwu Luo"
+   ],
+   "abstract": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery. A vision-language orchestrator that hands a VLA one subgoal at a time can follow such instructions, but the VLA is trained with",
+   "cat": "cs.RO",
+   "comment": "29 pages, 19 figures, 23 tables",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04886",
+   "title": "Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules",
+   "date": "2026-12-03",
+   "authors": [
+    "Tianqi Wang",
+    "Yang Chen",
+    "Jie Zhang",
+    "Li Shen"
+   ],
+   "abstract": "Continual Imitation Learning (CIL) studies how a policy can learn successive tasks while retaining previous skills, yet World Action Models (WAMs) remain susceptible to catastrophic forgetting during sequential adaptation. Replay-free CIL for WAMs remains underexplored. Many WAMs use interconnected ",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04860",
+   "title": "QLIMB: End-to-End Whole-Body Control for Quadruped Loco-Manipulation and Balance on Complex Terrains",
+   "date": "2026-12-03",
+   "authors": [
+    "Quancheng Qian",
+    "Peng Zhai",
+    "Zonghao Zhang",
+    "Long Yang"
+   ],
+   "abstract": "Equipping quadruped robots with manipulators significantly expands their operational workspace. However, for small-scale systems constrained by limited joint torques, achieving robust whole-body control on unstructured terrains remains a substantial challenge. Existing learning-based methods often f",
+   "cat": "cs.RO",
+   "comment": "Accepted for IEEE Robotics and Automation Letters (RA-L)",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04842",
+   "title": "Learning Visual Navigation Policies through Differentiable Motion Prediction",
+   "date": "2026-12-03",
+   "authors": [
+    "Longrui Yang",
+    "Nianjin Ye",
+    "Zhenyu Hou",
+    "Bo Yang"
+   ],
+   "abstract": "Quadruped navigation requires velocity commands that account for the execution response of the robot and its locomotion controller. We learn compact visual navigation policies through a differentiable motion predictor trained on recorded execution. The predictor maps measured states and candidate co",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04833",
+   "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+   "date": "2026-12-03",
+   "authors": [
+    "Ziqi Wen",
+    "Ting Xu",
+    "Aidi Lin",
+    "Kai Yu"
+   ],
+   "abstract": "Medical images provide partial observations of human anatomy, yet whether artificial intelligence can model the underlying anatomy of an individual patient from incomplete observations remains largely unexplored. Here we introduce VESALIUS, a generalist anatomical world model that infers a spatially",
+   "cat": "eess.IV",
+   "comment": "61 pages, 6 figures. Project page: https://vesalius.pai-healthcare.com",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04822",
+   "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains",
+   "date": "2026-12-03",
+   "authors": [
+    "Jimin Song",
+    "Yongsik Jin",
+    "Sang Jun Lee"
+   ],
+   "abstract": "Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent representations. However,",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04796",
+   "title": "Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair",
+   "date": "2026-12-03",
+   "authors": [
+    "Mukesh Mani Tripathi",
+    "Huang Xin",
+    "Qingqing Li"
+   ],
+   "abstract": "Repair tasks differ fundamentally from robotic assembly, requiring fault localization, reverse dependency reasoning, and safe interaction with structurally degraded objects. While recent vision-language models have shown promise for high-level task reasoning, applying them to repair scenarios demand",
+   "cat": "cs.RO",
+   "comment": "9 pages, 8 figures, 5 tables. Published in the AAAI Spring Symposium Series (SSS 2026)",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04716",
+   "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+   "date": "2026-12-02",
+   "authors": [
+    "Junseo Lee",
+    "Hyeokjin Kwon",
+    "Songhwai Oh"
+   ],
+   "abstract": "Ensuring safety guarantees in offline reinforcement learning remains challenging, especially when safety constraints must hold almost surely. Moreover, as pre-specifying a single safety budget (constraint threshold) is often challenging, it is desirable to learn a foundation policy that can be deplo",
+   "cat": "cs.LG",
+   "comment": "NeurIPS 2026",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.04672",
+   "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
+   "date": "2026-12-02",
+   "authors": [
+    "Cigdem Kokenoz",
+    "Alkim Domeke",
+    "Christopher Salas",
+    "Long Cheng"
+   ],
+   "abstract": "Driving vision-language-action (VLA) models commit to a trajectory from whatever sensors they are given, with no native signal that the stream is not enough. We ask whether that signal is already in the model: can its own sampling disagreement (dispersion, measured before acting) tell it when its se",
+   "cat": "cs.CV",
+   "comment": "13 pages, 9 figures",
+   "code_in_text": []
+  },
   {
    "id": "2612.04362",
    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
@@ -15,7 +191,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 186,
+    "up": 189,
     "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
     "stars": 63,
     "proj": "https://embodiverse.github.io"
@@ -96,7 +272,7 @@
    "cat": "cs.CV",
    "comment": "Project Page: https://research.nvidia.com/labs/amri/projects/codecmem/",
    "hf": {
-    "up": 1,
+    "up": 2,
     "repo": null,
     "stars": null,
     "proj": "https://research.nvidia.com/labs/amri/projects/codecmem/"
@@ -909,6 +1085,12 @@
    "abstract": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for",
    "cat": "cs.CL",
    "comment": "",
+   "hf": {
+    "up": 1,
+    "repo": "https://github.com/allenai/dr-tulu2",
+    "stars": null,
+    "proj": "https://allenai.org/blog/dr-tulu2"
+   },
    "code_in_text": []
   },
   {
@@ -1658,186 +1840,6 @@
    "abstract": "Vision-language-action (VLA) models operating around protected objects must respect object-specific manipulation prohibitions. This study examines whether such prohibitions can nevertheless be bypassed by requests that name a permitted target but describe it with the restricted object's visible attr",
    "cat": "cs.CV",
    "comment": "29 pages, 9 figures, 19 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01167",
-   "title": "Beyond Beat Alignment: Measuring and Improving Music-Motion Coupling in 3D Dance Generation",
-   "date": "2026-12-01",
-   "authors": [
-    "Samir Kumar Patro",
-    "Xin Li"
-   ],
-   "abstract": "Music-driven 3D dance generation produces increasingly realistic motion, yet music--motion alignment is judged largely by the Beat Alignment Score (BAS), which rewards motion-speed minima near discrete beats and leaves continuous correspondence unmeasured. On FineDance, real dancers even score lower",
-   "cat": "cs.CV",
-   "comment": "10 pages, 2 figures, 6 tables",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01138",
-   "title": "BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling",
-   "date": "2026-12-01",
-   "authors": [
-    "Hongming Fu",
-    "Yuqi Yang",
-    "Zhimu Zhou",
-    "Junsen Zhang"
-   ],
-   "abstract": "Bimanual manipulation requires each arm to adapt to scene changes caused by the actions of both arms. World-action models anticipate scene evolution, but scene-level supervision leaves each arm's interaction implicit, while terminal forecasting lacks direct supervision of the intermediate states rel",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01123",
-   "title": "DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models",
-   "date": "2026-12-01",
-   "authors": [
-    "Dongting Li",
-    "Shilong Tao",
-    "Tianyi Zhang",
-    "Jie Hu"
-   ],
-   "abstract": "Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LL",
-   "cat": "cs.RO",
-   "comment": "Project page at https://ldt29.github.io/DexIC/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01086",
-   "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
-   "date": "2026-12-01",
-   "authors": [
-    "Arman Akbari",
-    "Fan Zhang",
-    "Christopher Hazard",
-    "Haoming Li"
-   ],
-   "abstract": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch",
-   "cat": "cs.RO",
-   "comment": "18 pages, 7 figures, 16 tables. Project page: https://roboforce-ai.github.io/contact-wam/",
-   "hf": {
-    "up": 1,
-    "repo": null,
-    "stars": null,
-    "proj": "https://roboforce-ai.github.io/contact-wam/"
-   },
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01063",
-   "title": "GESTO: Can Robot Policies Act on What We Mean, Not Just What We Say?",
-   "date": "2026-12-01",
-   "authors": [
-    "Zichen Wei",
-    "Rihong Yan",
-    "Ping Zhang",
-    "Wulong Liu"
-   ],
-   "abstract": "Human instructions are often multimodal: people pair words such as \"put that there\" with gestures specifying objects, step orders, sets, or motion constraints. Because the gesture ends before the robot moves, a policy must interpret words and gesture together and retain the constraint until executio",
-   "cat": "cs.AI",
-   "comment": "25 pages, 6 figures, 28 tables. Code and benchmark will be made publicly available",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01057",
-   "title": "3D Manipulation Sketches Make Robot Data Generation Controllable",
-   "date": "2026-12-01",
-   "authors": [
-    "Yangtao Chen",
-    "Chuan Mao",
-    "Zijun Pan",
-    "Hongyu Duan"
-   ],
-   "abstract": "Robot learning relies on demonstrations that are costly to collect through teleoperation and difficult to synthesize for dexterous manipulation. Generated human videos offer an alternative, but controlling interactions and recovering executable robot actions remain challenging. We introduce Sketch, ",
-   "cat": "cs.RO",
-   "comment": "29 pages, 11 figures. Project page at https://research.beingbeyond.com/sketch",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01035",
-   "title": "Regularized Online Residual RL for High-Dimensional Action Chunks",
-   "date": "2026-12-01",
-   "authors": [
-    "Minsung Yoon",
-    "Yonghoon Dong",
-    "Seonil Son",
-    "Seongmin Lee"
-   ],
-   "abstract": "Reinforcement learning improves pretrained vision-language-action (VLA) policies beyond behavioral cloning, with residual learning facilitating efficient adaptation of frozen policies. However, sparse coverage of high-dimensional action-chunk spaces makes policy optimization vulnerable to exploiting",
-   "cat": "cs.RO",
-   "comment": "Project website: https://minsungyoon.org/projects/rrl-ac/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01027",
-   "title": "AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models",
-   "date": "2026-12-01",
-   "authors": [
-    "JunLin Cui",
-    "Min Ren",
-    "Liuyu Xiang",
-    "Zhenbo Xu"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models trained on large amounts of robotic demonstrations show considerable potential for generalizing manipulation skills to complex environment tasks. However, their performance often degrades sharply under perturbations, limiting reliable operation in changing conditi",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00997",
-   "title": "SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching",
-   "date": "2026-12-01",
-   "authors": [
-    "Guoying Sun",
-    "Weiyu Guo",
-    "Tong Shao",
-    "Yiren Zhao"
-   ],
-   "abstract": "Vision-language-action (VLA) models advance general robotic manipulation by integrating multimodal understanding with action generation. Flow matching action heads improve action prediction performance, while their repeated dense computations impose substantial computational and energy overhead on e",
-   "cat": "cs.RO",
-   "comment": "24 pages, 13 figures, 11 tables, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00984",
-   "title": "Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay",
-   "date": "2026-12-01",
-   "authors": [
-    "Shohei Kamiguchi",
-    "Takayuki Nishio"
-   ],
-   "abstract": "Vision-Language-Action (VLA) models built on large vision-language models (VLMs) are difficult to run within the control period on a robot's onboard computer, and executing them on a remote server places the communication delay in the control loop and loads the server in proportion to the query rate",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00981",
-   "title": "Bounded Reflexes Below the Policy: Robust Grasping with Less Motor Heat",
-   "date": "2026-12-01",
-   "authors": [
-    "Zhaohui Yang",
-    "Baoyi Huang"
-   ],
-   "abstract": "Robustness to slip, load changes and actuator faults in dexterous manipulation is usually bought inside the policy: by randomizing over disturbances during training, or by squeezing harder. We argue that it belongs below the policy, in a reflex layer whose authority is explicitly bounded, and that i",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.00978",
-   "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-   "date": "2026-12-01",
-   "authors": [
-    "Shan You",
-    "Fei Wang",
-    "Wenhao Li",
-    "Ruixuan Zhang"
-   ],
-   "abstract": "General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requi",
-   "cat": "cs.AI",
-   "comment": "Kairos3.2 Technical Report",
    "code_in_text": []
   }
  ]
