@@ -7,26 +7,6 @@
   "why": "no README or private"
  },
  {
-  "title": "SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain",
-  "arxiv": "2612.03074",
-  "repo": "aneeshc12/SplatSlopes",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": true,
-  "usage": false,
-  "weights": false,
-  "len": 333,
-  "evidence": [
-   "soon: ...roject page: https://aneeshc12.github.io/SplatSlopes/  Code coming soon.  ## License  This project is released under the [MIT Licen..."
-  ],
-  "head": " SplatSlopes A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain Aneesh Chavan, Claudia Castagna, Rohan Chandra - University of Virginia Project page: https://aneeshc12.githu",
-  "tier": "S",
-  "why": "code coming soon"
- },
- {
   "title": "TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields",
   "arxiv": "2612.01924",
   "repo": "jinxxo-j/TeamField",
@@ -43,26 +23,6 @@
   "head": "TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields &nbsp; Jinwoo Jang1&nbsp;&nbsp; Jaewon Lee1&nbsp;&nbsp; Mangyu Kong1&nbsp;&nbsp; Minsu Jeon1&nbsp;&nbsp; HyungGi Jo2&nbsp;&nbsp; Euntai ",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
- },
- {
-  "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
-  "arxiv": "2611.41803",
-  "repo": "AlvinYH/Art2Sim",
-  "id_in_readme": true,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": true,
-  "usage": true,
-  "weights": true,
-  "len": 7101,
-  "evidence": [
-   "soon: ...separately, and the output format.  ### Physics refinement  Coming soon.  ## Citation  ```bibtex @article{ye2026art2sim,   title   ..."
-  ],
-  "head": " Art2Sim Learning Physically Executable Full-Body Humanoid Interactionwith Articulated Objects from Video Priors Hang Ye1,&42; &nbsp;\u00b7&nbsp; Yuan Xu1,&42; &nbsp;\u00b7&nbsp; Baiting Zhan2,&42; &nbsp;\u00b7&nbsp; Jinlu Zhang1 Tians",
-  "tier": "B",
-  "why": "paper cited + runnable usage, no explicit 'official' claim"
  },
  {
   "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
@@ -200,85 +160,6 @@
   "head": " arXiv Daily Summary Last Commit Arxiv Python Views License \u6700\u540e\u66f4\u65b0\u65f6\u95f4: 2026-12-04 \u4eca\u65e5\u8bba\u6587\u603b\u6570: 962 \u66f4\u591a\u5185\u5bb9\u8bf7\u8bbf\u95ee arXivSub --- 1. SemCDCL: Conflict-Driven Semantic Backjumping for Efficient Language Model Reasoning arXiv ID: 2612.05374",
   "tier": "L",
   "why": "list/site repo"
- },
- {
-  "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
-  "arxiv": "2611.26218",
-  "repo": "BinLee26/MixReact_Page",
-  "id_in_readme": false,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": false,
-  "len": 1707,
-  "evidence": [],
-  "head": " MixReact project page Academic project website for MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete\u2013Continuous Mixture of Transformers. Live site: https://binlee26.github.io/MixReact",
-  "tier": "S",
-  "why": "mentions paper but no usage instructions"
- },
- {
-  "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
-  "arxiv": "2611.26218",
-  "repo": "Tavish9/awesome-daily-AI-arxiv",
-  "id_in_readme": false,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": true,
-  "coming_soon": true,
-  "usage": false,
-  "weights": true,
-  "len": 1358234,
-  "evidence": [
-   "unofficial: ...ages remains limited. We present an open-source, extensible reimplementation of Coh-Metrix and its adaptation to German. We document differ...",
-   "soon: ...usable foundation for modular multimodal intelligence. Code coming soon.   </details>  - **[Detecting Abliteration as a Projection ..."
-  ],
-  "head": " \ud83d\ude80 Daily AI arXiv Digest Total Papers() Last Updated arXiv API License(LICENSE) \ud83d\udccc \u200bTracking Breakthroughs in: AI \u2022 NLP \u2022 CV \u2022 ML \u2022 Robotics \u23f0 \u200bUpdate Schedule: UTC 02:00 GMT+8 10:00 \ud83c\udf1f Today's Highlights - \ud83d\udd25 Hot Topic - B",
-  "tier": "L",
-  "why": "list/site repo"
- },
- {
-  "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
-  "arxiv": "2611.26218",
-  "repo": "memoryunreal/awesome-whole-body-control",
-  "id_in_readme": true,
-  "title_in_readme": true,
-  "name_in_readme": true,
-  "official_claim": true,
-  "unofficial_claim": true,
-  "coming_soon": true,
-  "usage": true,
-  "weights": true,
-  "len": 426075,
-  "evidence": [
-   "official: ... Coming Soon**: authors state code will be released - \ud83d\udd01 **Unofficial Code**: third-party implementation only - \u274c **No Code Found** - ...",
-   "unofficial: ...de Coming Soon**: authors state code will be released - \ud83d\udd01 **Unofficial Code**: third-party implementation only - \u274c **No Code Found...",
-   "soon: ...*Project Page**: project page available, no code - \u23f3 **Code Coming Soon**: authors state code will be released - \ud83d\udd01 **Unofficial Cod..."
-  ],
-  "head": " Awesome Human-Object Interaction Generation and Whole-Body Control Awesome Maintenance PRs Welcome A curated list of recent papers, datasets, codebases, and benchmarks on human-object interaction (HOI) motion generation",
-  "tier": "L",
-  "why": "list/site repo"
- },
- {
-  "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
-  "arxiv": "2611.26218",
-  "repo": "roatienza/cybersecurity-ai-weekly",
-  "id_in_readme": true,
-  "title_in_readme": false,
-  "name_in_readme": false,
-  "official_claim": false,
-  "unofficial_claim": false,
-  "coming_soon": false,
-  "usage": false,
-  "weights": true,
-  "len": 28002,
-  "evidence": [],
-  "head": " Cybersecurity \u00d7 AI Weekly A weekly digest of what matters at the intersection of cybersecurity and artificial intelligence \u2014 news, product announcements, research papers, open-source projects, and open problems. Maintai",
-  "tier": "S",
-  "why": "mentions paper but no usage instructions"
  },
  {
   "title": "QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots",
@@ -619,6 +500,67 @@
   "head": " VLA Paper Watch \u81ea\u52a8\u8ffd\u8e2a Vision-Language-Action\uff08VLA\uff09\u3001\u5177\u8eab\u667a\u80fd\u4e0e\u673a\u5668\u4eba\u64cd\u4f5c\u9886\u57df\u7684\u8fd1\u671f\u9ad8\u8d28\u91cf\u8bba\u6587\u3002\u4ed3\u5e93\u4ec5\u4fdd\u5b58\u539f\u521b\u4e2d\u6587\u7b80\u4ecb\u3001\u5143\u6570\u636e\u548c\u539f\u59cb\u8bba\u6587\u94fe\u63a5\uff0c\u4e0d\u4fdd\u5b58\u8bba\u6587 PDF\u3002 \u8bba\u6587\u7d22\u5f15 \u6536\u5f55\u65e5\u671f \u8bba\u6587 \u6765\u6e90 \u94fe\u63a5 \u4e00\u53e5\u8bdd\u7b80\u4ecb --- --- --- --- --- 2026-12-03 AnyH: One Action-Chunking Policy for Any Execution Horizon ",
   "tier": "L",
   "why": "list/site repo"
+ },
+ {
+  "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
+  "arxiv": "2611.26218",
+  "repo": "Tavish9/awesome-daily-AI-arxiv",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": true,
+  "coming_soon": true,
+  "usage": false,
+  "weights": true,
+  "len": 1358234,
+  "evidence": [
+   "unofficial: ...ages remains limited. We present an open-source, extensible reimplementation of Coh-Metrix and its adaptation to German. We document differ...",
+   "soon: ...usable foundation for modular multimodal intelligence. Code coming soon.   </details>  - **[Detecting Abliteration as a Projection ..."
+  ],
+  "head": " \ud83d\ude80 Daily AI arXiv Digest Total Papers() Last Updated arXiv API License(LICENSE) \ud83d\udccc \u200bTracking Breakthroughs in: AI \u2022 NLP \u2022 CV \u2022 ML \u2022 Robotics \u23f0 \u200bUpdate Schedule: UTC 02:00 GMT+8 10:00 \ud83c\udf1f Today's Highlights - \ud83d\udd25 Hot Topic - B",
+  "tier": "L",
+  "why": "list/site repo"
+ },
+ {
+  "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
+  "arxiv": "2611.26218",
+  "repo": "memoryunreal/awesome-whole-body-control",
+  "id_in_readme": true,
+  "title_in_readme": true,
+  "name_in_readme": true,
+  "official_claim": true,
+  "unofficial_claim": true,
+  "coming_soon": true,
+  "usage": true,
+  "weights": true,
+  "len": 426075,
+  "evidence": [
+   "official: ... Coming Soon**: authors state code will be released - \ud83d\udd01 **Unofficial Code**: third-party implementation only - \u274c **No Code Found** - ...",
+   "unofficial: ...de Coming Soon**: authors state code will be released - \ud83d\udd01 **Unofficial Code**: third-party implementation only - \u274c **No Code Found...",
+   "soon: ...*Project Page**: project page available, no code - \u23f3 **Code Coming Soon**: authors state code will be released - \ud83d\udd01 **Unofficial Cod..."
+  ],
+  "head": " Awesome Human-Object Interaction Generation and Whole-Body Control Awesome Maintenance PRs Welcome A curated list of recent papers, datasets, codebases, and benchmarks on human-object interaction (HOI) motion generation",
+  "tier": "L",
+  "why": "list/site repo"
+ },
+ {
+  "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
+  "arxiv": "2611.26218",
+  "repo": "roatienza/cybersecurity-ai-weekly",
+  "id_in_readme": true,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": true,
+  "len": 28002,
+  "evidence": [],
+  "head": " Cybersecurity \u00d7 AI Weekly A weekly digest of what matters at the intersection of cybersecurity and artificial intelligence \u2014 news, product announcements, research papers, open-source projects, and open problems. Maintai",
+  "tier": "S",
+  "why": "mentions paper but no usage instructions"
  },
  {
   "title": "WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation",
@@ -5845,7 +5787,7 @@
   "coming_soon": false,
   "usage": true,
   "weights": false,
-  "len": 7539,
+  "len": 7789,
   "evidence": [],
   "head": " EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands arXiv Project Page GitHub stars License(LICENSE) Zuxing Lu1,2, Jinyi Sun2, Han Zhou2, Changyin Sun1,&42;, Xingxing Zuo2,&42; 1Southea",
   "tier": "B",
