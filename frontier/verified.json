@@ -1,5 +1,12 @@
 [
  {
+  "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+  "arxiv": "2612.05666",
+  "repo": "BAAI-AETHER/Thor2",
+  "tier": "X",
+  "why": "no README or private"
+ },
+ {
   "title": "SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain",
   "arxiv": "2612.03074",
   "repo": "aneeshc12/SplatSlopes",
@@ -6363,5 +6370,23 @@
   "head": " Action-Conditioned World Model for GridWorld Navigation A hands-on project exploring how a learned world model can predict environment dynamics and support goal-directed planning in a 2D GridWorld. In this project, I st",
   "tier": "S",
   "why": "mentions paper but no usage instructions"
+ },
+ {
+  "title": "WorldForge is a Generative AI-powered simulator that uses LLMs and action-based simulation to interpret user instructions, predict environmental changes, and visualize updated virtual worlds through an interactive interface.",
+  "arxiv": null,
+  "repo": "rssurekha8/WORLDFORGE-Action-Conditioned-Generative-World-Model-Simulator",
+  "id_in_readme": false,
+  "title_in_readme": false,
+  "name_in_readme": false,
+  "official_claim": false,
+  "unofficial_claim": false,
+  "coming_soon": false,
+  "usage": false,
+  "weights": false,
+  "len": 66,
+  "evidence": [],
+  "head": " WORLDFORGE Action-Conditioned Generative World Model Simulator ",
+  "tier": "X",
+  "why": "README does not mention the paper"
  }
 ]

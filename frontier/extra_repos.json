@@ -1353,5 +1353,10 @@
   "title": "Action-conditioned world model for learned environment dynamics and model-based navigation.",
   "arxiv": null,
   "repo": "Devnash-Github/Action-Conditioned-Model"
+ },
+ {
+  "title": "WorldForge is a Generative AI-powered simulator that uses LLMs and action-based simulation to interpret user instructions, predict environmental changes, and visualize updated virtual worlds through an interactive interface.",
+  "arxiv": null,
+  "repo": "rssurekha8/WORLDFORGE-Action-Conditioned-Generative-World-Model-Simulator"
  }
 ]

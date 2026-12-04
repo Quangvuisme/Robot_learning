@@ -1,6 +1,77 @@
 {
- "generated": "2026-12-04 12:34Z",
+ "generated": "2026-12-04 13:03Z",
  "items": [
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.06159",
+   "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+   "website": "https://Robo-Mo.github.io"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05833",
+   "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05666",
+   "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+   "gh": {
+    "official": false,
+    "stars": 0,
+    "forks": 0,
+    "issues": 0,
+    "pushed": "2026-12-04",
+    "created": "2026-12-03",
+    "spd": 0.0,
+    "license": null,
+    "full": "BAAI-AETHER/Thor2"
+   }
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05318",
+   "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05191",
+   "title": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions"
+  },
+  {
+   "section": "Simulation Benchmark",
+   "venue": "arXiv",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05026",
+   "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
+   "website": "https://scholarchoi-yjchoi.github.io/HuGEM/"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-12-02",
+   "url": "https://arxiv.org/abs/2612.04361",
+   "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+   "website": "https://chloeqxq.github.io/egoco/"
+  },
+  {
+   "section": "Loco-Manipulation and Whole-Body-Control",
+   "venue": "arXiv",
+   "date": "2026-12-02",
+   "url": "https://arxiv.org/abs/2612.04358",
+   "title": "SomaWAM: Learning How the Body Meets the World",
+   "website": "https://wang-yinxi.github.io/SomaWAM/"
+  },
   {
    "section": "Loco-Manipulation and Whole-Body-Control",
    "venue": "arXiv",
