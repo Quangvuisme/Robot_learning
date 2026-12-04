@@ -1338,5 +1338,20 @@
   "title": "Official Website & Leaderboard for HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark",
   "arxiv": null,
   "repo": "HumanoidDojo/HumanoidDojo.github.io"
+ },
+ {
+  "title": "ROCK task for ARC-OPT whole body control",
+  "arxiv": null,
+  "repo": "dfki-ric/orogen-wbc"
+ },
+ {
+  "title": "ROCK package set for ARC-OPT whole-body-control and associated packages",
+  "arxiv": null,
+  "repo": "dfki-ric/wbc_package_set"
+ },
+ {
+  "title": "Action-conditioned world model for learned environment dynamics and model-based navigation.",
+  "arxiv": null,
+  "repo": "Devnash-Github/Action-Conditioned-Model"
  }
 ]
