@@ -1,7 +1,7 @@
 [
  {
   "repo": "starVLA/starVLA",
-  "stars": 4009,
+  "stars": 4010,
   "pushed": "2026-11-26",
   "created": "2025-10-09",
   "desc": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
@@ -33,7 +33,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2229,
+  "stars": 2230,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -41,7 +41,7 @@
  },
  {
   "repo": "RainBowLuoCS/Gamer",
-  "stars": 1763,
+  "stars": 1764,
   "pushed": "2026-11-16",
   "created": "2026-10-30",
   "desc": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-T",
@@ -73,7 +73,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 816,
+  "stars": 817,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -169,7 +169,7 @@
  },
  {
   "repo": "TsinghuaC3I/HandsOn",
-  "stars": 92,
+  "stars": 93,
   "pushed": "2026-12-02",
   "created": "2026-10-13",
   "desc": "HandsOn: a large-scale simulation benchmark for generalizable dexterous manipulation",
