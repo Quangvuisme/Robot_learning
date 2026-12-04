@@ -1,4 +1,4 @@
-Counter({'X': 123, 'L': 87, 'S': 84, 'B': 56, 'R': 4, 'A': 2})
+Counter({'X': 125, 'L': 87, 'S': 82, 'B': 56, 'R': 4, 'A': 2})
 B AlvinYH/Art2Sim | Art2Sim: Learning Physically Executable Full- | paper cited + runnable usage, no explicit 'official' claim | weights
 B Axellwppr/HITCH | HITCH: Teaching a Vision-Language Model to Op | paper cited + runnable usage, no explicit 'official' claim | weights
 B yaozhang182/inhabitant | Inhabitant: An Agent Framework for Long-Horiz | paper cited + runnable usage, no explicit 'official' claim | weights
