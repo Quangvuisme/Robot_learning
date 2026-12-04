@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 03:03Z",
+ "generated": "2026-12-04 03:33Z",
  "papers": [
   {
    "id": "2612.05412",
@@ -58,6 +58,232 @@
    "cat": "cs.CV",
    "comment": "Accepted at AAAI 2027. Extended version with technical appendix. 29 pages",
    "code_in_text": []
+  },
+  {
+   "id": "2612.05294",
+   "title": "Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers",
+   "date": "2026-12-03",
+   "authors": [
+    "Yifei Huang",
+    "Yazhao Yang",
+    "Zhihui Cai",
+    "Xiaolong Wu"
+   ],
+   "abstract": "Prevailing cross-embodiment humanoid trackers directly predict black-box joint-position setpoints, entangling motion intent with robot-specific joint layouts and servo inertias. On unseen morphologies, chasing unreachable targets, ignoring posture-dependent lever-arm coupling, and relying on unadapt",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05268",
+   "title": "CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation",
+   "date": "2026-12-03",
+   "authors": [
+    "Qiwei Li",
+    "Jun Guo",
+    "Xicheng Gong",
+    "Nan Sun"
+   ],
+   "abstract": "Generalist robot policies, including vision-language-action (VLA) models and world-action models (WAMs), are typically pre-trained on data from many embodiments and then fine-tuned for one fixed robot, camera, and control interface. This coupling makes a trained policy difficult to reuse once the ro",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05265",
+   "title": "UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning",
+   "date": "2026-12-03",
+   "authors": [
+    "Yuan Fang",
+    "Yixuan Wang",
+    "Peng-Hao Hsu",
+    "Richard Cheng"
+   ],
+   "abstract": "Imitation learning policies are prone to compounding errors during rollout. Improving robustness typically requires multiple iterations of policy evaluation and human corrective demonstrations around failure regions, which is costly and difficult to scale. In this work, we introduce UniKey that uses",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05221",
+   "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
+   "date": "2026-12-03",
+   "authors": [
+    "Mingtong Dai",
+    "Lingbo Liu",
+    "Zhouxia Wang",
+    "Guanqi Peng"
+   ],
+   "abstract": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step. VLAs are commonly adapted via supervised fine-tuning (SFT) followed by reinforce",
+   "cat": "cs.RO",
+   "comment": "20 pages, including supplementary material",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05210",
+   "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+   "date": "2026-12-03",
+   "authors": [
+    "Yuye Li",
+    "Liulei Li",
+    "Ruoyu Qi",
+    "Guanghui Ren"
+   ],
+   "abstract": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the tea",
+   "cat": "cs.LG",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05206",
+   "title": "Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL",
+   "date": "2026-12-03",
+   "authors": [
+    "Shohei Kamiguchi",
+    "Fabio Cuccaro",
+    "Cristian C. Beltran Hernandez",
+    "Masashi Hamaya"
+   ],
+   "abstract": "Pretrained vision-language-action (VLA) models can be adapted to a target environment with online reinforcement learning, but updating the large model during training is costly. Where inference and learning share a single GPU, a practical alternative is to finetune the VLA once, freeze it, and leave",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05191",
+   "title": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
+   "date": "2026-12-03",
+   "authors": [
+    "Yuwei Gui",
+    "Shuai Yuan",
+    "Siyuan Meng",
+    "Wenhao Cui"
+   ],
+   "abstract": "Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, generating an entire reference trajectory before execution delays motion onset and prevents the robot from responding to new comman",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05187",
+   "title": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+   "date": "2026-12-03",
+   "authors": [
+    "Jianxun Cui",
+    "Ping Wu",
+    "Tianhao Yang",
+    "Xiaoji Zhou"
+   ],
+   "abstract": "World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe objective mismatch in complex urban scenes. We propose MinSu-WAM, a decoder-free Mi",
+   "cat": "cs.LG",
+   "comment": "12 pages, 5 figures, 5 tables. Preprint",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05148",
+   "title": "CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning",
+   "date": "2026-12-03",
+   "authors": [
+    "Wei Wang",
+    "Lei Jia",
+    "Yang Luo",
+    "Jingyu Sun"
+   ],
+   "abstract": "Agentic vision-language-action (VLA) systems use external planners and execution memories to support frozen control policies. However, task- or episode-level memories do not directly align with local planning decisions, and irrelevant or redundant experience can distract the planner. We propose CARE",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05133",
+   "title": "RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution",
+   "date": "2026-12-03",
+   "authors": [
+    "Cixiao Zhang",
+    "Jingwei Xu",
+    "Mufan Liu",
+    "Runhao Li"
+   ],
+   "abstract": "Robot policies such as vision--language--action (VLA) and world-action models (WAMs) can deviate from task goals without recognizing it. Effective intervention requires deciding when to step in and how to recover from the resulting state. Existing failure and recovery datasets offer limited data fro",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05117",
+   "title": "FWC-WAM: Learning Action-Relevant Perception from Future World Changes",
+   "date": "2026-12-03",
+   "authors": [
+    "Xin Jin",
+    "Haisheng Su",
+    "Xin Zhang",
+    "Jingcheng Zhang"
+   ],
+   "abstract": "World Action models jointly learn future dynamics and robot manipulation. However, common coupling strategies-shared features, joint prediction, or conditioning actions on generated futures-do not ensure that the policy grounds its decisions in action-relevant regions of the current observation. Con",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05108",
+   "title": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+   "date": "2026-12-03",
+   "authors": [
+    "Zhengxin Li",
+    "Chongzhen Tian",
+    "Hui Yuan",
+    "Longyue Qian"
+   ],
+   "abstract": "Visual pruning in vision-language-action (VLA) models faces a trade-off: pruning patches before the visual encoder (VE) reduces encoding cost but causes information loss, whereas pruning tokens before the large language model (LLM) better preserves task performance but leaves VE computation unchange",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05027",
+   "title": "PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision",
+   "date": "2026-12-03",
+   "authors": [
+    "Taiga Ohbe",
+    "Taku Senoo",
+    "Atsushi Konno"
+   ],
+   "abstract": "Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than grasping. Prior work reduces or compensates for inference lat",
+   "cat": "cs.RO",
+   "comment": "6 pages, 3 figures, 2 tables. Preliminary version; under review",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05026",
+   "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
+   "date": "2026-12-03",
+   "authors": [
+    "Yeongjae Choi",
+    "Woo-han Yun",
+    "Jaeho Shin",
+    "Jaehong Kim"
+   ],
+   "abstract": "Natural-language instructions for robot manipulation can vary in behavioral specificity, from specifying only a task goal to additionally describing execution details such as hand choice or handover. This raises two questions: how well does a policy transfer across instruction granularities, and how",
+   "cat": "cs.RO",
+   "comment": "9 pages, 5 figures, 6 tables. Project page: https://scholarchoi-yjchoi.github.io/HuGEM/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05002",
+   "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents",
+   "date": "2026-12-03",
+   "authors": [
+    "Lei Ye",
+    "Xin Li",
+    "Annan Wang",
+    "Zunhan Wang"
+   ],
+   "abstract": "Robot-use agents (RUAs) built on large language models (LLMs) now compete with vision-language-action (VLA) models and world action models (WAMs) on robot manipulation leaderboards. We ask how far agents can go when their advances depend entirely on frontier proprietary models, where it stops, and w",
+   "cat": "cs.RO",
+   "comment": "10 pages. Code: https://github.com/Harbara-Ai/ManipISA",
+   "code_in_text": [
+    "https://github.com/Harbara-Ai/ManipISA"
+   ]
   },
   {
    "id": "2612.04953",
@@ -249,7 +475,7 @@
    "cat": "cs.RO",
    "comment": "",
    "hf": {
-    "up": 196,
+    "up": 200,
     "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
     "stars": 63,
     "proj": "https://embodiverse.github.io"
@@ -1144,9 +1370,9 @@
    "cat": "cs.CL",
    "comment": "",
    "hf": {
-    "up": 7,
+    "up": 8,
     "repo": "https://github.com/allenai/dr-tulu2",
-    "stars": null,
+    "stars": 68,
     "proj": "https://allenai.org/blog/dr-tulu2"
    },
    "code_in_text": []
@@ -1615,229 +1841,6 @@
     "stars": 5,
     "proj": "https://alice-in-oven.github.io/PoolBot/"
    },
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01678",
-   "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Tengjie Zhu",
-    "Guanzhu Ren",
-    "Tianshuo Yang",
-    "Fulong Liu"
-   ],
-   "abstract": "Whole-body humanoid loco-manipulation is crucial and challenging for general-purpose embodied intelligence, requiring the integration of locomotion, dexterous manipulation, and adaptive posture control. However, existing datasets and benchmarks offer limited coverage of these coordinated behaviors o",
-   "cat": "cs.RO",
-   "comment": "26 pages",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01632",
-   "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data",
-   "date": "2026-12-01",
-   "authors": [
-    "Zhuo Chen",
-    "Yuyu Yang",
-    "Heyang Zhang",
-    "Chengkun Li"
-   ],
-   "abstract": "Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations. Human videos are a scalable source, typically used by reconstructing and retargeting human and object motion. However, monocular reconstruction errors often",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01586",
-   "title": "PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA",
-   "date": "2026-12-01",
-   "authors": [
-    "Kailing Li",
-    "Ruoxuan Zhang",
-    "Zheyuan Zhou",
-    "Liang Du"
-   ],
-   "abstract": "Vision-language-action (VLA) agents in 3D games need to retain past cues and track task progress, yet processing long visual histories increases latency and hinders real-time control. Existing approaches struggle to preserve this history in compact representations that can be updated continuously. I",
-   "cat": "cs.AI",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01526",
-   "title": "ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models",
-   "date": "2026-12-01",
-   "authors": [
-    "Josep Marques",
-    "Aecheon Jung",
-    "Woohyeok Bang",
-    "Soyun Choi"
-   ],
-   "abstract": "Effective adaptation of Vision-Language-Action (VLA) models depends on how well adapters exploit each input modality. Vision and language describe the scene and the goal, whereas proprioception captures the robot's current physical configuration. Existing methods improve adaptation capacity and mult",
-   "cat": "cs.RO",
-   "comment": "Project page: https://aim-skku.github.io/ProLA/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01475",
-   "title": "PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution",
-   "date": "2026-12-01",
-   "authors": [
-    "Haodi Hu",
-    "Haichao Zhang",
-    "Cong Wang",
-    "Zongtan Li"
-   ],
-   "abstract": "In the same scene and under the same command, serving different users often requires different physical behaviors in both final outcomes and execution processes, yet embodied benchmarks largely assume user invariance and only score generic completion of a single canonical goal. We introduce PersonaR",
-   "cat": "cs.RO",
-   "comment": "Project website at https://matraix-ai.github.io/PersonaRobotBench-website/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01467",
-   "title": "PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models",
-   "date": "2026-12-01",
-   "authors": [
-    "Minseok Kim",
-    "Sangdon Park"
-   ],
-   "abstract": "Vision-language-action (VLA) models must continually adapt to new tasks while preserving previously learned capabilities. Robotic demonstrations are typically collected in a task-directed manner, grouping demonstrations of the same task, but maintaining globally consistent task identities imposes an",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01457",
-   "title": "Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction",
-   "date": "2026-12-01",
-   "authors": [
-    "Xinrun Li",
-    "Jianyun Xu",
-    "Xingliang Liu",
-    "Xianming Zeng"
-   ],
-   "abstract": "Generative 3D reconstruction completes geometry that the input never shows, from a single image of an object to a multi-view capture of a real room. Its structural errors, such as a missing leg or an extra slab, look plausible until the output is laid over the images. Language models reliably improv",
-   "cat": "cs.CV",
-   "comment": "25 pages including the appendix; six videos in the ancillary files. Project page: [xr-lee.github.io/redraft-demo](https://xr-lee.github.io/redraft-demo/)",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01440",
-   "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
-   "date": "2026-12-01",
-   "authors": [
-    "Yinan Zhu",
-    "Jianjie Fang",
-    "Lizhi Sun",
-    "Ziyou Wang"
-   ],
-   "abstract": "Event sensing encodes local brightness changes with fine temporal structure, complementing the appearance and semantic context of RGB images. Yet exploiting this complementary signal for robot manipulation without requiring an event camera at deployment remains challenging. We introduce DreamPulse, ",
-   "cat": "cs.AI",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01427",
-   "title": "DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Xinyi Liao",
-    "Yibo Wang",
-    "Hongyi Chen",
-    "Kairan Yao"
-   ],
-   "abstract": "Humanoid loco-manipulation requires a robot to coordinate object manipulation with whole-body motions, which continuously change the viewpoint and body configuration, making it challenging for visuomotor policies to maintain reliable execution. To address these challenges, we present an integrated f",
-   "cat": "cs.RO",
-   "comment": "8 pages, 5 figures",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01416",
-   "title": "LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions",
-   "date": "2026-12-01",
-   "authors": [
-    "Yi An",
-    "Ziling Zhang",
-    "Pengfei Weng",
-    "Yujia Sun"
-   ],
-   "abstract": "Memory-dependent manipulation requires both identifying what happened in a video and using that event to constrain subsequent actions. A video-memory policy may overlook the decisive interaction or act on the wrong object after recognizing it. We introduce LATCH-VLA, a closed-loop vision-language-ac",
-   "cat": "cs.RO",
-   "comment": "19 pages, 5 figures, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01411",
-   "title": "DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Junbin Xie",
-    "Kaixi Zhou",
-    "Zhuo Li",
-    "Mingyue Zhou"
-   ],
-   "abstract": "Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning. In dexterous manipulation, accurate prediction requires capturing fine-grained finger coordination, since subtle changes in hand kinemati",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01407",
-   "title": "DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification",
-   "date": "2026-12-01",
-   "authors": [
-    "Ruitong Tian",
-    "Xianyao Li",
-    "David Safin",
-    "Fang Xu"
-   ],
-   "abstract": "Human videos are an abundant source of dexterous manipulation data, but converting them into robot demonstrations requires faithfully reproducing the observed interaction. A replay of a reconstructed hand-object interaction can succeed in simulation without reproducing the original object motion. To",
-   "cat": "cs.RO",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01397",
-   "title": "SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion",
-   "date": "2026-12-01",
-   "authors": [
-    "Shivam Sood",
-    "Viswesh Nagaswamy Rajesh",
-    "Somnath Sendhil Kumar",
-    "Sangkyung Kwak"
-   ],
-   "abstract": "What should a legged robot's perception tell its policy about the terrain ahead? Most methods provide only geometric observations, leaving the policy to implicitly discover which footholds offer reliable support. We show that simulation can predict which footholds will hold before a policy is traine",
-   "cat": "cs.RO",
-   "comment": "Project page: https://genrobo.github.io/SOLE/",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01383",
-   "title": "CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation",
-   "date": "2026-12-01",
-   "authors": [
-    "Yi An",
-    "Ziling Zhang",
-    "Zijue He",
-    "Jingtang Zhou"
-   ],
-   "abstract": "Compact vision-language-action (VLA) policies reduce the cost of a query, but efficient manipulation also requires predictions that remain useful between queries and respond to the intended object. We present CUE-VLA, a lightweight framework that couples adaptive query reuse with grounded refinement",
-   "cat": "cs.RO",
-   "comment": "19 pages, 5 figures, including supplementary material",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.01352",
-   "title": "CoMeT-VLA: Towards Compact Driving Decisions through Trajectory Feedback",
-   "date": "2026-12-01",
-   "authors": [
-    "Haonan Zhang",
-    "Yipeng Zhu",
-    "Yuedong Fang",
-    "Chengyang Li"
-   ],
-   "abstract": "Driving vision-language-action (VLA) models generate language descriptions to guide trajectory prediction, yet detailed reasoning does not necessarily lead to better performance. We present CoMeT-VLA, an offline trajectory-feedback post-training framework that optimizes the upstream language policy ",
-   "cat": "cs.RO",
-   "comment": "",
    "code_in_text": []
   }
  ]

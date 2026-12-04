@@ -1,47 +1,185 @@
 {
  "papers": [
   {
-   "id": "2612.05381",
-   "title": "CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models",
+   "id": "2612.05294",
+   "title": "Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers",
    "date": "2026-12-03",
    "authors": [
-    "Fengcheng Yu",
-    "Dhruv Parikh",
-    "Thang Vu",
-    "Maulik Bhatt"
+    "Yifei Huang",
+    "Yazhao Yang",
+    "Zhihui Cai",
+    "Xiaolong Wu"
    ],
-   "abstract": "Driving world-action models (WAMs) jointly generate future video and vehicle trajectories. A WAM trained on human driving logs sees the outcomes of the driver's actions but receives no feedback on its own plans. We introduce CLoSe-WAM, which uses closed-loop self-correction to improve both the plans",
-   "cat": "cs.CV",
-   "comment": "",
-   "code_in_text": []
-  },
-  {
-   "id": "2612.05318",
-   "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
-   "date": "2026-12-03",
-   "authors": [
-    "Han Yu",
-    "Yubiao Ma"
-   ],
-   "abstract": "Unlike model-free reinforcement learning, which relies on scalar returns, differentiable world-model control learns exclusively via first-order pathwise gradients through imagined dynamics. While systems such as SuperMimic enable fast whole-body humanoid tracking, scaling to agile skills exposes thr",
+   "abstract": "Prevailing cross-embodiment humanoid trackers directly predict black-box joint-position setpoints, entangling motion intent with robot-specific joint layouts and servo inertias. On unseen morphologies, chasing unreachable targets, ignoring posture-dependent lever-arm coupling, and relying on unadapt",
    "cat": "cs.RO",
    "comment": "",
    "code_in_text": []
   },
   {
-   "id": "2612.05317",
-   "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+   "id": "2612.05221",
+   "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
    "date": "2026-12-03",
    "authors": [
-    "Jianheng Hu",
-    "Yunpeng Zhang",
-    "Dongfang Xu",
-    "Dalong Du"
+    "Mingtong Dai",
+    "Lingbo Liu",
+    "Zhouxia Wang",
+    "Guanqi Peng"
    ],
-   "abstract": "Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode. Test-time selection over sampled candidate chunks offers a promising way to address this issue. However, most existing selectors compress every j",
-   "cat": "cs.CV",
-   "comment": "Accepted at AAAI 2027. Extended version with technical appendix. 29 pages",
+   "abstract": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step. VLAs are commonly adapted via supervised fine-tuning (SFT) followed by reinforce",
+   "cat": "cs.RO",
+   "comment": "20 pages, including supplementary material",
    "code_in_text": []
+  },
+  {
+   "id": "2612.05210",
+   "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+   "date": "2026-12-03",
+   "authors": [
+    "Yuye Li",
+    "Liulei Li",
+    "Ruoyu Qi",
+    "Guanghui Ren"
+   ],
+   "abstract": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the tea",
+   "cat": "cs.LG",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05206",
+   "title": "Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL",
+   "date": "2026-12-03",
+   "authors": [
+    "Shohei Kamiguchi",
+    "Fabio Cuccaro",
+    "Cristian C. Beltran Hernandez",
+    "Masashi Hamaya"
+   ],
+   "abstract": "Pretrained vision-language-action (VLA) models can be adapted to a target environment with online reinforcement learning, but updating the large model during training is costly. Where inference and learning share a single GPU, a practical alternative is to finetune the VLA once, freeze it, and leave",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05191",
+   "title": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
+   "date": "2026-12-03",
+   "authors": [
+    "Yuwei Gui",
+    "Shuai Yuan",
+    "Siyuan Meng",
+    "Wenhao Cui"
+   ],
+   "abstract": "Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, generating an entire reference trajectory before execution delays motion onset and prevents the robot from responding to new comman",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05187",
+   "title": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+   "date": "2026-12-03",
+   "authors": [
+    "Jianxun Cui",
+    "Ping Wu",
+    "Tianhao Yang",
+    "Xiaoji Zhou"
+   ],
+   "abstract": "World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe objective mismatch in complex urban scenes. We propose MinSu-WAM, a decoder-free Mi",
+   "cat": "cs.LG",
+   "comment": "12 pages, 5 figures, 5 tables. Preprint",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05148",
+   "title": "CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning",
+   "date": "2026-12-03",
+   "authors": [
+    "Wei Wang",
+    "Lei Jia",
+    "Yang Luo",
+    "Jingyu Sun"
+   ],
+   "abstract": "Agentic vision-language-action (VLA) systems use external planners and execution memories to support frozen control policies. However, task- or episode-level memories do not directly align with local planning decisions, and irrelevant or redundant experience can distract the planner. We propose CARE",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05133",
+   "title": "RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution",
+   "date": "2026-12-03",
+   "authors": [
+    "Cixiao Zhang",
+    "Jingwei Xu",
+    "Mufan Liu",
+    "Runhao Li"
+   ],
+   "abstract": "Robot policies such as vision--language--action (VLA) and world-action models (WAMs) can deviate from task goals without recognizing it. Effective intervention requires deciding when to step in and how to recover from the resulting state. Existing failure and recovery datasets offer limited data fro",
+   "cat": "cs.RO",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05108",
+   "title": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+   "date": "2026-12-03",
+   "authors": [
+    "Zhengxin Li",
+    "Chongzhen Tian",
+    "Hui Yuan",
+    "Longyue Qian"
+   ],
+   "abstract": "Visual pruning in vision-language-action (VLA) models faces a trade-off: pruning patches before the visual encoder (VE) reduces encoding cost but causes information loss, whereas pruning tokens before the large language model (LLM) better preserves task performance but leaves VE computation unchange",
+   "cat": "cs.CV",
+   "comment": "",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05027",
+   "title": "PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision",
+   "date": "2026-12-03",
+   "authors": [
+    "Taiga Ohbe",
+    "Taku Senoo",
+    "Atsushi Konno"
+   ],
+   "abstract": "Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than grasping. Prior work reduces or compensates for inference lat",
+   "cat": "cs.RO",
+   "comment": "6 pages, 3 figures, 2 tables. Preliminary version; under review",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05026",
+   "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
+   "date": "2026-12-03",
+   "authors": [
+    "Yeongjae Choi",
+    "Woo-han Yun",
+    "Jaeho Shin",
+    "Jaehong Kim"
+   ],
+   "abstract": "Natural-language instructions for robot manipulation can vary in behavioral specificity, from specifying only a task goal to additionally describing execution details such as hand choice or handover. This raises two questions: how well does a policy transfer across instruction granularities, and how",
+   "cat": "cs.RO",
+   "comment": "9 pages, 5 figures, 6 tables. Project page: https://scholarchoi-yjchoi.github.io/HuGEM/",
+   "code_in_text": []
+  },
+  {
+   "id": "2612.05002",
+   "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents",
+   "date": "2026-12-03",
+   "authors": [
+    "Lei Ye",
+    "Xin Li",
+    "Annan Wang",
+    "Zunhan Wang"
+   ],
+   "abstract": "Robot-use agents (RUAs) built on large language models (LLMs) now compete with vision-language-action (VLA) models and world action models (WAMs) on robot manipulation leaderboards. We ask how far agents can go when their advances depend entirely on frontier proprietary models, where it stops, and w",
+   "cat": "cs.RO",
+   "comment": "10 pages. Code: https://github.com/Harbara-Ai/ManipISA",
+   "code_in_text": [
+    "https://github.com/Harbara-Ai/ManipISA"
+   ]
   }
  ],
  "repos": []

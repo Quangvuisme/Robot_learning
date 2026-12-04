@@ -1288,5 +1288,15 @@
   "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
   "arxiv": null,
   "repo": "illimit3/stage-robotics"
+ },
+ {
+  "title": "HumanoidGestureResearch",
+  "arxiv": null,
+  "repo": "ngdinhtruong28/HumanoidGestureResearch"
+ },
+ {
+  "title": "CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models",
+  "arxiv": null,
+  "repo": "ffengc/CLoSe-WAM"
  }
 ]
