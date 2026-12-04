@@ -6388,5 +6388,12 @@
   "head": " WORLDFORGE Action-Conditioned Generative World Model Simulator ",
   "tier": "X",
   "why": "README does not mention the paper"
+ },
+ {
+  "title": "Toy action-conditioned world model on a 2D physics sim, NewtonRewards at toy scale",
+  "arxiv": null,
+  "repo": "yolaatar/tiny-newton-world-model",
+  "tier": "X",
+  "why": "no README or private"
  }
 ]

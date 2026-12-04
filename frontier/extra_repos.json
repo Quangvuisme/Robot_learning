@@ -1358,5 +1358,10 @@
   "title": "WorldForge is a Generative AI-powered simulator that uses LLMs and action-based simulation to interpret user instructions, predict environmental changes, and visualize updated virtual worlds through an interactive interface.",
   "arxiv": null,
   "repo": "rssurekha8/WORLDFORGE-Action-Conditioned-Generative-World-Model-Simulator"
+ },
+ {
+  "title": "Toy action-conditioned world model on a 2D physics sim, NewtonRewards at toy scale",
+  "arxiv": null,
+  "repo": "yolaatar/tiny-newton-world-model"
  }
 ]
