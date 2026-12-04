@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 21:03Z",
+ "generated": "2026-12-04 21:33Z",
  "papers": [
   {
    "id": "2612.06308",
@@ -253,7 +253,7 @@
    "hf": {
     "up": 5,
     "repo": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
-    "stars": 580,
+    "stars": 581,
     "proj": "https://sage-physicalai.github.io/sagevla-a2"
    },
    "code_in_text": []
@@ -1001,7 +1001,7 @@
    "hf": {
     "up": 215,
     "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
-    "stars": 81,
+    "stars": 99,
     "proj": "https://embodiverse.github.io"
    },
    "code_in_text": []
