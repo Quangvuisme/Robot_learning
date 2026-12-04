@@ -1,41 +1,4 @@
 {
  "papers": [],
- "repos": [
-  {
-   "title": "Traceable Adaptation and Deployment of Vision-Language-Action Policies",
-   "arxiv": null,
-   "repo": "jidaivita/traceable-vla-adaptation",
-   "id_in_readme": false,
-   "title_in_readme": true,
-   "name_in_readme": true,
-   "official_claim": false,
-   "unofficial_claim": false,
-   "coming_soon": false,
-   "usage": true,
-   "weights": true,
-   "len": 3933,
-   "evidence": [],
-   "head": " Traceable Adaptation and Deployment of Vision-Language-Action Policies \u9762\u5411\u53ef\u9760\u6267\u884c\u7684\u89c6\u89c9\u8bed\u8a00\u52a8\u4f5c\u7b56\u7565\u9002\u914d\u4e0e\u90e8\u7f72\u4e00\u81f4\u6027 A fine-tuned VLA is useful only if its learned action updates survive checkpoint export and the deployed policy can be evalu",
-   "tier": "B",
-   "why": "paper cited + runnable usage, no explicit 'official' claim"
-  },
-  {
-   "title": "Robust Action-Specialist Adaptation under Visual Corruptions",
-   "arxiv": null,
-   "repo": "jidaivita/robust-world-action-models",
-   "id_in_readme": false,
-   "title_in_readme": true,
-   "name_in_readme": true,
-   "official_claim": false,
-   "unofficial_claim": false,
-   "coming_soon": false,
-   "usage": true,
-   "weights": true,
-   "len": 2843,
-   "evidence": [],
-   "head": " Robust Action-Specialist Adaptation under Visual Corruptions \u89c6\u89c9\u6270\u52a8\u4e0b\u4e16\u754c\u52a8\u4f5c\u6a21\u578b\u7684\u52a8\u4f5c\u4e13\u5bb6\u9c81\u68d2\u9002\u914d This project studies whether an existing world-action model can improve closed-loop manipulation under visual corruption by adapting its ",
-   "tier": "B",
-   "why": "paper cited + runnable usage, no explicit 'official' claim"
-  }
- ]
+ "repos": []
 }
