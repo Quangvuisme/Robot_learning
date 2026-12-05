@@ -1378,5 +1378,10 @@
   "title": "A Dreamer 4-style offline visual world model on PushT with single-frame action-conditioned dynamics and imagination PPO.",
   "arxiv": null,
   "repo": "Fistre/dreamer4-pusht"
+ },
+ {
+  "title": "Developed an action-conditioned JEPA world model that predicts future states in latent space based on past observations and actions, incorporating regularization techniques to prevent representation collapse and improve temporal consistency.",
+  "arxiv": null,
+  "repo": "Delyc/action_conditioned_world_model"
  }
 ]
