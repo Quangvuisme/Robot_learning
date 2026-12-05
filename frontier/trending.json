@@ -33,7 +33,7 @@
  },
  {
   "repo": "HybridRobotics/supermimic",
-  "stars": 2242,
+  "stars": 2243,
   "pushed": "2026-11-21",
   "created": "2026-11-10",
   "desc": "Humanoid whole-body motion tracking with one differentiable world model.",
@@ -73,7 +73,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 827,
+  "stars": 828,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -137,7 +137,7 @@
  },
  {
   "repo": "MetaCircleAI/supermimic-speedrun",
-  "stars": 172,
+  "stars": 173,
   "pushed": "2026-11-26",
   "created": "2026-11-26",
   "desc": "How fast can one H100 train a humanoid motion tracker? SuperMimic speedrun on BONES-SEED.",
@@ -178,7 +178,7 @@
  {
   "repo": "lok-i/vibe",
   "stars": 85,
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-05",
   "created": "2026-09-08",
   "desc": "Post-training humanoid whole-body trackers for perceptive control tasks",
   "q": "humanoid whole-body control"
