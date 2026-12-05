@@ -1368,5 +1368,15 @@
   "title": "Improving Causal Reasoning\u2013Action Faithfulness in Vision\u2013Language\u2013Action Models for Robotic Manipulation.",
   "arxiv": null,
   "repo": "yahyarimi/Causal-VLA-Research"
+ },
+ {
+  "title": "tcfl-humanoid",
+  "arxiv": null,
+  "repo": "Denzel-Chimoto/tcfl-humanoid"
+ },
+ {
+  "title": "A Dreamer 4-style offline visual world model on PushT with single-frame action-conditioned dynamics and imagination PPO.",
+  "arxiv": null,
+  "repo": "Fistre/dreamer4-pusht"
  }
 ]
