@@ -73,7 +73,7 @@
  },
  {
   "repo": "shengshu-ai/Motus2",
-  "stars": 825,
+  "stars": 826,
   "pushed": "2026-11-22",
   "created": "2026-09-11",
   "desc": "Motus2: A Self-Evolving General World Model for Dexterous Manipulation",
@@ -129,7 +129,7 @@
  },
  {
   "repo": "Huy-Quang-Dao/instantTrack",
-  "stars": 227,
+  "stars": 228,
   "pushed": "2026-11-24",
   "created": "2026-10-29",
   "desc": "Whole-body motion tracking for the Unitree G1 in under 3 minutes on average on one GPU: return 0.82 with 0/40 ",
